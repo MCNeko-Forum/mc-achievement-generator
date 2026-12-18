@@ -2,9 +2,9 @@
 
 [English](../README.md) | **简体中文** | [梗体中文](README_ZH_MEME.md) | [繁體中文](README_ZH_HANT.md) | [粵語](README_YUE.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [Русский](README_RU.md) | [Bahasa Indonesia](README_ID.md) | [Deutsch](README_DE.md)
 
-纯前端《我的世界》成就图片生成器：在浏览器里搜索物品与生物、拼出成就弹窗、调整颜色与字体，并导出透明背景的成就图片，可直接叠加到游戏截图上，无需安装任何程序，也不会上传任何内容。
-
 **在线使用**：<https://www.mcneko.com/tools/achievement/>
+
+纯前端《我的世界》成就图片生成器：在浏览器里搜索物品与生物、拼出成就弹窗、调整颜色与字体，并导出透明背景的成就图片，可直接叠加到游戏截图上，无需安装任何程序，也不会上传任何内容。
 
 ## 功能特性
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # 重新生成 AI 技能文档
 
 ## 相关链接
 
-- 在线使用：<https://www.mcneko.com/tools/achievement/>
 - 本仓库：<https://github.com/MCNeko-Forum/mc-achievement-generator>

@@ -2,9 +2,9 @@
 
 [English](../README.md) | [简体中文](README_ZH_HANS.md) | [梗体中文](README_ZH_MEME.md) | [繁體中文](README_ZH_HANT.md) | [粵語](README_YUE.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [Русский](README_RU.md) | **Bahasa Indonesia** | [Deutsch](README_DE.md)
 
-Pembuat gambar pencapaian Minecraft murni frontend: cari item dan mob langsung di browser, susun pop-up pencapaian, atur warna dan font, lalu ekspor gambar pencapaian berlatar transparan yang siap ditumpuk pada tangkapan layar game — tanpa perlu memasang program dan tidak ada yang diunggah ke server.
+**Demo online**: <https://www.mcneko.com/tools/achievement/>
 
-**Penggunaan online**: <https://www.mcneko.com/tools/achievement/>
+Pembuat gambar pencapaian Minecraft murni frontend: cari item dan mob langsung di browser, susun pop-up pencapaian, atur warna dan font, lalu ekspor gambar pencapaian berlatar transparan yang siap ditumpuk pada tangkapan layar game — tanpa perlu memasang program dan tidak ada yang diunggah ke server.
 
 ## Fitur
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # Buat ulang dokumen skill AI
 
 ## Tautan
 
-- Penggunaan online: <https://www.mcneko.com/tools/achievement/>
 - Repositori: <https://github.com/MCNeko-Forum/mc-achievement-generator>

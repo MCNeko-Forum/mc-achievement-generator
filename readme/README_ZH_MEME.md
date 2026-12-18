@@ -2,9 +2,9 @@
 
 [English](../README.md) | [简体中文](README_ZH_HANS.md) | **梗体中文** | [繁體中文](README_ZH_HANT.md) | [粵語](README_YUE.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [Русский](README_RU.md) | [Bahasa Indonesia](README_ID.md) | [Deutsch](README_DE.md)
 
-纯前端整活工具：在浏览器里搜物品和生物、拼成就弹窗、调颜色和字体，一键导出透明背景成就图片，直接糊到游戏截图上，啥都不用装，也不会上传半点东西。
+**在线使用**：<https://www.mcneko.com/tools/achievement/>
 
-**在线开整**：<https://www.mcneko.com/tools/achievement/>
+纯前端整活工具：在浏览器里搜物品和生物、拼成就弹窗、调颜色和字体，一键导出透明背景成就图片，直接糊到游戏截图上，啥都不用装，也不会上传半点东西。
 
 ## 功能特性
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # 重新生成 AI 技能文档
 
 ## 相关链接
 
-- 在线使用：<https://www.mcneko.com/tools/achievement/>
 - 本仓库：<https://github.com/MCNeko-Forum/mc-achievement-generator>

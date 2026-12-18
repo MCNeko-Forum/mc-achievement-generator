@@ -2,9 +2,9 @@
 
 [English](../README.md) | [简体中文](README_ZH_HANS.md) | [梗体中文](README_ZH_MEME.md) | **繁體中文** | [粵語](README_YUE.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [Русский](README_RU.md) | [Bahasa Indonesia](README_ID.md) | [Deutsch](README_DE.md)
 
-純前端《當個創世神》成就圖片生成器：在瀏覽器裡搜尋物品與生物、製作成就彈窗、調整顏色與字體，並匯出透明背景的成就圖片，可直接疊加到遊戲截圖上，無需安裝任何程式，也不會上傳任何內容。
-
 **線上使用**：<https://www.mcneko.com/tools/achievement/>
+
+純前端《當個創世神》成就圖片生成器：在瀏覽器裡搜尋物品與生物、製作成就彈窗、調整顏色與字體，並匯出透明背景的成就圖片，可直接疊加到遊戲截圖上，無需安裝任何程式，也不會上傳任何內容。
 
 ## 功能特色
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # 重新產生 AI 技能文件
 
 ## 相關連結
 
-- 線上使用：<https://www.mcneko.com/tools/achievement/>
 - 本儲存庫：<https://github.com/MCNeko-Forum/mc-achievement-generator>

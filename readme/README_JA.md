@@ -2,9 +2,9 @@
 
 [English](../README.md) | [简体中文](README_ZH_HANS.md) | [梗体中文](README_ZH_MEME.md) | [繁體中文](README_ZH_HANT.md) | [粵語](README_YUE.md) | **日本語** | [한국어](README_KO.md) | [Русский](README_RU.md) | [Bahasa Indonesia](README_ID.md) | [Deutsch](README_DE.md)
 
-純フロントエンドのマインクラフト実績画像ジェネレーター：ブラウザでアイテムやモブを検索し、実績のトースト風ポップアップを作成し、色やフォントを調整して、ゲームのスクリーンショットに重ねられる透明背景の実績画像を書き出せます。インストールは不要で、サーバーへのアップロードもありません。
+**オンラインデモ**：<https://www.mcneko.com/tools/achievement/>
 
-**オンライン版**：<https://www.mcneko.com/tools/achievement/>
+純フロントエンドのマインクラフト実績画像ジェネレーター：ブラウザでアイテムやモブを検索し、実績のトースト風ポップアップを作成し、色やフォントを調整して、ゲームのスクリーンショットに重ねられる透明背景の実績画像を書き出せます。インストールは不要で、サーバーへのアップロードもありません。
 
 ## 機能
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # AI スキルドキュメントを再生成
 
 ## 関連リンク
 
-- オンライン版：<https://www.mcneko.com/tools/achievement/>
 - リポジトリ：<https://github.com/MCNeko-Forum/mc-achievement-generator>

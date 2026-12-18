@@ -2,9 +2,9 @@
 
 [English](../README.md) | [简体中文](README_ZH_HANS.md) | [梗体中文](README_ZH_MEME.md) | [繁體中文](README_ZH_HANT.md) | **粵語** | [日本語](README_JA.md) | [한국어](README_KO.md) | [Русский](README_RU.md) | [Bahasa Indonesia](README_ID.md) | [Deutsch](README_DE.md)
 
-純前端《Minecraft》成就圖片生成器：喺瀏覽器入面搵物品同生物、整成就彈窗、調顏色同字體，再匯出透明背景嘅成就圖片，可以直接疊喺遊戲截圖上面，唔使裝任何程式，亦都唔會上傳任何內容。
-
 **線上使用**：<https://www.mcneko.com/tools/achievement/>
+
+純前端《Minecraft》成就圖片生成器：喺瀏覽器入面搵物品同生物、整成就彈窗、調顏色同字體，再匯出透明背景嘅成就圖片，可以直接疊喺遊戲截圖上面，唔使裝任何程式，亦都唔會上傳任何內容。
 
 ## 功能
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # 重新生成 AI 技能文件
 
 ## 相關連結
 
-- 線上使用：<https://www.mcneko.com/tools/achievement/>
 - 本倉庫：<https://github.com/MCNeko-Forum/mc-achievement-generator>

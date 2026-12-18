@@ -2,9 +2,9 @@
 
 [English](../README.md) | [简体中文](README_ZH_HANS.md) | [梗体中文](README_ZH_MEME.md) | [繁體中文](README_ZH_HANT.md) | [粵語](README_YUE.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [Русский](README_RU.md) | [Bahasa Indonesia](README_ID.md) | **Deutsch**
 
-Ein reines Frontend-Tool für Minecraft-Erfolgsbilder: Durchsuche Gegenstände und Kreaturen direkt im Browser, gestalte das Erfolgs-Pop-up, passe Farben und Schriftarten an und exportiere ein Erfolgsbild mit transparentem Hintergrund, das du direkt über Spiel-Screenshots legen kannst – ohne Installation und ohne dass etwas auf einen Server hochgeladen wird.
+**Online-Demo**: <https://www.mcneko.com/tools/achievement/>
 
-**Online**: <https://www.mcneko.com/tools/achievement/>
+Ein reines Frontend-Tool für Minecraft-Erfolgsbilder: Durchsuche Gegenstände und Kreaturen direkt im Browser, gestalte das Erfolgs-Pop-up, passe Farben und Schriftarten an und exportiere ein Erfolgsbild mit transparentem Hintergrund, das du direkt über Spiel-Screenshots legen kannst – ohne Installation und ohne dass etwas auf einen Server hochgeladen wird.
 
 ## Funktionen
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # KI-Skill-Dokumente neu generieren
 
 ## Links
 
-- Online: <https://www.mcneko.com/tools/achievement/>
 - Repository: <https://github.com/MCNeko-Forum/mc-achievement-generator>

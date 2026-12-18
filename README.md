@@ -2,9 +2,9 @@
 
 **English** | [简体中文](readme/README_ZH_HANS.md) | [梗体中文](readme/README_ZH_MEME.md) | [繁體中文](readme/README_ZH_HANT.md) | [粵語](readme/README_YUE.md) | [日本語](readme/README_JA.md) | [한국어](readme/README_KO.md) | [Русский](readme/README_RU.md) | [Bahasa Indonesia](readme/README_ID.md) | [Deutsch](readme/README_DE.md)
 
-A pure frontend Minecraft achievement image generator: search items and mobs in your browser, build the achievement pop-up, adjust colors and fonts, and export a transparent achievement image ready to overlay on game screenshots — no installation required, and nothing is uploaded to a server.
+**Online demo**: <https://www.mcneko.com/tools/achievement/>
 
-**Online**: <https://www.mcneko.com/tools/achievement/>
+A pure frontend Minecraft achievement image generator: search items and mobs in your browser, build the achievement pop-up, adjust colors and fonts, and export a transparent achievement image ready to overlay on game screenshots — no installation required, and nothing is uploaded to a server.
 
 ## Features
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # Regenerate the AI skill documents
 
 ## Links
 
-- Online: <https://www.mcneko.com/tools/achievement/>
 - Repository: <https://github.com/MCNeko-Forum/mc-achievement-generator>

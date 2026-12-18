@@ -2,9 +2,9 @@
 
 [English](../README.md) | [简体中文](README_ZH_HANS.md) | [梗体中文](README_ZH_MEME.md) | [繁體中文](README_ZH_HANT.md) | [粵語](README_YUE.md) | [日本語](README_JA.md) | **한국어** | [Русский](README_RU.md) | [Bahasa Indonesia](README_ID.md) | [Deutsch](README_DE.md)
 
-순수 프론트엔드 마인크래프트 업적 이미지 생성기: 브라우저에서 아이템과 몹을 검색하고, 업적 팝업을 만들고, 색상과 글꼴을 조정한 뒤, 게임 스크린샷 위에 바로 겹쳐 놓을 수 있는 투명 배경 업적 이미지를 내보냅니다. 설치할 프로그램은 없으며 서버에 아무것도 업로드하지 않습니다.
+**온라인 데모**: <https://www.mcneko.com/tools/achievement/>
 
-**온라인 사용**: <https://www.mcneko.com/tools/achievement/>
+순수 프론트엔드 마인크래프트 업적 이미지 생성기: 브라우저에서 아이템과 몹을 검색하고, 업적 팝업을 만들고, 색상과 글꼴을 조정한 뒤, 게임 스크린샷 위에 바로 겹쳐 놓을 수 있는 투명 배경 업적 이미지를 내보냅니다. 설치할 프로그램은 없으며 서버에 아무것도 업로드하지 않습니다.
 
 ## 기능
 
@@ -50,5 +50,4 @@ node scripts/generate-skill-docs.js # AI 스킬 문서 다시 생성
 
 ## 관련 링크
 
-- 온라인 사용: <https://www.mcneko.com/tools/achievement/>
 - 저장소: <https://github.com/MCNeko-Forum/mc-achievement-generator>
