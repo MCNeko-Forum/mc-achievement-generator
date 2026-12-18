@@ -1,0 +1,27 @@
+/* 预览舞台：透明棋盘格背景 + 成就弹窗画布 */
+.stage{
+  display:flex;justify-content:center;align-items:center;padding:28px;border-radius:8px;
+  background-color:rgb(var(--mdui-color-surface-container-high));
+  background-image:
+    linear-gradient(45deg,rgba(128,128,128,.14) 25%,transparent 25%),
+    linear-gradient(-45deg,rgba(128,128,128,.14) 25%,transparent 25%),
+    linear-gradient(45deg,transparent 75%,rgba(128,128,128,.14) 75%),
+    linear-gradient(-45deg,transparent 75%,rgba(128,128,128,.14) 75%);
+  background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0;
+}
+#preview{image-rendering:auto;width:100%;max-width:640px;height:auto;display:block;margin-inline:auto}
+/* 宽屏下舞台保持紧凑高度，画布在区域内水平、垂直居中。 */
+@media (min-width:721px){
+  .side>mdui-card.pad .stage{min-height:min(36vh,220px)}
+}
+/* 小屏下预览卡固定在顶栏下方，滚动表单时始终可见 */
+@media (max-width:720px){
+  .side > mdui-card.pad{
+    position:sticky;
+    top:64px;
+    z-index:5;
+    background:rgb(var(--mdui-color-surface));
+    box-shadow:0 4px 16px rgba(0,0,0,.24);
+  }
+  .side > mdui-card.pad .stage{padding:14px}
+}

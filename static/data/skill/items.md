@@ -1,0 +1,1652 @@
+# 物品与生物图标清单
+
+- 共 1519 个物品、81 个生物（来源：`static/data/items.json`、`static/js/items.js`）
+- 网页：<https://www.mcneko.com/tools/achievement/>
+- 用途：把 ID 作为图标；页面搜索框支持 ID、英文名和中文名
+- 自定义方式：清单之外还可以上传任意常见图片文件作为图标（原分辨率、不重编码、按 16×16 图标槽等比缩放），文件名会显示为「当前图标」名称
+
+## 物品
+
+### 建筑方块（building）· 290 个
+
+- `acacia_fence` 金合欢木栅栏（Acacia Fence）
+- `acacia_planks` 金合欢木板（Acacia Planks）
+- `acacia_slab` 金合欢木台阶（Acacia Slab）
+- `acacia_stairs` 金合欢木楼梯（Acacia Stairs）
+- `andesite_slab` 安山岩台阶（Andesite Slab）
+- `andesite_stairs` 安山岩楼梯（Andesite Stairs）
+- `andesite_wall` 安山岩墙（Andesite Wall）
+- `bamboo_block` 竹块（Block of Bamboo）
+- `bamboo_fence` 竹栅栏（Bamboo Fence）
+- `bamboo_mosaic` 竹马赛克（Bamboo Mosaic）
+- `bamboo_mosaic_slab` 竹马赛克台阶（Bamboo Mosaic Slab）
+- `bamboo_mosaic_stairs` 竹马赛克楼梯（Bamboo Mosaic Stairs）
+- `bamboo_planks` 竹板（Bamboo Planks）
+- `bamboo_slab` 竹台阶（Bamboo Slab）
+- `bamboo_stairs` 竹楼梯（Bamboo Stairs）
+- `birch_fence` 白桦木栅栏（Birch Fence）
+- `birch_planks` 白桦木板（Birch Planks）
+- `birch_slab` 白桦木台阶（Birch Slab）
+- `birch_stairs` 白桦木楼梯（Birch Stairs）
+- `blackstone_slab` 黑石台阶（Blackstone Slab）
+- `blackstone_stairs` 黑石楼梯（Blackstone Stairs）
+- `blackstone_wall` 黑石墙（Blackstone Wall）
+- `brain_coral_block` 脑纹珊瑚块（Brain Coral Block）
+- `brick_slab` 红砖台阶（Brick Slab）
+- `brick_stairs` 红砖楼梯（Brick Stairs）
+- `brick_wall` 红砖墙（Brick Wall）
+- `bricks` 红砖块（Bricks）
+- `bubble_coral_block` 气泡珊瑚块（Bubble Coral Block）
+- `chain_command_block` 连锁型命令方块（Chain Command Block）
+- `cherry_fence` 樱花木栅栏（Cherry Fence）
+- `cherry_planks` 樱花木板（Cherry Planks）
+- `cherry_slab` 樱花木台阶（Cherry Slab）
+- `cherry_stairs` 樱花木楼梯（Cherry Stairs）
+- `chiseled_cinnabar` 雕纹朱砂（Chiseled Cinnabar）
+- `chiseled_deepslate` 雕纹深板岩（Chiseled Deepslate）
+- `chiseled_nether_bricks` 雕纹下界砖块（Chiseled Nether Bricks）
+- `chiseled_polished_blackstone` 雕纹磨制黑石（Chiseled Polished Blackstone）
+- `chiseled_quartz_block` 雕纹石英块（Chiseled Quartz Block）
+- `chiseled_red_sandstone` 雕纹红砂岩（Chiseled Red Sandstone）
+- `chiseled_resin_bricks` 雕纹树脂砖块（Chiseled Resin Bricks）
+- `chiseled_sandstone` 雕纹砂岩（Chiseled Sandstone）
+- `chiseled_stone_bricks` 雕纹石砖（Chiseled Stone Bricks）
+- `chiseled_sulfur` 雕纹硫磺（Chiseled Sulfur）
+- `chiseled_tuff` 雕纹凝灰岩（Chiseled Tuff）
+- `chiseled_tuff_bricks` 雕纹凝灰岩砖（Chiseled Tuff Bricks）
+- `cinnabar_brick_slab` 朱砂砖台阶（Cinnabar Brick Slab）
+- `cinnabar_brick_stairs` 朱砂砖楼梯（Cinnabar Brick Stairs）
+- `cinnabar_brick_wall` 朱砂砖墙（Cinnabar Brick Wall）
+- `cinnabar_bricks` 朱砂砖（Cinnabar Bricks）
+- `cinnabar_slab` 朱砂台阶（Cinnabar Slab）
+- `cinnabar_stairs` 朱砂楼梯（Cinnabar Stairs）
+- `cinnabar_wall` 朱砂墙（Cinnabar Wall）
+- `cobbled_deepslate_slab` 深板岩圆石台阶（Cobbled Deepslate Slab）
+- `cobbled_deepslate_stairs` 深板岩圆石楼梯（Cobbled Deepslate Stairs）
+- `cobbled_deepslate_wall` 深板岩圆石墙（Cobbled Deepslate Wall）
+- `cobblestone` 圆石（Cobblestone）
+- `cobblestone_slab` 圆石台阶（Cobblestone Slab）
+- `cobblestone_stairs` 圆石楼梯（Cobblestone Stairs）
+- `cobblestone_wall` 圆石墙（Cobblestone Wall）
+- `command_block` 命令方块（Command Block）
+- `copper_bars` 铜栏杆（Copper Bars）
+- `copper_chain` 铜链（Copper Chain）
+- `copper_grate` 铜格栅（Copper Grate）
+- `cracked_deepslate_bricks` 裂纹深板岩砖（Cracked Deepslate Bricks）
+- `cracked_deepslate_tiles` 裂纹深板岩瓦（Cracked Deepslate Tiles）
+- `cracked_nether_bricks` 裂纹下界砖块（Cracked Nether Bricks）
+- `cracked_polished_blackstone_bricks` 裂纹磨制黑石砖（Cracked Polished Blackstone Bricks）
+- `cracked_stone_bricks` 裂纹石砖（Cracked Stone Bricks）
+- `crimson_fence` 绯红木栅栏（Crimson Fence）
+- `crimson_planks` 绯红木板（Crimson Planks）
+- `crimson_slab` 绯红木台阶（Crimson Slab）
+- `crimson_stairs` 绯红木楼梯（Crimson Stairs）
+- `cut_copper_slab` 切制铜台阶（Cut Copper Slab）
+- `cut_copper_stairs` 切制铜楼梯（Cut Copper Stairs）
+- `cut_red_sandstone` 切制红砂岩（Cut Red Sandstone）
+- `cut_red_sandstone_slab` 切制红砂岩台阶（Cut Red Sandstone Slab）
+- `cut_sandstone` 切制砂岩（Cut Sandstone）
+- `cut_sandstone_slab` 切制砂岩台阶（Cut Sandstone Slab）
+- `dark_oak_fence` 深色橡木栅栏（Dark Oak Fence）
+- `dark_oak_planks` 深色橡木木板（Dark Oak Planks）
+- `dark_oak_slab` 深色橡木台阶（Dark Oak Slab）
+- `dark_oak_stairs` 深色橡木楼梯（Dark Oak Stairs）
+- `dark_prismarine` 暗海晶石（Dark Prismarine）
+- `dark_prismarine_slab` 暗海晶石台阶（Dark Prismarine Slab）
+- `dark_prismarine_stairs` 暗海晶石楼梯（Dark Prismarine Stairs）
+- `dead_brain_coral_block` 失活的脑纹珊瑚块（Dead Brain Coral Block）
+- `dead_bubble_coral_block` 失活的气泡珊瑚块（Dead Bubble Coral Block）
+- `dead_fire_coral_block` 失活的火珊瑚块（Dead Fire Coral Block）
+- `dead_horn_coral_block` 失活的鹿角珊瑚块（Dead Horn Coral Block）
+- `dead_tube_coral_block` 失活的管珊瑚块（Dead Tube Coral Block）
+- `deepslate_brick_slab` 深板岩砖台阶（Deepslate Brick Slab）
+- `deepslate_brick_stairs` 深板岩砖楼梯（Deepslate Brick Stairs）
+- `deepslate_brick_wall` 深板岩砖墙（Deepslate Brick Wall）
+- `deepslate_bricks` 深板岩砖（Deepslate Bricks）
+- `deepslate_tile_slab` 深板岩瓦台阶（Deepslate Tile Slab）
+- `deepslate_tile_stairs` 深板岩瓦楼梯（Deepslate Tile Stairs）
+- `deepslate_tile_wall` 深板岩瓦墙（Deepslate Tile Wall）
+- `deepslate_tiles` 深板岩瓦（Deepslate Tiles）
+- `diorite_slab` 闪长岩台阶（Diorite Slab）
+- `diorite_stairs` 闪长岩楼梯（Diorite Stairs）
+- `diorite_wall` 闪长岩墙（Diorite Wall）
+- `dried_kelp_block` 干海带块（Dried Kelp Block）
+- `end_stone_brick_slab` 末地石砖台阶（End Stone Brick Slab）
+- `end_stone_brick_stairs` 末地石砖楼梯（End Stone Brick Stairs）
+- `end_stone_brick_wall` 末地石砖墙（End Stone Brick Wall）
+- `end_stone_bricks` 末地石砖（End Stone Bricks）
+- `exposed_copper_bars` 斑驳的铜栏杆（Exposed Copper Bars）
+- `exposed_copper_chain` 斑驳的铜链（Exposed Copper Chain）
+- `exposed_copper_grate` 斑驳的铜格栅（Exposed Copper Grate）
+- `exposed_cut_copper_slab` 斑驳的切制铜台阶（Exposed Cut Copper Slab）
+- `exposed_cut_copper_stairs` 斑驳的切制铜楼梯（Exposed Cut Copper Stairs）
+- `fire_coral_block` 火珊瑚块（Fire Coral Block）
+- `granite_slab` 花岗岩台阶（Granite Slab）
+- `granite_stairs` 花岗岩楼梯（Granite Stairs）
+- `granite_wall` 花岗岩墙（Granite Wall）
+- `hay_block` 干草捆（Hay Bale）
+- `horn_coral_block` 鹿角珊瑚块（Horn Coral Block）
+- `infested_chiseled_stone_bricks` 虫蚀雕纹石砖（Infested Chiseled Stone Bricks）
+- `infested_cracked_stone_bricks` 虫蚀裂纹石砖（Infested Cracked Stone Bricks）
+- `infested_mossy_stone_bricks` 虫蚀苔石砖（Infested Mossy Stone Bricks）
+- `infested_stone_bricks` 虫蚀石砖（Infested Stone Bricks）
+- `iron_bars` 铁栏杆（Iron Bars）
+- `iron_chain` 铁链（Iron Chain）
+- `jungle_fence` 丛林木栅栏（Jungle Fence）
+- `jungle_planks` 丛林木板（Jungle Planks）
+- `jungle_slab` 丛林木台阶（Jungle Slab）
+- `jungle_stairs` 丛林木楼梯（Jungle Stairs）
+- `mangrove_fence` 红树木栅栏（Mangrove Fence）
+- `mangrove_planks` 红树木板（Mangrove Planks）
+- `mangrove_slab` 红树木台阶（Mangrove Slab）
+- `mangrove_stairs` 红树木楼梯（Mangrove Stairs）
+- `mossy_cobblestone` 苔石（Mossy Cobblestone）
+- `mossy_cobblestone_slab` 苔石台阶（Mossy Cobblestone Slab）
+- `mossy_cobblestone_stairs` 苔石楼梯（Mossy Cobblestone Stairs）
+- `mossy_cobblestone_wall` 苔石墙（Mossy Cobblestone Wall）
+- `mossy_stone_brick_slab` 苔石砖台阶（Mossy Stone Brick Slab）
+- `mossy_stone_brick_stairs` 苔石砖楼梯（Mossy Stone Brick Stairs）
+- `mossy_stone_brick_wall` 苔石砖墙（Mossy Stone Brick Wall）
+- `mossy_stone_bricks` 苔石砖（Mossy Stone Bricks）
+- `mud_brick_slab` 泥砖台阶（Mud Brick Slab）
+- `mud_brick_stairs` 泥砖楼梯（Mud Brick Stairs）
+- `mud_brick_wall` 泥砖墙（Mud Brick Wall）
+- `mud_bricks` 泥砖（Mud Bricks）
+- `nether_brick_fence` 下界砖栅栏（Nether Brick Fence）
+- `nether_brick_slab` 下界砖台阶（Nether Brick Slab）
+- `nether_brick_stairs` 下界砖楼梯（Nether Brick Stairs）
+- `nether_brick_wall` 下界砖墙（Nether Brick Wall）
+- `nether_bricks` 下界砖块（Nether Bricks）
+- `nether_wart_block` 下界疣块（Nether Wart Block）
+- `oak_fence` 橡木栅栏（Oak Fence）
+- `oak_planks` 橡木木板（Oak Planks）
+- `oak_slab` 橡木台阶（Oak Slab）
+- `oak_stairs` 橡木楼梯（Oak Stairs）
+- `oxidized_copper_bars` 氧化的铜栏杆（Oxidized Copper Bars）
+- `oxidized_copper_chain` 氧化的铜链（Oxidized Copper Chain）
+- `oxidized_copper_grate` 氧化的铜格栅（Oxidized Copper Grate）
+- `oxidized_cut_copper_slab` 氧化的切制铜台阶（Oxidized Cut Copper Slab）
+- `oxidized_cut_copper_stairs` 氧化的切制铜楼梯（Oxidized Cut Copper Stairs）
+- `pale_oak_fence` 苍白橡木栅栏（Pale Oak Fence）
+- `pale_oak_planks` 苍白橡木木板（Pale Oak Planks）
+- `pale_oak_slab` 苍白橡木台阶（Pale Oak Slab）
+- `pale_oak_stairs` 苍白橡木楼梯（Pale Oak Stairs）
+- `petrified_oak_slab` 石化橡木台阶（Petrified Oak Slab）
+- `polished_andesite` 磨制安山岩（Polished Andesite）
+- `polished_andesite_slab` 磨制安山岩台阶（Polished Andesite Slab）
+- `polished_andesite_stairs` 磨制安山岩楼梯（Polished Andesite Stairs）
+- `polished_basalt` 磨制玄武岩（Polished Basalt）
+- `polished_blackstone` 磨制黑石（Polished Blackstone）
+- `polished_blackstone_brick_slab` 磨制黑石砖台阶（Polished Blackstone Brick Slab）
+- `polished_blackstone_brick_stairs` 磨制黑石砖楼梯（Polished Blackstone Brick Stairs）
+- `polished_blackstone_brick_wall` 磨制黑石砖墙（Polished Blackstone Brick Wall）
+- `polished_blackstone_bricks` 磨制黑石砖（Polished Blackstone Bricks）
+- `polished_blackstone_slab` 磨制黑石台阶（Polished Blackstone Slab）
+- `polished_blackstone_stairs` 磨制黑石楼梯（Polished Blackstone Stairs）
+- `polished_blackstone_wall` 磨制黑石墙（Polished Blackstone Wall）
+- `polished_cinnabar` 磨制朱砂（Polished Cinnabar）
+- `polished_cinnabar_slab` 磨制朱砂台阶（Polished Cinnabar Slab）
+- `polished_cinnabar_stairs` 磨制朱砂楼梯（Polished Cinnabar Stairs）
+- `polished_cinnabar_wall` 磨制朱砂墙（Polished Cinnabar Wall）
+- `polished_deepslate` 磨制深板岩（Polished Deepslate）
+- `polished_deepslate_slab` 磨制深板岩台阶（Polished Deepslate Slab）
+- `polished_deepslate_stairs` 磨制深板岩楼梯（Polished Deepslate Stairs）
+- `polished_deepslate_wall` 磨制深板岩墙（Polished Deepslate Wall）
+- `polished_diorite` 磨制闪长岩（Polished Diorite）
+- `polished_diorite_slab` 磨制闪长岩台阶（Polished Diorite Slab）
+- `polished_diorite_stairs` 磨制闪长岩楼梯（Polished Diorite Stairs）
+- `polished_granite` 磨制花岗岩（Polished Granite）
+- `polished_granite_slab` 磨制花岗岩台阶（Polished Granite Slab）
+- `polished_granite_stairs` 磨制花岗岩楼梯（Polished Granite Stairs）
+- `polished_sulfur` 磨制硫磺（Polished Sulfur）
+- `polished_sulfur_slab` 磨制硫磺台阶（Polished Sulfur Slab）
+- `polished_sulfur_stairs` 磨制硫磺楼梯（Polished Sulfur Stairs）
+- `polished_sulfur_wall` 磨制硫磺墙（Polished Sulfur Wall）
+- `polished_tuff` 磨制凝灰岩（Polished Tuff）
+- `polished_tuff_slab` 磨制凝灰岩台阶（Polished Tuff Slab）
+- `polished_tuff_stairs` 磨制凝灰岩楼梯（Polished Tuff Stairs）
+- `polished_tuff_wall` 磨制凝灰岩墙（Polished Tuff Wall）
+- `prismarine` 海晶石（Prismarine）
+- `prismarine_brick_slab` 海晶石砖台阶（Prismarine Brick Slab）
+- `prismarine_brick_stairs` 海晶石砖楼梯（Prismarine Brick Stairs）
+- `prismarine_bricks` 海晶石砖（Prismarine Bricks）
+- `prismarine_slab` 海晶石台阶（Prismarine Slab）
+- `prismarine_stairs` 海晶石楼梯（Prismarine Stairs）
+- `prismarine_wall` 海晶石墙（Prismarine Wall）
+- `purpur_block` 紫珀块（Purpur Block）
+- `purpur_pillar` 紫珀柱（Purpur Pillar）
+- `purpur_slab` 紫珀台阶（Purpur Slab）
+- `purpur_stairs` 紫珀楼梯（Purpur Stairs）
+- `quartz_bricks` 石英砖（Quartz Bricks）
+- `quartz_pillar` 石英柱（Quartz Pillar）
+- `quartz_slab` 石英台阶（Quartz Slab）
+- `quartz_stairs` 石英楼梯（Quartz Stairs）
+- `repeating_command_block` 循环型命令方块（Repeating Command Block）
+- `resin_brick_slab` 树脂砖台阶（Resin Brick Slab）
+- `resin_brick_stairs` 树脂砖楼梯（Resin Brick Stairs）
+- `resin_brick_wall` 树脂砖墙（Resin Brick Wall）
+- `resin_bricks` 树脂砖块（Resin Bricks）
+- `sandstone_slab` 砂岩台阶（Sandstone Slab）
+- `sandstone_stairs` 砂岩楼梯（Sandstone Stairs）
+- `sandstone_wall` 砂岩墙（Sandstone Wall）
+- `smooth_quartz` 平滑石英块（Smooth Quartz Block）
+- `smooth_quartz_slab` 平滑石英台阶（Smooth Quartz Slab）
+- `smooth_quartz_stairs` 平滑石英楼梯（Smooth Quartz Stairs）
+- `smooth_red_sandstone` 平滑红砂岩（Smooth Red Sandstone）
+- `smooth_red_sandstone_slab` 平滑红砂岩台阶（Smooth Red Sandstone Slab）
+- `smooth_red_sandstone_stairs` 平滑红砂岩楼梯（Smooth Red Sandstone Stairs）
+- `smooth_sandstone` 平滑砂岩（Smooth Sandstone）
+- `smooth_sandstone_slab` 平滑砂岩台阶（Smooth Sandstone Slab）
+- `smooth_sandstone_stairs` 平滑砂岩楼梯（Smooth Sandstone Stairs）
+- `smooth_stone` 平滑石头（Smooth Stone）
+- `smooth_stone_slab` 平滑石头台阶（Smooth Stone Slab）
+- `spruce_fence` 云杉木栅栏（Spruce Fence）
+- `spruce_planks` 云杉木板（Spruce Planks）
+- `spruce_slab` 云杉木台阶（Spruce Slab）
+- `spruce_stairs` 云杉木楼梯（Spruce Stairs）
+- `stone_brick_slab` 石砖台阶（Stone Brick Slab）
+- `stone_brick_stairs` 石砖楼梯（Stone Brick Stairs）
+- `stone_brick_wall` 石砖墙（Stone Brick Wall）
+- `stone_bricks` 石砖（Stone Bricks）
+- `stone_slab` 石头台阶（Stone Slab）
+- `stone_stairs` 石头楼梯（Stone Stairs）
+- `stripped_bamboo_block` 去皮竹块（Block of Stripped Bamboo）
+- `structure_block` 结构方块（Structure Block）
+- `sulfur_brick_slab` 硫磺砖台阶（Sulfur Brick Slab）
+- `sulfur_brick_stairs` 硫磺砖楼梯（Sulfur Brick Stairs）
+- `sulfur_brick_wall` 硫磺砖墙（Sulfur Brick Wall）
+- `sulfur_bricks` 硫磺砖（Sulfur Bricks）
+- `sulfur_slab` 硫磺台阶（Sulfur Slab）
+- `sulfur_stairs` 硫磺楼梯（Sulfur Stairs）
+- `sulfur_wall` 硫磺墙（Sulfur Wall）
+- `test_block` 测试方块（Test Block）
+- `test_instance_block` 测试实例方块（Test Instance Block）
+- `tube_coral_block` 管珊瑚块（Tube Coral Block）
+- `tuff_brick_slab` 凝灰岩砖台阶（Tuff Brick Slab）
+- `tuff_brick_stairs` 凝灰岩砖楼梯（Tuff Brick Stairs）
+- `tuff_brick_wall` 凝灰岩砖墙（Tuff Brick Wall）
+- `tuff_bricks` 凝灰岩砖（Tuff Bricks）
+- `tuff_slab` 凝灰岩台阶（Tuff Slab）
+- `tuff_stairs` 凝灰岩楼梯（Tuff Stairs）
+- `tuff_wall` 凝灰岩墙（Tuff Wall）
+- `warped_fence` 诡异木栅栏（Warped Fence）
+- `warped_planks` 诡异木板（Warped Planks）
+- `warped_slab` 诡异木台阶（Warped Slab）
+- `warped_stairs` 诡异木楼梯（Warped Stairs）
+- `warped_wart_block` 诡异疣块（Warped Wart Block）
+- `waxed_copper_bars` 涂蜡的铜栏杆（Waxed Copper Bars）
+- `waxed_copper_chain` 涂蜡的铜链（Waxed Copper Chain）
+- `waxed_copper_grate` 涂蜡的铜格栅（Waxed Copper Grate）
+- `waxed_cut_copper_slab` 涂蜡的切制铜台阶（Waxed Cut Copper Slab）
+- `waxed_cut_copper_stairs` 涂蜡的切制铜楼梯（Waxed Cut Copper Stairs）
+- `waxed_exposed_copper_bars` 涂蜡的斑驳铜栏杆（Waxed Exposed Copper Bars）
+- `waxed_exposed_copper_chain` 涂蜡的斑驳铜链（Waxed Exposed Copper Chain）
+- `waxed_exposed_copper_grate` 涂蜡的斑驳铜格栅（Waxed Exposed Copper Grate）
+- `waxed_exposed_cut_copper_slab` 涂蜡的斑驳切制铜台阶（Waxed Exposed Cut Copper Slab）
+- `waxed_exposed_cut_copper_stairs` 涂蜡的斑驳切制铜楼梯（Waxed Exposed Cut Copper Stairs）
+- `waxed_oxidized_copper_bars` 涂蜡的氧化铜栏杆（Waxed Oxidized Copper Bars）
+- `waxed_oxidized_copper_chain` 涂蜡的氧化铜链（Waxed Oxidized Copper Chain）
+- `waxed_oxidized_copper_grate` 涂蜡的氧化铜格栅（Waxed Oxidized Copper Grate）
+- `waxed_oxidized_cut_copper_slab` 涂蜡的氧化切制铜台阶（Waxed Oxidized Cut Copper Slab）
+- `waxed_oxidized_cut_copper_stairs` 涂蜡的氧化切制铜楼梯（Waxed Oxidized Cut Copper Stairs）
+- `waxed_weathered_copper_bars` 涂蜡的锈蚀铜栏杆（Waxed Weathered Copper Bars）
+- `waxed_weathered_copper_chain` 涂蜡的锈蚀铜链（Waxed Weathered Copper Chain）
+- `waxed_weathered_copper_grate` 涂蜡的锈蚀铜格栅（Waxed Weathered Copper Grate）
+- `waxed_weathered_cut_copper_slab` 涂蜡的锈蚀切制铜台阶（Waxed Weathered Cut Copper Slab）
+- `waxed_weathered_cut_copper_stairs` 涂蜡的锈蚀切制铜楼梯（Waxed Weathered Cut Copper Stairs）
+- `weathered_copper_bars` 锈蚀的铜栏杆（Weathered Copper Bars）
+- `weathered_copper_chain` 锈蚀的铜链（Weathered Copper Chain）
+- `weathered_copper_grate` 锈蚀的铜格栅（Weathered Copper Grate）
+- `weathered_cut_copper_slab` 锈蚀的切制铜台阶（Weathered Cut Copper Slab）
+- `weathered_cut_copper_stairs` 锈蚀的切制铜楼梯（Weathered Cut Copper Stairs）
+
+### 染色方块（coloured）· 203 个
+
+- `black_candle` 黑色蜡烛（Black Candle）
+- `black_carpet` 黑色地毯（Black Carpet）
+- `black_concrete` 黑色混凝土（Black Concrete）
+- `black_concrete_powder` 黑色混凝土粉末（Black Concrete Powder）
+- `black_dye` 黑色染料（Black Dye）
+- `black_glazed_terracotta` 黑色带釉陶瓦（Black Glazed Terracotta）
+- `black_harness` 黑色挽具（Black Harness）
+- `black_stained_glass` 黑色染色玻璃（Black Stained Glass）
+- `black_stained_glass_pane` 黑色染色玻璃板（Black Stained Glass Pane）
+- `black_terracotta` 黑色陶瓦（Black Terracotta）
+- `black_wool` 黑色羊毛（Black Wool）
+- `blue_candle` 蓝色蜡烛（Blue Candle）
+- `blue_carpet` 蓝色地毯（Blue Carpet）
+- `blue_concrete` 蓝色混凝土（Blue Concrete）
+- `blue_concrete_powder` 蓝色混凝土粉末（Blue Concrete Powder）
+- `blue_dye` 蓝色染料（Blue Dye）
+- `blue_egg` 蓝色鸡蛋（Blue Egg）
+- `blue_glazed_terracotta` 蓝色带釉陶瓦（Blue Glazed Terracotta）
+- `blue_harness` 蓝色挽具（Blue Harness）
+- `blue_ice` 蓝冰（Blue Ice）
+- `blue_orchid` 兰花（Blue Orchid）
+- `blue_stained_glass` 蓝色染色玻璃（Blue Stained Glass）
+- `blue_stained_glass_pane` 蓝色染色玻璃板（Blue Stained Glass Pane）
+- `blue_terracotta` 蓝色陶瓦（Blue Terracotta）
+- `blue_wool` 蓝色羊毛（Blue Wool）
+- `brown_candle` 棕色蜡烛（Brown Candle）
+- `brown_carpet` 棕色地毯（Brown Carpet）
+- `brown_concrete` 棕色混凝土（Brown Concrete）
+- `brown_concrete_powder` 棕色混凝土粉末（Brown Concrete Powder）
+- `brown_dye` 棕色染料（Brown Dye）
+- `brown_egg` 棕色鸡蛋（Brown Egg）
+- `brown_glazed_terracotta` 棕色带釉陶瓦（Brown Glazed Terracotta）
+- `brown_harness` 棕色挽具（Brown Harness）
+- `brown_mushroom` 棕色蘑菇（Brown Mushroom）
+- `brown_mushroom_block` 棕色蘑菇方块（Brown Mushroom Block）
+- `brown_stained_glass` 棕色染色玻璃（Brown Stained Glass）
+- `brown_stained_glass_pane` 棕色染色玻璃板（Brown Stained Glass Pane）
+- `brown_terracotta` 棕色陶瓦（Brown Terracotta）
+- `brown_wool` 棕色羊毛（Brown Wool）
+- `cyan_candle` 青色蜡烛（Cyan Candle）
+- `cyan_carpet` 青色地毯（Cyan Carpet）
+- `cyan_concrete` 青色混凝土（Cyan Concrete）
+- `cyan_concrete_powder` 青色混凝土粉末（Cyan Concrete Powder）
+- `cyan_dye` 青色染料（Cyan Dye）
+- `cyan_glazed_terracotta` 青色带釉陶瓦（Cyan Glazed Terracotta）
+- `cyan_harness` 青色挽具（Cyan Harness）
+- `cyan_stained_glass` 青色染色玻璃（Cyan Stained Glass）
+- `cyan_stained_glass_pane` 青色染色玻璃板（Cyan Stained Glass Pane）
+- `cyan_terracotta` 青色陶瓦（Cyan Terracotta）
+- `cyan_wool` 青色羊毛（Cyan Wool）
+- `glass` 玻璃（Glass）
+- `glass_pane` 玻璃板（Glass Pane）
+- `gray_candle` 灰色蜡烛（Gray Candle）
+- `gray_carpet` 灰色地毯（Gray Carpet）
+- `gray_concrete` 灰色混凝土（Gray Concrete）
+- `gray_concrete_powder` 灰色混凝土粉末（Gray Concrete Powder）
+- `gray_dye` 灰色染料（Gray Dye）
+- `gray_glazed_terracotta` 灰色带釉陶瓦（Gray Glazed Terracotta）
+- `gray_harness` 灰色挽具（Gray Harness）
+- `gray_stained_glass` 灰色染色玻璃（Gray Stained Glass）
+- `gray_stained_glass_pane` 灰色染色玻璃板（Gray Stained Glass Pane）
+- `gray_terracotta` 灰色陶瓦（Gray Terracotta）
+- `gray_wool` 灰色羊毛（Gray Wool）
+- `green_candle` 绿色蜡烛（Green Candle）
+- `green_carpet` 绿色地毯（Green Carpet）
+- `green_concrete` 绿色混凝土（Green Concrete）
+- `green_concrete_powder` 绿色混凝土粉末（Green Concrete Powder）
+- `green_dye` 绿色染料（Green Dye）
+- `green_glazed_terracotta` 绿色带釉陶瓦（Green Glazed Terracotta）
+- `green_harness` 绿色挽具（Green Harness）
+- `green_stained_glass` 绿色染色玻璃（Green Stained Glass）
+- `green_stained_glass_pane` 绿色染色玻璃板（Green Stained Glass Pane）
+- `green_terracotta` 绿色陶瓦（Green Terracotta）
+- `green_wool` 绿色羊毛（Green Wool）
+- `light_blue_candle` 淡蓝色蜡烛（Light Blue Candle）
+- `light_blue_carpet` 淡蓝色地毯（Light Blue Carpet）
+- `light_blue_concrete` 淡蓝色混凝土（Light Blue Concrete）
+- `light_blue_concrete_powder` 淡蓝色混凝土粉末（Light Blue Concrete Powder）
+- `light_blue_dye` 淡蓝色染料（Light Blue Dye）
+- `light_blue_glazed_terracotta` 淡蓝色带釉陶瓦（Light Blue Glazed Terracotta）
+- `light_blue_harness` 淡蓝色挽具（Light Blue Harness）
+- `light_blue_stained_glass` 淡蓝色染色玻璃（Light Blue Stained Glass）
+- `light_blue_stained_glass_pane` 淡蓝色染色玻璃板（Light Blue Stained Glass Pane）
+- `light_blue_terracotta` 淡蓝色陶瓦（Light Blue Terracotta）
+- `light_blue_wool` 淡蓝色羊毛（Light Blue Wool）
+- `light_gray_candle` 淡灰色蜡烛（Light Gray Candle）
+- `light_gray_carpet` 淡灰色地毯（Light Gray Carpet）
+- `light_gray_concrete` 淡灰色混凝土（Light Gray Concrete）
+- `light_gray_concrete_powder` 淡灰色混凝土粉末（Light Gray Concrete Powder）
+- `light_gray_dye` 淡灰色染料（Light Gray Dye）
+- `light_gray_glazed_terracotta` 淡灰色带釉陶瓦（Light Gray Glazed Terracotta）
+- `light_gray_harness` 淡灰色挽具（Light Gray Harness）
+- `light_gray_stained_glass` 淡灰色染色玻璃（Light Gray Stained Glass）
+- `light_gray_stained_glass_pane` 淡灰色染色玻璃板（Light Gray Stained Glass Pane）
+- `light_gray_terracotta` 淡灰色陶瓦（Light Gray Terracotta）
+- `light_gray_wool` 淡灰色羊毛（Light Gray Wool）
+- `lime_candle` 黄绿色蜡烛（Lime Candle）
+- `lime_carpet` 黄绿色地毯（Lime Carpet）
+- `lime_concrete` 黄绿色混凝土（Lime Concrete）
+- `lime_concrete_powder` 黄绿色混凝土粉末（Lime Concrete Powder）
+- `lime_dye` 黄绿色染料（Lime Dye）
+- `lime_glazed_terracotta` 黄绿色带釉陶瓦（Lime Glazed Terracotta）
+- `lime_harness` 黄绿色挽具（Lime Harness）
+- `lime_stained_glass` 黄绿色染色玻璃（Lime Stained Glass）
+- `lime_stained_glass_pane` 黄绿色染色玻璃板（Lime Stained Glass Pane）
+- `lime_terracotta` 黄绿色陶瓦（Lime Terracotta）
+- `lime_wool` 黄绿色羊毛（Lime Wool）
+- `magenta_candle` 品红色蜡烛（Magenta Candle）
+- `magenta_carpet` 品红色地毯（Magenta Carpet）
+- `magenta_concrete` 品红色混凝土（Magenta Concrete）
+- `magenta_concrete_powder` 品红色混凝土粉末（Magenta Concrete Powder）
+- `magenta_dye` 品红色染料（Magenta Dye）
+- `magenta_glazed_terracotta` 品红色带釉陶瓦（Magenta Glazed Terracotta）
+- `magenta_harness` 品红色挽具（Magenta Harness）
+- `magenta_stained_glass` 品红色染色玻璃（Magenta Stained Glass）
+- `magenta_stained_glass_pane` 品红色染色玻璃板（Magenta Stained Glass Pane）
+- `magenta_terracotta` 品红色陶瓦（Magenta Terracotta）
+- `magenta_wool` 品红色羊毛（Magenta Wool）
+- `moss_carpet` 覆地苔藓（Moss Carpet）
+- `orange_candle` 橙色蜡烛（Orange Candle）
+- `orange_carpet` 橙色地毯（Orange Carpet）
+- `orange_concrete` 橙色混凝土（Orange Concrete）
+- `orange_concrete_powder` 橙色混凝土粉末（Orange Concrete Powder）
+- `orange_dye` 橙色染料（Orange Dye）
+- `orange_glazed_terracotta` 橙色带釉陶瓦（Orange Glazed Terracotta）
+- `orange_harness` 橙色挽具（Orange Harness）
+- `orange_stained_glass` 橙色染色玻璃（Orange Stained Glass）
+- `orange_stained_glass_pane` 橙色染色玻璃板（Orange Stained Glass Pane）
+- `orange_terracotta` 橙色陶瓦（Orange Terracotta）
+- `orange_tulip` 橙色郁金香（Orange Tulip）
+- `orange_wool` 橙色羊毛（Orange Wool）
+- `pale_moss_carpet` 苍白覆地苔藓（Pale Moss Carpet）
+- `pink_candle` 粉红色蜡烛（Pink Candle）
+- `pink_carpet` 粉红色地毯（Pink Carpet）
+- `pink_concrete` 粉红色混凝土（Pink Concrete）
+- `pink_concrete_powder` 粉红色混凝土粉末（Pink Concrete Powder）
+- `pink_dye` 粉红色染料（Pink Dye）
+- `pink_glazed_terracotta` 粉红色带釉陶瓦（Pink Glazed Terracotta）
+- `pink_harness` 粉红色挽具（Pink Harness）
+- `pink_petals` 粉红色花簇（Pink Petals）
+- `pink_stained_glass` 粉红色染色玻璃（Pink Stained Glass）
+- `pink_stained_glass_pane` 粉红色染色玻璃板（Pink Stained Glass Pane）
+- `pink_terracotta` 粉红色陶瓦（Pink Terracotta）
+- `pink_tulip` 粉红色郁金香（Pink Tulip）
+- `pink_wool` 粉红色羊毛（Pink Wool）
+- `purple_candle` 紫色蜡烛（Purple Candle）
+- `purple_carpet` 紫色地毯（Purple Carpet）
+- `purple_concrete` 紫色混凝土（Purple Concrete）
+- `purple_concrete_powder` 紫色混凝土粉末（Purple Concrete Powder）
+- `purple_dye` 紫色染料（Purple Dye）
+- `purple_glazed_terracotta` 紫色带釉陶瓦（Purple Glazed Terracotta）
+- `purple_harness` 紫色挽具（Purple Harness）
+- `purple_stained_glass` 紫色染色玻璃（Purple Stained Glass）
+- `purple_stained_glass_pane` 紫色染色玻璃板（Purple Stained Glass Pane）
+- `purple_terracotta` 紫色陶瓦（Purple Terracotta）
+- `purple_wool` 紫色羊毛（Purple Wool）
+- `red_candle` 红色蜡烛（Red Candle）
+- `red_carpet` 红色地毯（Red Carpet）
+- `red_concrete` 红色混凝土（Red Concrete）
+- `red_concrete_powder` 红色混凝土粉末（Red Concrete Powder）
+- `red_dye` 红色染料（Red Dye）
+- `red_glazed_terracotta` 红色带釉陶瓦（Red Glazed Terracotta）
+- `red_harness` 红色挽具（Red Harness）
+- `red_mushroom` 红色蘑菇（Red Mushroom）
+- `red_mushroom_block` 红色蘑菇方块（Red Mushroom Block）
+- `red_nether_brick_slab` 红色下界砖台阶（Red Nether Brick Slab）
+- `red_nether_brick_stairs` 红色下界砖楼梯（Red Nether Brick Stairs）
+- `red_nether_brick_wall` 红色下界砖墙（Red Nether Brick Wall）
+- `red_nether_bricks` 红色下界砖块（Red Nether Bricks）
+- `red_sand` 红沙（Red Sand）
+- `red_sandstone` 红砂岩（Red Sandstone）
+- `red_sandstone_slab` 红砂岩台阶（Red Sandstone Slab）
+- `red_sandstone_stairs` 红砂岩楼梯（Red Sandstone Stairs）
+- `red_sandstone_wall` 红砂岩墙（Red Sandstone Wall）
+- `red_stained_glass` 红色染色玻璃（Red Stained Glass）
+- `red_stained_glass_pane` 红色染色玻璃板（Red Stained Glass Pane）
+- `red_terracotta` 红色陶瓦（Red Terracotta）
+- `red_tulip` 红色郁金香（Red Tulip）
+- `red_wool` 红色羊毛（Red Wool）
+- `terracotta` 陶瓦（Terracotta）
+- `white_candle` 白色蜡烛（White Candle）
+- `white_carpet` 白色地毯（White Carpet）
+- `white_concrete` 白色混凝土（White Concrete）
+- `white_concrete_powder` 白色混凝土粉末（White Concrete Powder）
+- `white_dye` 白色染料（White Dye）
+- `white_glazed_terracotta` 白色带釉陶瓦（White Glazed Terracotta）
+- `white_harness` 白色挽具（White Harness）
+- `white_stained_glass` 白色染色玻璃（White Stained Glass）
+- `white_stained_glass_pane` 白色染色玻璃板（White Stained Glass Pane）
+- `white_terracotta` 白色陶瓦（White Terracotta）
+- `white_tulip` 白色郁金香（White Tulip）
+- `white_wool` 白色羊毛（White Wool）
+- `yellow_candle` 黄色蜡烛（Yellow Candle）
+- `yellow_carpet` 黄色地毯（Yellow Carpet）
+- `yellow_concrete` 黄色混凝土（Yellow Concrete）
+- `yellow_concrete_powder` 黄色混凝土粉末（Yellow Concrete Powder）
+- `yellow_dye` 黄色染料（Yellow Dye）
+- `yellow_glazed_terracotta` 黄色带釉陶瓦（Yellow Glazed Terracotta）
+- `yellow_harness` 黄色挽具（Yellow Harness）
+- `yellow_stained_glass` 黄色染色玻璃（Yellow Stained Glass）
+- `yellow_stained_glass_pane` 黄色染色玻璃板（Yellow Stained Glass Pane）
+- `yellow_terracotta` 黄色陶瓦（Yellow Terracotta）
+- `yellow_wool` 黄色羊毛（Yellow Wool）
+
+### 战斗（combat）· 85 个
+
+- `arrow` 箭（Arrow）
+- `bow` 弓（Bow）
+- `chainmail_boots` 锁链靴子（Chainmail Boots）
+- `chainmail_chestplate` 锁链胸甲（Chainmail Chestplate）
+- `chainmail_helmet` 锁链头盔（Chainmail Helmet）
+- `chainmail_leggings` 锁链护腿（Chainmail Leggings）
+- `copper_axe` 铜斧（Copper Axe）
+- `copper_boots` 铜靴子（Copper Boots）
+- `copper_chestplate` 铜胸甲（Copper Chestplate）
+- `copper_helmet` 铜头盔（Copper Helmet）
+- `copper_hoe` 铜锄（Copper Hoe）
+- `copper_horse_armor` 铜马铠（Copper Horse Armor）
+- `copper_leggings` 铜护腿（Copper Leggings）
+- `copper_pickaxe` 铜镐（Copper Pickaxe）
+- `copper_shovel` 铜锹（Copper Shovel）
+- `copper_spear` 铜矛（Copper Spear）
+- `copper_sword` 铜剑（Copper Sword）
+- `crossbow` 弩（Crossbow）
+- `diamond_axe` 钻石斧（Diamond Axe）
+- `diamond_boots` 钻石靴子（Diamond Boots）
+- `diamond_chestplate` 钻石胸甲（Diamond Chestplate）
+- `diamond_helmet` 钻石头盔（Diamond Helmet）
+- `diamond_hoe` 钻石锄（Diamond Hoe）
+- `diamond_horse_armor` 钻石马铠（Diamond Horse Armor）
+- `diamond_leggings` 钻石护腿（Diamond Leggings）
+- `diamond_pickaxe` 钻石镐（Diamond Pickaxe）
+- `diamond_shovel` 钻石锹（Diamond Shovel）
+- `diamond_spear` 钻石矛（Diamond Spear）
+- `diamond_sword` 钻石剑（Diamond Sword）
+- `golden_axe` 金斧（Golden Axe）
+- `golden_boots` 金靴子（Golden Boots）
+- `golden_chestplate` 金胸甲（Golden Chestplate）
+- `golden_helmet` 金头盔（Golden Helmet）
+- `golden_hoe` 金锄（Golden Hoe）
+- `golden_horse_armor` 金马铠（Golden Horse Armor）
+- `golden_leggings` 金护腿（Golden Leggings）
+- `golden_pickaxe` 金镐（Golden Pickaxe）
+- `golden_shovel` 金锹（Golden Shovel）
+- `golden_spear` 金矛（Golden Spear）
+- `golden_sword` 金剑（Golden Sword）
+- `iron_axe` 铁斧（Iron Axe）
+- `iron_boots` 铁靴子（Iron Boots）
+- `iron_chestplate` 铁胸甲（Iron Chestplate）
+- `iron_helmet` 铁头盔（Iron Helmet）
+- `iron_hoe` 铁锄（Iron Hoe）
+- `iron_horse_armor` 铁马铠（Iron Horse Armor）
+- `iron_leggings` 铁护腿（Iron Leggings）
+- `iron_pickaxe` 铁镐（Iron Pickaxe）
+- `iron_shovel` 铁锹（Iron Shovel）
+- `iron_spear` 铁矛（Iron Spear）
+- `iron_sword` 铁剑（Iron Sword）
+- `leather_boots` 皮革靴子（Leather Boots）
+- `leather_chestplate` 皮革外套（Leather Tunic）
+- `leather_helmet` 皮革帽子（Leather Cap）
+- `leather_horse_armor` 皮革马铠（Leather Horse Armor）
+- `leather_leggings` 皮革裤子（Leather Pants）
+- `mace` 重锤（Mace）
+- `netherite_axe` 下界合金斧（Netherite Axe）
+- `netherite_boots` 下界合金靴子（Netherite Boots）
+- `netherite_chestplate` 下界合金胸甲（Netherite Chestplate）
+- `netherite_helmet` 下界合金头盔（Netherite Helmet）
+- `netherite_hoe` 下界合金锄（Netherite Hoe）
+- `netherite_horse_armor` 下界合金马铠（Netherite Horse Armor）
+- `netherite_leggings` 下界合金护腿（Netherite Leggings）
+- `netherite_pickaxe` 下界合金镐（Netherite Pickaxe）
+- `netherite_shovel` 下界合金锹（Netherite Shovel）
+- `netherite_spear` 下界合金矛（Netherite Spear）
+- `netherite_sword` 下界合金剑（Netherite Sword）
+- `spectral_arrow` 光灵箭（Spectral Arrow）
+- `stone_axe` 石斧（Stone Axe）
+- `stone_hoe` 石锄（Stone Hoe）
+- `stone_pickaxe` 石镐（Stone Pickaxe）
+- `stone_shovel` 石锹（Stone Shovel）
+- `stone_spear` 石矛（Stone Spear）
+- `stone_sword` 石剑（Stone Sword）
+- `tipped_arrow` 药箭（Tipped Arrow）
+- `totem_of_undying` 不死图腾（Totem of Undying）
+- `turtle_helmet` 海龟壳（Turtle Shell）
+- `wolf_armor` 狼铠（Wolf Armor）
+- `wooden_axe` 木斧（Wooden Axe）
+- `wooden_hoe` 木锄（Wooden Hoe）
+- `wooden_pickaxe` 木镐（Wooden Pickaxe）
+- `wooden_shovel` 木锹（Wooden Shovel）
+- `wooden_spear` 木矛（Wooden Spear）
+- `wooden_sword` 木剑（Wooden Sword）
+
+### 食物与饮品（food）· 49 个
+
+- `apple` 苹果（Apple）
+- `baked_potato` 烤马铃薯（Baked Potato）
+- `beef` 生牛肉（Raw Beef）
+- `beetroot` 甜菜根（Beetroot）
+- `beetroot_soup` 甜菜汤（Beetroot Soup）
+- `bread` 面包（Bread）
+- `cake` 蛋糕（Cake）
+- `carrot` 胡萝卜（Carrot）
+- `chicken` 生鸡肉（Raw Chicken）
+- `chorus_fruit` 紫颂果（Chorus Fruit）
+- `cod` 生鳕鱼（Raw Cod）
+- `cooked_beef` 牛排（Steak）
+- `cooked_chicken` 熟鸡肉（Cooked Chicken）
+- `cooked_cod` 熟鳕鱼（Cooked Cod）
+- `cooked_mutton` 熟羊肉（Cooked Mutton）
+- `cooked_porkchop` 熟猪排（Cooked Porkchop）
+- `cooked_rabbit` 熟兔肉（Cooked Rabbit）
+- `cooked_salmon` 熟鲑鱼（Cooked Salmon）
+- `cookie` 曲奇（Cookie）
+- `dragon_breath` 龙息（Dragon's Breath）
+- `dried_kelp` 干海带（Dried Kelp）
+- `enchanted_golden_apple` 附魔金苹果（Enchanted Golden Apple）
+- `experience_bottle` 附魔之瓶（Bottle o' Enchanting）
+- `glass_bottle` 玻璃瓶（Glass Bottle）
+- `glow_berries` 发光浆果（Glow Berries）
+- `golden_apple` 金苹果（Golden Apple）
+- `golden_carrot` 金胡萝卜（Golden Carrot）
+- `honey_bottle` 蜂蜜瓶（Honey Bottle）
+- `lingering_potion` 滞留药水（Lingering Potion）
+- `melon_slice` 西瓜片（Melon Slice）
+- `mushroom_stew` 蘑菇煲（Mushroom Stew）
+- `mutton` 生羊肉（Raw Mutton）
+- `ominous_bottle` 不祥之瓶（Ominous Bottle）
+- `poisonous_potato` 毒马铃薯（Poisonous Potato）
+- `popped_chorus_fruit` 爆裂紫颂果（Popped Chorus Fruit）
+- `porkchop` 生猪排（Raw Porkchop）
+- `potato` 马铃薯（Potato）
+- `potion` 药水（Potion）
+- `pufferfish` 河豚（Pufferfish）
+- `pumpkin_pie` 南瓜派（Pumpkin Pie）
+- `rabbit` 生兔肉（Raw Rabbit）
+- `rabbit_stew` 兔肉煲（Rabbit Stew）
+- `rotten_flesh` 腐肉（Rotten Flesh）
+- `salmon` 生鲑鱼（Raw Salmon）
+- `spider_eye` 蜘蛛眼（Spider Eye）
+- `splash_potion` 喷溅药水（Splash Potion）
+- `suspicious_stew` 谜之炖菜（Suspicious Stew）
+- `sweet_berries` 甜浆果（Sweet Berries）
+- `tropical_fish` 热带鱼（Tropical Fish）
+
+### 功能方块（functional）· 151 个
+
+- `acacia_door` 金合欢木门（Acacia Door）
+- `acacia_fence_gate` 金合欢木栅栏门（Acacia Fence Gate）
+- `acacia_hanging_sign` 悬挂式金合欢木告示牌（Acacia Hanging Sign）
+- `acacia_shelf` 金合欢木展示架（Acacia Shelf）
+- `acacia_sign` 金合欢木告示牌（Acacia Sign）
+- `acacia_trapdoor` 金合欢木活板门（Acacia Trapdoor）
+- `anvil` 铁砧（Anvil）
+- `armor_stand` 盔甲架（Armor Stand）
+- `bamboo_door` 竹门（Bamboo Door）
+- `bamboo_fence_gate` 竹栅栏门（Bamboo Fence Gate）
+- `bamboo_hanging_sign` 悬挂式竹告示牌（Bamboo Hanging Sign）
+- `bamboo_shelf` 竹展示架（Bamboo Shelf）
+- `bamboo_sign` 竹告示牌（Bamboo Sign）
+- `bamboo_trapdoor` 竹活板门（Bamboo Trapdoor）
+- `barrel` 木桶（Barrel）
+- `beacon` 信标（Beacon）
+- `bell` 钟（Bell）
+- `birch_door` 白桦木门（Birch Door）
+- `birch_fence_gate` 白桦木栅栏门（Birch Fence Gate）
+- `birch_hanging_sign` 悬挂式白桦木告示牌（Birch Hanging Sign）
+- `birch_shelf` 白桦木展示架（Birch Shelf）
+- `birch_sign` 白桦木告示牌（Birch Sign）
+- `birch_trapdoor` 白桦木活板门（Birch Trapdoor）
+- `black_bed` 黑色床（Black Bed）
+- `blast_furnace` 高炉（Blast Furnace）
+- `blue_bed` 蓝色床（Blue Bed）
+- `bookshelf` 书架（Bookshelf）
+- `brewing_stand` 酿造台（Brewing Stand）
+- `brown_bed` 棕色床（Brown Bed）
+- `campfire` 营火（Campfire）
+- `cartography_table` 制图台（Cartography Table）
+- `carved_pumpkin` 雕刻南瓜（Carved Pumpkin）
+- `cauldron` 炼药锅（Cauldron）
+- `cherry_door` 樱花木门（Cherry Door）
+- `cherry_fence_gate` 樱花木栅栏门（Cherry Fence Gate）
+- `cherry_hanging_sign` 悬挂式樱花木告示牌（Cherry Hanging Sign）
+- `cherry_shelf` 樱花木展示架（Cherry Shelf）
+- `cherry_sign` 樱花木告示牌（Cherry Sign）
+- `cherry_trapdoor` 樱花木活板门（Cherry Trapdoor）
+- `chipped_anvil` 开裂的铁砧（Chipped Anvil）
+- `chiseled_bookshelf` 雕纹书架（Chiseled Bookshelf）
+- `composter` 堆肥桶（Composter）
+- `copper_door` 铜门（Copper Door）
+- `copper_trapdoor` 铜活板门（Copper Trapdoor）
+- `crafting_table` 工作台（Crafting Table）
+- `crimson_door` 绯红木门（Crimson Door）
+- `crimson_fence_gate` 绯红木栅栏门（Crimson Fence Gate）
+- `crimson_hanging_sign` 悬挂式绯红木告示牌（Crimson Hanging Sign）
+- `crimson_shelf` 绯红木展示架（Crimson Shelf）
+- `crimson_sign` 绯红木告示牌（Crimson Sign）
+- `crimson_trapdoor` 绯红木活板门（Crimson Trapdoor）
+- `cyan_bed` 青色床（Cyan Bed）
+- `damaged_anvil` 损坏的铁砧（Damaged Anvil）
+- `dark_oak_door` 深色橡木门（Dark Oak Door）
+- `dark_oak_fence_gate` 深色橡木栅栏门（Dark Oak Fence Gate）
+- `dark_oak_hanging_sign` 悬挂式深色橡木告示牌（Dark Oak Hanging Sign）
+- `dark_oak_shelf` 深色橡木展示架（Dark Oak Shelf）
+- `dark_oak_sign` 深色橡木告示牌（Dark Oak Sign）
+- `dark_oak_trapdoor` 深色橡木活板门（Dark Oak Trapdoor）
+- `enchanting_table` 附魔台（Enchanting Table）
+- `end_portal_frame` 末地传送门框架（End Portal Frame）
+- `end_rod` 末地烛（End Rod）
+- `exposed_copper_door` 斑驳的铜门（Exposed Copper Door）
+- `exposed_copper_trapdoor` 斑驳的铜活板门（Exposed Copper Trapdoor）
+- `fletching_table` 制箭台（Fletching Table）
+- `flower_pot` 花盆（Flower Pot）
+- `furnace` 熔炉（Furnace）
+- `glow_item_frame` 荧光物品展示框（Glow Item Frame）
+- `gray_bed` 灰色床（Gray Bed）
+- `green_bed` 绿色床（Green Bed）
+- `grindstone` 砂轮（Grindstone）
+- `iron_door` 铁门（Iron Door）
+- `iron_trapdoor` 铁活板门（Iron Trapdoor）
+- `item_frame` 物品展示框（Item Frame）
+- `jack_o_lantern` 南瓜灯（Jack o'Lantern）
+- `jungle_door` 丛林木门（Jungle Door）
+- `jungle_fence_gate` 丛林木栅栏门（Jungle Fence Gate）
+- `jungle_hanging_sign` 悬挂式丛林木告示牌（Jungle Hanging Sign）
+- `jungle_shelf` 丛林木展示架（Jungle Shelf）
+- `jungle_sign` 丛林木告示牌（Jungle Sign）
+- `jungle_trapdoor` 丛林木活板门（Jungle Trapdoor）
+- `ladder` 梯子（Ladder）
+- `lantern` 灯笼（Lantern）
+- `lectern` 讲台（Lectern）
+- `light_blue_bed` 淡蓝色床（Light Blue Bed）
+- `light_gray_bed` 淡灰色床（Light Gray Bed）
+- `lime_bed` 黄绿色床（Lime Bed）
+- `lodestone` 磁石（Lodestone）
+- `loom` 织布机（Loom）
+- `magenta_bed` 品红色床（Magenta Bed）
+- `mangrove_door` 红树木门（Mangrove Door）
+- `mangrove_fence_gate` 红树木栅栏门（Mangrove Fence Gate）
+- `mangrove_hanging_sign` 悬挂式红树木告示牌（Mangrove Hanging Sign）
+- `mangrove_shelf` 红树木展示架（Mangrove Shelf）
+- `mangrove_sign` 红树木告示牌（Mangrove Sign）
+- `mangrove_trapdoor` 红树木活板门（Mangrove Trapdoor）
+- `oak_door` 橡木门（Oak Door）
+- `oak_fence_gate` 橡木栅栏门（Oak Fence Gate）
+- `oak_hanging_sign` 悬挂式橡木告示牌（Oak Hanging Sign）
+- `oak_shelf` 橡木展示架（Oak Shelf）
+- `oak_sign` 橡木告示牌（Oak Sign）
+- `oak_trapdoor` 橡木活板门（Oak Trapdoor）
+- `orange_bed` 橙色床（Orange Bed）
+- `oxidized_copper_door` 氧化的铜门（Oxidized Copper Door）
+- `oxidized_copper_trapdoor` 氧化的铜活板门（Oxidized Copper Trapdoor）
+- `painting` 画（Painting）
+- `pale_oak_door` 苍白橡木门（Pale Oak Door）
+- `pale_oak_fence_gate` 苍白橡木栅栏门（Pale Oak Fence Gate）
+- `pale_oak_hanging_sign` 悬挂式苍白橡木告示牌（Pale Oak Hanging Sign）
+- `pale_oak_shelf` 苍白橡木展示架（Pale Oak Shelf）
+- `pale_oak_sign` 苍白橡木告示牌（Pale Oak Sign）
+- `pale_oak_trapdoor` 苍白橡木活板门（Pale Oak Trapdoor）
+- `pink_bed` 粉红色床（Pink Bed）
+- `purple_bed` 紫色床（Purple Bed）
+- `red_bed` 红色床（Red Bed）
+- `respawn_anchor` 重生锚（Respawn Anchor）
+- `scaffolding` 脚手架（Scaffolding）
+- `smithing_table` 锻造台（Smithing Table）
+- `smoker` 烟熏炉（Smoker）
+- `soul_campfire` 灵魂营火（Soul Campfire）
+- `soul_lantern` 灵魂灯笼（Soul Lantern）
+- `soul_torch` 灵魂火把（Soul Torch）
+- `spawner` 刷怪笼（Monster Spawner）
+- `spruce_door` 云杉木门（Spruce Door）
+- `spruce_fence_gate` 云杉木栅栏门（Spruce Fence Gate）
+- `spruce_hanging_sign` 悬挂式云杉木告示牌（Spruce Hanging Sign）
+- `spruce_shelf` 云杉木展示架（Spruce Shelf）
+- `spruce_sign` 云杉木告示牌（Spruce Sign）
+- `spruce_trapdoor` 云杉木活板门（Spruce Trapdoor）
+- `stonecutter` 切石机（Stonecutter）
+- `torch` 火把（Torch）
+- `trial_spawner` 试炼刷怪笼（Trial Spawner）
+- `vault` 宝库（Vault）
+- `warped_door` 诡异木门（Warped Door）
+- `warped_fence_gate` 诡异木栅栏门（Warped Fence Gate）
+- `warped_hanging_sign` 悬挂式诡异木告示牌（Warped Hanging Sign）
+- `warped_shelf` 诡异木展示架（Warped Shelf）
+- `warped_sign` 诡异木告示牌（Warped Sign）
+- `warped_trapdoor` 诡异木活板门（Warped Trapdoor）
+- `waxed_copper_door` 涂蜡的铜门（Waxed Copper Door）
+- `waxed_copper_trapdoor` 涂蜡的铜活板门（Waxed Copper Trapdoor）
+- `waxed_exposed_copper_door` 涂蜡的斑驳铜门（Waxed Exposed Copper Door）
+- `waxed_exposed_copper_trapdoor` 涂蜡的斑驳铜活板门（Waxed Exposed Copper Trapdoor）
+- `waxed_oxidized_copper_door` 涂蜡的氧化铜门（Waxed Oxidized Copper Door）
+- `waxed_oxidized_copper_trapdoor` 涂蜡的氧化铜活板门（Waxed Oxidized Copper Trapdoor）
+- `waxed_weathered_copper_door` 涂蜡的锈蚀铜门（Waxed Weathered Copper Door）
+- `waxed_weathered_copper_trapdoor` 涂蜡的锈蚀铜活板门（Waxed Weathered Copper Trapdoor）
+- `weathered_copper_door` 锈蚀的铜门（Weathered Copper Door）
+- `weathered_copper_trapdoor` 锈蚀的铜活板门（Weathered Copper Trapdoor）
+- `white_bed` 白色床（White Bed）
+- `yellow_bed` 黄色床（Yellow Bed）
+
+### 材料（ingredients）· 105 个
+
+- `amethyst_shard` 紫水晶碎片（Amethyst Shard）
+- `angler_pottery_sherd` 垂钓纹样陶片（Angler Pottery Sherd）
+- `archer_pottery_sherd` 弓箭纹样陶片（Archer Pottery Sherd）
+- `armadillo_scute` 犰狳鳞甲（Armadillo Scute）
+- `arms_up_pottery_sherd` 举臂纹样陶片（Arms Up Pottery Sherd）
+- `blade_pottery_sherd` 利刃纹样陶片（Blade Pottery Sherd）
+- `blaze_powder` 烈焰粉（Blaze Powder）
+- `blaze_rod` 烈焰棒（Blaze Rod）
+- `bolt_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `bone` 骨头（Bone）
+- `bone_meal` 骨粉（Bone Meal）
+- `breeze_rod` 旋风棒（Breeze Rod）
+- `brewer_pottery_sherd` 佳酿纹样陶片（Brewer Pottery Sherd）
+- `brick` 红砖（Brick）
+- `burn_pottery_sherd` 烈焰纹样陶片（Burn Pottery Sherd）
+- `charcoal` 木炭（Charcoal）
+- `clay_ball` 黏土球（Clay Ball）
+- `coal` 煤炭（Coal）
+- `coast_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `copper_ingot` 铜锭（Copper Ingot）
+- `copper_nugget` 铜粒（Copper Nugget）
+- `danger_pottery_sherd` 危机纹样陶片（Danger Pottery Sherd）
+- `diamond` 钻石（Diamond）
+- `dragon_egg` 龙蛋（Dragon Egg）
+- `dune_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `echo_shard` 回响碎片（Echo Shard）
+- `egg` 鸡蛋（Egg）
+- `emerald` 绿宝石（Emerald）
+- `end_crystal` 末地水晶（End Crystal）
+- `ender_eye` 末影之眼（Eye of Ender）
+- `ender_pearl` 末影珍珠（Ender Pearl）
+- `explorer_pottery_sherd` 探险纹样陶片（Explorer Pottery Sherd）
+- `eye_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `feather` 羽毛（Feather）
+- `fermented_spider_eye` 发酵蛛眼（Fermented Spider Eye）
+- `firework_star` 烟火之星（Firework Star）
+- `flint` 燧石（Flint）
+- `flow_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `flow_pottery_sherd` 涡流纹样陶片（Flow Pottery Sherd）
+- `friend_pottery_sherd` 挚友纹样陶片（Friend Pottery Sherd）
+- `ghast_tear` 恶魂之泪（Ghast Tear）
+- `glow_ink_sac` 荧光墨囊（Glow Ink Sac）
+- `glowstone_dust` 荧石粉（Glowstone Dust）
+- `gold_ingot` 金锭（Gold Ingot）
+- `gold_nugget` 金粒（Gold Nugget）
+- `gunpowder` 火药（Gunpowder）
+- `guster_pottery_sherd` 旋风纹样陶片（Guster Pottery Sherd）
+- `heart_of_the_sea` 海洋之心（Heart of the Sea）
+- `heart_pottery_sherd` 爱心纹样陶片（Heart Pottery Sherd）
+- `heartbreak_pottery_sherd` 心碎纹样陶片（Heartbreak Pottery Sherd）
+- `heavy_core` 沉重核心（Heavy Core）
+- `honeycomb` 蜜脾（Honeycomb）
+- `host_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `howl_pottery_sherd` 狼嚎纹样陶片（Howl Pottery Sherd）
+- `ink_sac` 墨囊（Ink Sac）
+- `iron_ingot` 铁锭（Iron Ingot）
+- `iron_nugget` 铁粒（Iron Nugget）
+- `lapis_lazuli` 青金石（Lapis Lazuli）
+- `leather` 皮革（Leather）
+- `magma_cream` 岩浆膏（Magma Cream）
+- `miner_pottery_sherd` 采矿纹样陶片（Miner Pottery Sherd）
+- `mourner_pottery_sherd` 悲恸纹样陶片（Mourner Pottery Sherd）
+- `nautilus_shell` 鹦鹉螺壳（Nautilus Shell）
+- `nether_brick` 下界砖（Nether Brick）
+- `nether_star` 下界之星（Nether Star）
+- `netherite_ingot` 下界合金锭（Netherite Ingot）
+- `netherite_scrap` 下界合金碎片（Netherite Scrap）
+- `netherite_upgrade_smithing_template` 锻造模板（Smithing Template）
+- `paper` 纸（Paper）
+- `phantom_membrane` 幻翼膜（Phantom Membrane）
+- `plenty_pottery_sherd` 富饶纹样陶片（Plenty Pottery Sherd）
+- `prismarine_crystals` 海晶砂粒（Prismarine Crystals）
+- `prismarine_shard` 海晶碎片（Prismarine Shard）
+- `prize_pottery_sherd` 珍宝纹样陶片（Prize Pottery Sherd）
+- `quartz` 下界石英（Nether Quartz）
+- `rabbit_foot` 兔子脚（Rabbit's Foot）
+- `rabbit_hide` 兔子皮（Rabbit Hide）
+- `raiser_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `raw_gold` 粗金（Raw Gold）
+- `raw_iron` 粗铁（Raw Iron）
+- `resin_brick` 树脂砖（Resin Brick）
+- `rib_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `scrape_pottery_sherd` 刮削纹样陶片（Scrape Pottery Sherd）
+- `sentry_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `shaper_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `sheaf_pottery_sherd` 麦捆纹样陶片（Sheaf Pottery Sherd）
+- `shelter_pottery_sherd` 树荫纹样陶片（Shelter Pottery Sherd）
+- `silence_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `skull_pottery_sherd` 头颅纹样陶片（Skull Pottery Sherd）
+- `slime_ball` 黏液球（Slimeball）
+- `sniffer_egg` 嗅探兽蛋（Sniffer Egg）
+- `snort_pottery_sherd` 嗅探纹样陶片（Snort Pottery Sherd）
+- `snout_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `spire_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `stick` 木棍（Stick）
+- `string` 线（String）
+- `sugar` 糖（Sugar）
+- `tide_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `turtle_egg` 海龟蛋（Turtle Egg）
+- `turtle_scute` 海龟鳞甲（Turtle Scute）
+- `vex_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `ward_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `wayfinder_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `wild_armor_trim_smithing_template` 锻造模板（Smithing Template）
+- `wind_charge` 风弹（Wind Charge）
+
+### 杂项（misc）· 170 个
+
+- `acacia_boat` 金合欢木船（Acacia Boat）
+- `acacia_chest_boat` 金合欢木运输船（Acacia Boat with Chest）
+- `ancient_debris` 远古残骸（Ancient Debris）
+- `bamboo_chest_raft` 运输竹筏（Bamboo Raft with Chest）
+- `bamboo_raft` 竹筏（Bamboo Raft）
+- `barrier` 屏障（Barrier）
+- `bee_nest` 蜂巢（Bee Nest）
+- `beehive` 蜂箱（Beehive）
+- `birch_boat` 白桦木船（Birch Boat）
+- `birch_chest_boat` 白桦木运输船（Birch Boat with Chest）
+- `black_banner` 黑色旗帜（Black Banner）
+- `black_shulker_box` 黑色潜影盒（Black Shulker Box）
+- `blue_banner` 蓝色旗帜（Blue Banner）
+- `blue_shulker_box` 蓝色潜影盒（Blue Shulker Box）
+- `bordure_indented_banner_pattern` 波纹边旗帜图案（Bordure Indented Banner Pattern）
+- `bowl` 碗（Bowl）
+- `brain_coral` 脑纹珊瑚（Brain Coral）
+- `brain_coral_fan` 脑纹珊瑚扇（Brain Coral Fan）
+- `brown_banner` 棕色旗帜（Brown Banner）
+- `brown_shulker_box` 棕色潜影盒（Brown Shulker Box）
+- `bubble_coral` 气泡珊瑚（Bubble Coral）
+- `bubble_coral_fan` 气泡珊瑚扇（Bubble Coral Fan）
+- `candle` 蜡烛（Candle）
+- `chain` 锁链（Chain）
+- `cherry_boat` 樱花木船（Cherry Boat）
+- `cherry_chest_boat` 樱花木运输船（Cherry Boat with Chest）
+- `chest` 箱子（Chest）
+- `cinnabar` 朱砂（Cinnabar）
+- `closed_eyeblossom` 闭合的眼眸花（Closed Eyeblossom）
+- `cobbled_deepslate` 深板岩圆石（Cobbled Deepslate）
+- `cobweb` 蜘蛛网（Cobweb）
+- `cocoa_beans` 可可豆（Cocoa Beans）
+- `conduit` 潮涌核心（Conduit）
+- `copper_lantern` 铜灯笼（Copper Lantern）
+- `copper_nautilus_armor` 铜鹦鹉螺铠（Copper Nautilus Armor）
+- `copper_torch` 铜火把（Copper Torch）
+- `creaking_heart` 嘎枝之心（Creaking Heart）
+- `creeper_banner_pattern` 旗帜图案（Banner Pattern）
+- `creeper_head` 苦力怕的头（Creeper Head）
+- `crimson_hyphae` 绯红菌核（Crimson Hyphae）
+- `crimson_nylium` 绯红菌岩（Crimson Nylium）
+- `cyan_banner` 青色旗帜（Cyan Banner）
+- `cyan_shulker_box` 青色潜影盒（Cyan Shulker Box）
+- `dark_oak_boat` 深色橡木船（Dark Oak Boat）
+- `dark_oak_chest_boat` 深色橡木运输船（Dark Oak Boat with Chest）
+- `dead_brain_coral` 失活的脑纹珊瑚（Dead Brain Coral）
+- `dead_brain_coral_fan` 失活的脑纹珊瑚扇（Dead Brain Coral Fan）
+- `dead_bubble_coral` 失活的气泡珊瑚（Dead Bubble Coral）
+- `dead_bubble_coral_fan` 失活的气泡珊瑚扇（Dead Bubble Coral Fan）
+- `dead_fire_coral` 失活的火珊瑚（Dead Fire Coral）
+- `dead_fire_coral_fan` 失活的火珊瑚扇（Dead Fire Coral Fan）
+- `dead_horn_coral` 失活的鹿角珊瑚（Dead Horn Coral）
+- `dead_horn_coral_fan` 失活的鹿角珊瑚扇（Dead Horn Coral Fan）
+- `dead_tube_coral` 失活的管珊瑚（Dead Tube Coral）
+- `dead_tube_coral_fan` 失活的管珊瑚扇（Dead Tube Coral Fan）
+- `debug_stick` 调试棒（Debug Stick）
+- `diamond_nautilus_armor` 钻石鹦鹉螺铠（Diamond Nautilus Armor）
+- `dragon_head` 龙首（Dragon Head）
+- `dried_ghast` 失水恶魂（Dried Ghast）
+- `enchanted_book` 附魔书（Enchanted Book）
+- `ender_chest` 末影箱（Ender Chest）
+- `exposed_copper_lantern` 斑驳的铜灯笼（Exposed Copper Lantern）
+- `exposed_lightning_rod` 斑驳的避雷针（Exposed Lightning Rod）
+- `field_masoned_banner_pattern` 砖纹旗帜图案（Field Masoned Banner Pattern）
+- `fire_charge` 火焰弹（Fire Charge）
+- `fire_coral` 火珊瑚（Fire Coral）
+- `fire_coral_fan` 火珊瑚扇（Fire Coral Fan）
+- `flow_banner_pattern` 旗帜图案（Banner Pattern）
+- `flower_banner_pattern` 旗帜图案（Banner Pattern）
+- `frogspawn` 青蛙卵（Frogspawn）
+- `gilded_blackstone` 镶金黑石（Gilded Blackstone）
+- `glistering_melon_slice` 闪烁的西瓜片（Glistering Melon Slice）
+- `globe_banner_pattern` 旗帜图案（Banner Pattern）
+- `glowstone` 荧石（Glowstone）
+- `golden_dandelion` 金色蒲公英（Golden Dandelion）
+- `golden_nautilus_armor` 金鹦鹉螺铠（Golden Nautilus Armor）
+- `gray_banner` 灰色旗帜（Gray Banner）
+- `gray_shulker_box` 灰色潜影盒（Gray Shulker Box）
+- `green_banner` 绿色旗帜（Green Banner）
+- `green_shulker_box` 绿色潜影盒（Green Shulker Box）
+- `guster_banner_pattern` 旗帜图案（Banner Pattern）
+- `horn_coral` 鹿角珊瑚（Horn Coral）
+- `horn_coral_fan` 鹿角珊瑚扇（Horn Coral Fan）
+- `infested_cobblestone` 虫蚀圆石（Infested Cobblestone）
+- `infested_deepslate` 虫蚀深板岩（Infested Deepslate）
+- `infested_stone` 虫蚀石头（Infested Stone）
+- `iron_nautilus_armor` 铁鹦鹉螺铠（Iron Nautilus Armor）
+- `jigsaw` 拼图方块（Jigsaw Block）
+- `jungle_boat` 丛林木船（Jungle Boat）
+- `jungle_chest_boat` 丛林木运输船（Jungle Boat with Chest）
+- `light` 光源方块（Light）
+- `light_blue_banner` 淡蓝色旗帜（Light Blue Banner）
+- `light_blue_shulker_box` 淡蓝色潜影盒（Light Blue Shulker Box）
+- `light_gray_banner` 淡灰色旗帜（Light Gray Banner）
+- `light_gray_shulker_box` 淡灰色潜影盒（Light Gray Shulker Box）
+- `lime_banner` 黄绿色旗帜（Lime Banner）
+- `lime_shulker_box` 黄绿色潜影盒（Lime Shulker Box）
+- `magenta_banner` 品红色旗帜（Magenta Banner）
+- `magenta_shulker_box` 品红色潜影盒（Magenta Shulker Box）
+- `mangrove_boat` 红树木船（Mangrove Boat）
+- `mangrove_chest_boat` 红树木运输船（Mangrove Boat with Chest）
+- `mojang_banner_pattern` 旗帜图案（Banner Pattern）
+- `netherite_nautilus_armor` 下界合金鹦鹉螺铠（Netherite Nautilus Armor）
+- `oak_boat` 橡木船（Oak Boat）
+- `oak_chest_boat` 橡木运输船（Oak Boat with Chest）
+- `ochre_froglight` 赭黄蛙明灯（Ochre Froglight）
+- `ominous_trial_key` 不祥试炼钥匙（Ominous Trial Key）
+- `open_eyeblossom` 张开的眼眸花（Open Eyeblossom）
+- `orange_banner` 橙色旗帜（Orange Banner）
+- `orange_shulker_box` 橙色潜影盒（Orange Shulker Box）
+- `oxidized_copper_lantern` 氧化的铜灯笼（Oxidized Copper Lantern）
+- `oxidized_lightning_rod` 氧化的避雷针（Oxidized Lightning Rod）
+- `packed_mud` 泥坯（Packed Mud）
+- `pale_oak_boat` 苍白橡木船（Pale Oak Boat）
+- `pale_oak_chest_boat` 苍白橡木运输船（Pale Oak Boat with Chest）
+- `pearlescent_froglight` 珠光蛙明灯（Pearlescent Froglight）
+- `piglin_banner_pattern` 旗帜图案（Banner Pattern）
+- `pink_banner` 粉红色旗帜（Pink Banner）
+- `pink_shulker_box` 粉红色潜影盒（Pink Shulker Box）
+- `player_head` 玩家的头（Player Head）
+- `potent_sulfur` 浓硫磺（Potent Sulfur）
+- `purple_banner` 紫色旗帜（Purple Banner）
+- `purple_shulker_box` 紫色潜影盒（Purple Shulker Box）
+- `red_banner` 红色旗帜（Red Banner）
+- `red_shulker_box` 红色潜影盒（Red Shulker Box）
+- `reinforced_deepslate` 强化深板岩（Reinforced Deepslate）
+- `sea_lantern` 海晶灯（Sea Lantern）
+- `shield` 盾牌（Shield）
+- `short_dry_grass` 矮枯草丛（Short Dry Grass）
+- `shroomlight` 菌光体（Shroomlight）
+- `shulker_box` 潜影盒（Shulker Box）
+- `shulker_shell` 潜影壳（Shulker Shell）
+- `skeleton_skull` 骷髅头颅（Skeleton Skull）
+- `skull_banner_pattern` 旗帜图案（Banner Pattern）
+- `snowball` 雪球（Snowball）
+- `sponge` 海绵（Sponge）
+- `spruce_boat` 云杉木船（Spruce Boat）
+- `spruce_chest_boat` 云杉木运输船（Spruce Boat with Chest）
+- `stripped_crimson_hyphae` 去皮绯红菌核（Stripped Crimson Hyphae）
+- `stripped_warped_hyphae` 去皮诡异菌核（Stripped Warped Hyphae）
+- `structure_void` 结构空位（Structure Void）
+- `sulfur` 硫磺（Sulfur）
+- `sulfur_spike` 硫磺尖刺（Sulfur Spike）
+- `tall_dry_grass` 高枯草丛（Tall Dry Grass）
+- `tinted_glass` 遮光玻璃（Tinted Glass）
+- `trapped_chest` 陷阱箱（Trapped Chest）
+- `trial_key` 试炼钥匙（Trial Key）
+- `trident` 三叉戟（Trident）
+- `tube_coral` 管珊瑚（Tube Coral）
+- `tube_coral_fan` 管珊瑚扇（Tube Coral Fan）
+- `verdant_froglight` 青翠蛙明灯（Verdant Froglight）
+- `warped_hyphae` 诡异菌核（Warped Hyphae）
+- `warped_nylium` 诡异菌岩（Warped Nylium）
+- `waxed_copper_lantern` 涂蜡的铜灯笼（Waxed Copper Lantern）
+- `waxed_exposed_copper_lantern` 涂蜡的斑驳铜灯笼（Waxed Exposed Copper Lantern）
+- `waxed_exposed_lightning_rod` 涂蜡的斑驳避雷针（Waxed Exposed Lightning Rod）
+- `waxed_lightning_rod` 涂蜡的避雷针（Waxed Lightning Rod）
+- `waxed_oxidized_copper_lantern` 涂蜡的氧化铜灯笼（Waxed Oxidized Copper Lantern）
+- `waxed_oxidized_lightning_rod` 涂蜡的氧化避雷针（Waxed Oxidized Lightning Rod）
+- `waxed_weathered_copper_lantern` 涂蜡的锈蚀铜灯笼（Waxed Weathered Copper Lantern）
+- `waxed_weathered_lightning_rod` 涂蜡的锈蚀避雷针（Waxed Weathered Lightning Rod）
+- `weathered_copper_lantern` 锈蚀的铜灯笼（Weathered Copper Lantern）
+- `weathered_lightning_rod` 锈蚀的避雷针（Weathered Lightning Rod）
+- `wet_sponge` 湿海绵（Wet Sponge）
+- `white_banner` 白色旗帜（White Banner）
+- `white_shulker_box` 白色潜影盒（White Shulker Box）
+- `wither_skeleton_skull` 凋灵骷髅头颅（Wither Skeleton Skull）
+- `yellow_banner` 黄色旗帜（Yellow Banner）
+- `yellow_shulker_box` 黄色潜影盒（Yellow Shulker Box）
+- `zombie_head` 僵尸的头（Zombie Head）
+
+### 音乐与唱片（music）· 26 个
+
+- `disc_fragment_5` 唱片残片（Disc Fragment）
+- `goat_horn` 山羊角（Goat Horn）
+- `jukebox` 唱片机（Jukebox）
+- `music_disc_11` 音乐唱片（Music Disc）
+- `music_disc_13` 音乐唱片（Music Disc）
+- `music_disc_5` 音乐唱片（Music Disc）
+- `music_disc_blocks` 音乐唱片（Music Disc）
+- `music_disc_bounce` 音乐唱片（Bounce）（Music Disc Bounce）
+- `music_disc_cat` 音乐唱片（Music Disc）
+- `music_disc_chirp` 音乐唱片（Music Disc）
+- `music_disc_creator` 音乐唱片（Music Disc）
+- `music_disc_creator_music_box` 音乐唱片（Music Disc）
+- `music_disc_far` 音乐唱片（Music Disc）
+- `music_disc_lava_chicken` 音乐唱片（Music Disc）
+- `music_disc_mall` 音乐唱片（Music Disc）
+- `music_disc_mellohi` 音乐唱片（Music Disc）
+- `music_disc_otherside` 音乐唱片（Music Disc）
+- `music_disc_pigstep` 音乐唱片（Music Disc）
+- `music_disc_precipice` 音乐唱片（Music Disc）
+- `music_disc_relic` 音乐唱片（Music Disc）
+- `music_disc_stal` 音乐唱片（Music Disc）
+- `music_disc_strad` 音乐唱片（Music Disc）
+- `music_disc_tears` 音乐唱片（Music Disc）
+- `music_disc_wait` 音乐唱片（Music Disc）
+- `music_disc_ward` 音乐唱片（Music Disc）
+- `note_block` 音符盒（Note Block）
+
+### 自然方块（natural）· 109 个
+
+- `amethyst_block` 紫水晶块（Block of Amethyst）
+- `amethyst_cluster` 紫水晶簇（Amethyst Cluster）
+- `andesite` 安山岩（Andesite）
+- `basalt` 玄武岩（Basalt）
+- `bedrock` 基岩（Bedrock）
+- `blackstone` 黑石（Blackstone）
+- `bone_block` 骨块（Bone Block）
+- `budding_amethyst` 紫水晶母岩（Budding Amethyst）
+- `calcite` 方解石（Calcite）
+- `chiseled_copper` 雕纹铜块（Chiseled Copper）
+- `clay` 黏土（Clay）
+- `coal_block` 煤炭块（Block of Coal）
+- `coal_ore` 煤矿石（Coal Ore）
+- `coarse_dirt` 砂土（Coarse Dirt）
+- `copper_block` 铜块（Block of Copper）
+- `copper_ore` 铜矿石（Copper Ore）
+- `crying_obsidian` 哭泣的黑曜石（Crying Obsidian）
+- `cut_copper` 切制铜块（Cut Copper）
+- `deepslate` 深板岩（Deepslate）
+- `deepslate_coal_ore` 深层煤矿石（Deepslate Coal Ore）
+- `deepslate_copper_ore` 深层铜矿石（Deepslate Copper Ore）
+- `deepslate_diamond_ore` 深层钻石矿石（Deepslate Diamond Ore）
+- `deepslate_emerald_ore` 深层绿宝石矿石（Deepslate Emerald Ore）
+- `deepslate_gold_ore` 深层金矿石（Deepslate Gold Ore）
+- `deepslate_iron_ore` 深层铁矿石（Deepslate Iron Ore）
+- `deepslate_lapis_ore` 深层青金石矿石（Deepslate Lapis Lazuli Ore）
+- `deepslate_redstone_ore` 深层红石矿石（Deepslate Redstone Ore）
+- `diamond_block` 钻石块（Block of Diamond）
+- `diamond_ore` 钻石矿石（Diamond Ore）
+- `diorite` 闪长岩（Diorite）
+- `dirt` 泥土（Dirt）
+- `dirt_path` 土径（Dirt Path）
+- `dripstone_block` 滴水石块（Dripstone Block）
+- `emerald_block` 绿宝石块（Block of Emerald）
+- `emerald_ore` 绿宝石矿石（Emerald Ore）
+- `end_stone` 末地石（End Stone）
+- `exposed_chiseled_copper` 斑驳的雕纹铜块（Exposed Chiseled Copper）
+- `exposed_copper` 斑驳的铜块（Exposed Copper）
+- `exposed_cut_copper` 斑驳的切制铜块（Exposed Cut Copper）
+- `farmland` 耕地（Farmland）
+- `gold_block` 金块（Block of Gold）
+- `gold_ore` 金矿石（Gold Ore）
+- `granite` 花岗岩（Granite）
+- `grass_block` 草方块（Grass Block）
+- `gravel` 沙砾（Gravel）
+- `honey_block` 蜂蜜块（Honey Block）
+- `honeycomb_block` 蜜脾块（Honeycomb Block）
+- `ice` 冰（Ice）
+- `iron_block` 铁块（Block of Iron）
+- `iron_ore` 铁矿石（Iron Ore）
+- `lapis_block` 青金石块（Block of Lapis Lazuli）
+- `lapis_ore` 青金石矿石（Lapis Lazuli Ore）
+- `large_amethyst_bud` 大型紫晶芽（Large Amethyst Bud）
+- `magma_block` 岩浆块（Magma Block）
+- `medium_amethyst_bud` 中型紫晶芽（Medium Amethyst Bud）
+- `mud` 泥巴（Mud）
+- `mycelium` 菌丝体（Mycelium）
+- `nether_gold_ore` 下界金矿石（Nether Gold Ore）
+- `nether_quartz_ore` 下界石英矿石（Nether Quartz Ore）
+- `netherite_block` 下界合金块（Block of Netherite）
+- `netherrack` 下界岩（Netherrack）
+- `obsidian` 黑曜石（Obsidian）
+- `oxidized_chiseled_copper` 氧化的雕纹铜块（Oxidized Chiseled Copper）
+- `oxidized_copper` 氧化的铜块（Oxidized Copper）
+- `oxidized_cut_copper` 氧化的切制铜块（Oxidized Cut Copper）
+- `packed_ice` 浮冰（Packed Ice）
+- `podzol` 灰化土（Podzol）
+- `pointed_dripstone` 滴水石锥（Pointed Dripstone）
+- `quartz_block` 石英块（Block of Quartz）
+- `raw_copper` 粗铜（Raw Copper）
+- `raw_copper_block` 粗铜块（Block of Raw Copper）
+- `raw_gold_block` 粗金块（Block of Raw Gold）
+- `raw_iron_block` 粗铁块（Block of Raw Iron）
+- `redstone_ore` 红石矿石（Redstone Ore）
+- `resin_block` 树脂块（Block of Resin）
+- `resin_clump` 树脂团（Resin Clump）
+- `rooted_dirt` 缠根泥土（Rooted Dirt）
+- `sand` 沙子（Sand）
+- `sandstone` 砂岩（Sandstone）
+- `sculk` 幽匿块（Sculk）
+- `sculk_catalyst` 幽匿催发体（Sculk Catalyst）
+- `sculk_shrieker` 幽匿尖啸体（Sculk Shrieker）
+- `sculk_vein` 幽匿脉络（Sculk Vein）
+- `slime_block` 黏液块（Slime Block）
+- `small_amethyst_bud` 小型紫晶芽（Small Amethyst Bud）
+- `smooth_basalt` 平滑玄武岩（Smooth Basalt）
+- `snow` 雪（Snow）
+- `snow_block` 雪块（Snow Block）
+- `soul_sand` 灵魂沙（Soul Sand）
+- `soul_soil` 灵魂土（Soul Soil）
+- `stone` 石头（Stone）
+- `suspicious_gravel` 可疑的沙砾（Suspicious Gravel）
+- `suspicious_sand` 可疑的沙子（Suspicious Sand）
+- `tuff` 凝灰岩（Tuff）
+- `waxed_chiseled_copper` 涂蜡的雕纹铜块（Waxed Chiseled Copper）
+- `waxed_copper_block` 涂蜡的铜块（Waxed Block of Copper）
+- `waxed_cut_copper` 涂蜡的切制铜块（Waxed Cut Copper）
+- `waxed_exposed_chiseled_copper` 涂蜡的斑驳雕纹铜块（Waxed Exposed Chiseled Copper）
+- `waxed_exposed_copper` 涂蜡的斑驳铜块（Waxed Exposed Copper）
+- `waxed_exposed_cut_copper` 涂蜡的斑驳切制铜块（Waxed Exposed Cut Copper）
+- `waxed_oxidized_chiseled_copper` 涂蜡的氧化雕纹铜块（Waxed Oxidized Chiseled Copper）
+- `waxed_oxidized_copper` 涂蜡的氧化铜块（Waxed Oxidized Copper）
+- `waxed_oxidized_cut_copper` 涂蜡的氧化切制铜块（Waxed Oxidized Cut Copper）
+- `waxed_weathered_chiseled_copper` 涂蜡的锈蚀雕纹铜块（Waxed Weathered Chiseled Copper）
+- `waxed_weathered_copper` 涂蜡的锈蚀铜块（Waxed Weathered Copper）
+- `waxed_weathered_cut_copper` 涂蜡的锈蚀切制铜块（Waxed Weathered Cut Copper）
+- `weathered_chiseled_copper` 锈蚀的雕纹铜块（Weathered Chiseled Copper）
+- `weathered_copper` 锈蚀的铜块（Weathered Copper）
+- `weathered_cut_copper` 锈蚀的切制铜块（Weathered Cut Copper）
+
+### 植物与菌类（plants）· 124 个
+
+- `acacia_leaves` 金合欢树叶（Acacia Leaves）
+- `acacia_log` 金合欢原木（Acacia Log）
+- `acacia_sapling` 金合欢树苗（Acacia Sapling）
+- `acacia_wood` 金合欢木（Acacia Wood）
+- `allium` 绒球葱（Allium）
+- `azalea` 杜鹃花丛（Azalea）
+- `azalea_leaves` 杜鹃树叶（Azalea Leaves）
+- `azure_bluet` 蓝花美耳草（Azure Bluet）
+- `bamboo` 竹子（Bamboo）
+- `beetroot_seeds` 甜菜种子（Beetroot Seeds）
+- `big_dripleaf` 大型垂滴叶（Big Dripleaf）
+- `birch_leaves` 白桦树叶（Birch Leaves）
+- `birch_log` 白桦原木（Birch Log）
+- `birch_sapling` 白桦树苗（Birch Sapling）
+- `birch_wood` 白桦木（Birch Wood）
+- `bush` 灌木丛（Bush）
+- `cactus` 仙人掌（Cactus）
+- `cactus_flower` 仙人掌花（Cactus Flower）
+- `cherry_leaves` 樱花树叶（Cherry Leaves）
+- `cherry_log` 樱花原木（Cherry Log）
+- `cherry_sapling` 樱花树苗（Cherry Sapling）
+- `cherry_wood` 樱花木（Cherry Wood）
+- `chorus_flower` 紫颂花（Chorus Flower）
+- `chorus_plant` 紫颂植株（Chorus Plant）
+- `cornflower` 矢车菊（Cornflower）
+- `crimson_fungus` 绯红菌（Crimson Fungus）
+- `crimson_roots` 绯红菌索（Crimson Roots）
+- `crimson_stem` 绯红菌柄（Crimson Stem）
+- `dandelion` 蒲公英（Dandelion）
+- `dark_oak_leaves` 深色橡树树叶（Dark Oak Leaves）
+- `dark_oak_log` 深色橡木原木（Dark Oak Log）
+- `dark_oak_sapling` 深色橡树树苗（Dark Oak Sapling）
+- `dark_oak_wood` 深色橡木（Dark Oak Wood）
+- `dead_bush` 枯萎的灌木（Dead Bush）
+- `fern` 蕨（Fern）
+- `firefly_bush` 萤火虫灌木丛（Firefly Bush）
+- `flowering_azalea` 盛开的杜鹃花丛（Flowering Azalea）
+- `flowering_azalea_leaves` 盛开的杜鹃树叶（Flowering Azalea Leaves）
+- `glow_lichen` 发光地衣（Glow Lichen）
+- `hanging_roots` 垂根（Hanging Roots）
+- `jungle_leaves` 丛林树叶（Jungle Leaves）
+- `jungle_log` 丛林原木（Jungle Log）
+- `jungle_sapling` 丛林树苗（Jungle Sapling）
+- `jungle_wood` 丛林木（Jungle Wood）
+- `kelp` 海带（Kelp）
+- `large_fern` 大型蕨（Large Fern）
+- `leaf_litter` 枯叶堆（Leaf Litter）
+- `lilac` 丁香（Lilac）
+- `lily_of_the_valley` 铃兰（Lily of the Valley）
+- `lily_pad` 睡莲（Lily Pad）
+- `mangrove_leaves` 红树树叶（Mangrove Leaves）
+- `mangrove_log` 红树原木（Mangrove Log）
+- `mangrove_propagule` 红树胎生苗（Mangrove Propagule）
+- `mangrove_roots` 红树根（Mangrove Roots）
+- `mangrove_wood` 红树木（Mangrove Wood）
+- `melon` 西瓜（Melon）
+- `melon_seeds` 西瓜种子（Melon Seeds）
+- `moss_block` 苔藓块（Moss Block）
+- `muddy_mangrove_roots` 沾泥的红树根（Muddy Mangrove Roots）
+- `mushroom_stem` 蘑菇柄（Mushroom Stem）
+- `nether_sprouts` 下界苗（Nether Sprouts）
+- `nether_wart` 下界疣（Nether Wart）
+- `oak_leaves` 橡树树叶（Oak Leaves）
+- `oak_log` 橡木原木（Oak Log）
+- `oak_sapling` 橡树树苗（Oak Sapling）
+- `oak_wood` 橡木（Oak Wood）
+- `oxeye_daisy` 滨菊（Oxeye Daisy）
+- `pale_hanging_moss` 苍白垂须（Pale Hanging Moss）
+- `pale_moss_block` 苍白苔藓块（Pale Moss Block）
+- `pale_oak_leaves` 苍白橡树树叶（Pale Oak Leaves）
+- `pale_oak_log` 苍白橡木原木（Pale Oak Log）
+- `pale_oak_sapling` 苍白橡树树苗（Pale Oak Sapling）
+- `pale_oak_wood` 苍白橡木（Pale Oak Wood）
+- `peony` 牡丹（Peony）
+- `pitcher_plant` 瓶子草（Pitcher Plant）
+- `pitcher_pod` 瓶子草荚果（Pitcher Pod）
+- `poppy` 虞美人（Poppy）
+- `pumpkin` 南瓜（Pumpkin）
+- `pumpkin_seeds` 南瓜种子（Pumpkin Seeds）
+- `rose_bush` 玫瑰丛（Rose Bush）
+- `sea_pickle` 海泡菜（Sea Pickle）
+- `seagrass` 海草（Seagrass）
+- `short_grass` 矮草丛（Short Grass）
+- `small_dripleaf` 小型垂滴叶（Small Dripleaf）
+- `spore_blossom` 孢子花（Spore Blossom）
+- `spruce_leaves` 云杉树叶（Spruce Leaves）
+- `spruce_log` 云杉原木（Spruce Log）
+- `spruce_sapling` 云杉树苗（Spruce Sapling）
+- `spruce_wood` 云杉木（Spruce Wood）
+- `stripped_acacia_log` 去皮金合欢原木（Stripped Acacia Log）
+- `stripped_acacia_wood` 去皮金合欢木（Stripped Acacia Wood）
+- `stripped_birch_log` 去皮白桦原木（Stripped Birch Log）
+- `stripped_birch_wood` 去皮白桦木（Stripped Birch Wood）
+- `stripped_cherry_log` 去皮樱花原木（Stripped Cherry Log）
+- `stripped_cherry_wood` 去皮樱花木（Stripped Cherry Wood）
+- `stripped_crimson_stem` 去皮绯红菌柄（Stripped Crimson Stem）
+- `stripped_dark_oak_log` 去皮深色橡木原木（Stripped Dark Oak Log）
+- `stripped_dark_oak_wood` 去皮深色橡木（Stripped Dark Oak Wood）
+- `stripped_jungle_log` 去皮丛林原木（Stripped Jungle Log）
+- `stripped_jungle_wood` 去皮丛林木（Stripped Jungle Wood）
+- `stripped_mangrove_log` 去皮红树原木（Stripped Mangrove Log）
+- `stripped_mangrove_wood` 去皮红树木（Stripped Mangrove Wood）
+- `stripped_oak_log` 去皮橡木原木（Stripped Oak Log）
+- `stripped_oak_wood` 去皮橡木（Stripped Oak Wood）
+- `stripped_pale_oak_log` 去皮苍白橡木原木（Stripped Pale Oak Log）
+- `stripped_pale_oak_wood` 去皮苍白橡木（Stripped Pale Oak Wood）
+- `stripped_spruce_log` 去皮云杉原木（Stripped Spruce Log）
+- `stripped_spruce_wood` 去皮云杉木（Stripped Spruce Wood）
+- `stripped_warped_stem` 去皮诡异菌柄（Stripped Warped Stem）
+- `sugar_cane` 甘蔗（Sugar Cane）
+- `sunflower` 向日葵（Sunflower）
+- `tall_grass` 高草丛（Tall Grass）
+- `torchflower` 火把花（Torchflower）
+- `torchflower_seeds` 火把花种子（Torchflower Seeds）
+- `twisting_vines` 缠怨藤（Twisting Vines）
+- `vine` 藤蔓（Vines）
+- `warped_fungus` 诡异菌（Warped Fungus）
+- `warped_roots` 诡异菌索（Warped Roots）
+- `warped_stem` 诡异菌柄（Warped Stem）
+- `weeping_vines` 垂泪藤（Weeping Vines）
+- `wheat` 小麦（Wheat）
+- `wheat_seeds` 小麦种子（Wheat Seeds）
+- `wildflowers` 野花簇（Wildflowers）
+- `wither_rose` 凋灵玫瑰（Wither Rose）
+
+### 红石（redstone）· 69 个
+
+- `acacia_button` 金合欢木按钮（Acacia Button）
+- `acacia_pressure_plate` 金合欢木压力板（Acacia Pressure Plate）
+- `activator_rail` 激活铁轨（Activator Rail）
+- `bamboo_button` 竹按钮（Bamboo Button）
+- `bamboo_pressure_plate` 竹压力板（Bamboo Pressure Plate）
+- `birch_button` 白桦木按钮（Birch Button）
+- `birch_pressure_plate` 白桦木压力板（Birch Pressure Plate）
+- `calibrated_sculk_sensor` 校频幽匿感测体（Calibrated Sculk Sensor）
+- `cherry_button` 樱花木按钮（Cherry Button）
+- `cherry_pressure_plate` 樱花木压力板（Cherry Pressure Plate）
+- `chest_minecart` 运输矿车（Minecart with Chest）
+- `command_block_minecart` 命令方块矿车（Minecart with Command Block）
+- `comparator` 红石比较器（Redstone Comparator）
+- `copper_bulb` 铜灯（Copper Bulb）
+- `crafter` 合成器（Crafter）
+- `crimson_button` 绯红木按钮（Crimson Button）
+- `crimson_pressure_plate` 绯红木压力板（Crimson Pressure Plate）
+- `dark_oak_button` 深色橡木按钮（Dark Oak Button）
+- `dark_oak_pressure_plate` 深色橡木压力板（Dark Oak Pressure Plate）
+- `daylight_detector` 阳光探测器（Daylight Detector）
+- `detector_rail` 探测铁轨（Detector Rail）
+- `dispenser` 发射器（Dispenser）
+- `dropper` 投掷器（Dropper）
+- `exposed_copper_bulb` 斑驳的铜灯（Exposed Copper Bulb）
+- `furnace_minecart` 动力矿车（Minecart with Furnace）
+- `heavy_weighted_pressure_plate` 重质测重压力板（Heavy Weighted Pressure Plate）
+- `hopper` 漏斗（Hopper）
+- `hopper_minecart` 漏斗矿车（Minecart with Hopper）
+- `jungle_button` 丛林木按钮（Jungle Button）
+- `jungle_pressure_plate` 丛林木压力板（Jungle Pressure Plate）
+- `lever` 拉杆（Lever）
+- `light_weighted_pressure_plate` 轻质测重压力板（Light Weighted Pressure Plate）
+- `lightning_rod` 避雷针（Lightning Rod）
+- `mangrove_button` 红树木按钮（Mangrove Button）
+- `mangrove_pressure_plate` 红树木压力板（Mangrove Pressure Plate）
+- `minecart` 矿车（Minecart）
+- `oak_button` 橡木按钮（Oak Button）
+- `oak_pressure_plate` 橡木压力板（Oak Pressure Plate）
+- `observer` 侦测器（Observer）
+- `oxidized_copper_bulb` 氧化的铜灯（Oxidized Copper Bulb）
+- `pale_oak_button` 苍白橡木按钮（Pale Oak Button）
+- `pale_oak_pressure_plate` 苍白橡木压力板（Pale Oak Pressure Plate）
+- `piston` 活塞（Piston）
+- `polished_blackstone_button` 磨制黑石按钮（Polished Blackstone Button）
+- `polished_blackstone_pressure_plate` 磨制黑石压力板（Polished Blackstone Pressure Plate）
+- `powered_rail` 动力铁轨（Powered Rail）
+- `rail` 铁轨（Rail）
+- `redstone` 红石粉（Redstone Dust）
+- `redstone_block` 红石块（Block of Redstone）
+- `redstone_lamp` 红石灯（Redstone Lamp）
+- `redstone_torch` 红石火把（Redstone Torch）
+- `repeater` 红石中继器（Redstone Repeater）
+- `sculk_sensor` 幽匿感测体（Sculk Sensor）
+- `spruce_button` 云杉木按钮（Spruce Button）
+- `spruce_pressure_plate` 云杉木压力板（Spruce Pressure Plate）
+- `sticky_piston` 黏性活塞（Sticky Piston）
+- `stone_button` 石头按钮（Stone Button）
+- `stone_pressure_plate` 石头压力板（Stone Pressure Plate）
+- `target` 标靶（Target）
+- `tnt` TNT
+- `tnt_minecart` TNT矿车（Minecart with TNT）
+- `tripwire_hook` 绊线钩（Tripwire Hook）
+- `warped_button` 诡异木按钮（Warped Button）
+- `warped_pressure_plate` 诡异木压力板（Warped Pressure Plate）
+- `waxed_copper_bulb` 涂蜡的铜灯（Waxed Copper Bulb）
+- `waxed_exposed_copper_bulb` 涂蜡的斑驳铜灯（Waxed Exposed Copper Bulb）
+- `waxed_oxidized_copper_bulb` 涂蜡的氧化铜灯（Waxed Oxidized Copper Bulb）
+- `waxed_weathered_copper_bulb` 涂蜡的锈蚀铜灯（Waxed Weathered Copper Bulb）
+- `weathered_copper_bulb` 锈蚀的铜灯（Weathered Copper Bulb）
+
+### 刷怪蛋（spawn_eggs）· 88 个
+
+- `allay_spawn_egg` 悦灵刷怪蛋（Allay Spawn Egg）
+- `armadillo_spawn_egg` 犰狳刷怪蛋（Armadillo Spawn Egg）
+- `axolotl_spawn_egg` 美西螈刷怪蛋（Axolotl Spawn Egg）
+- `bat_spawn_egg` 蝙蝠刷怪蛋（Bat Spawn Egg）
+- `bee_spawn_egg` 蜜蜂刷怪蛋（Bee Spawn Egg）
+- `blaze_spawn_egg` 烈焰人刷怪蛋（Blaze Spawn Egg）
+- `bogged_spawn_egg` 沼骸刷怪蛋（Bogged Spawn Egg）
+- `breeze_spawn_egg` 旋风人刷怪蛋（Breeze Spawn Egg）
+- `camel_husk_spawn_egg` 骆驼尸壳刷怪蛋（Camel Husk Spawn Egg）
+- `camel_spawn_egg` 骆驼刷怪蛋（Camel Spawn Egg）
+- `cat_spawn_egg` 猫刷怪蛋（Cat Spawn Egg）
+- `cave_spider_spawn_egg` 洞穴蜘蛛刷怪蛋（Cave Spider Spawn Egg）
+- `chicken_spawn_egg` 鸡刷怪蛋（Chicken Spawn Egg）
+- `cod_spawn_egg` 鳕鱼刷怪蛋（Cod Spawn Egg）
+- `copper_golem_spawn_egg` 铜傀儡刷怪蛋（Copper Golem Spawn Egg）
+- `cow_spawn_egg` 牛刷怪蛋（Cow Spawn Egg）
+- `creaking_spawn_egg` 嘎枝刷怪蛋（Creaking Spawn Egg）
+- `creeper_spawn_egg` 苦力怕刷怪蛋（Creeper Spawn Egg）
+- `dolphin_spawn_egg` 海豚刷怪蛋（Dolphin Spawn Egg）
+- `donkey_spawn_egg` 驴刷怪蛋（Donkey Spawn Egg）
+- `drowned_spawn_egg` 溺尸刷怪蛋（Drowned Spawn Egg）
+- `elder_guardian_spawn_egg` 远古守卫者刷怪蛋（Elder Guardian Spawn Egg）
+- `ender_dragon_spawn_egg` 末影龙刷怪蛋（Ender Dragon Spawn Egg）
+- `enderman_spawn_egg` 末影人刷怪蛋（Enderman Spawn Egg）
+- `endermite_spawn_egg` 末影螨刷怪蛋（Endermite Spawn Egg）
+- `evoker_spawn_egg` 唤魔者刷怪蛋（Evoker Spawn Egg）
+- `fox_spawn_egg` 狐狸刷怪蛋（Fox Spawn Egg）
+- `frog_spawn_egg` 青蛙刷怪蛋（Frog Spawn Egg）
+- `ghast_spawn_egg` 恶魂刷怪蛋（Ghast Spawn Egg）
+- `glow_squid_spawn_egg` 发光鱿鱼刷怪蛋（Glow Squid Spawn Egg）
+- `goat_spawn_egg` 山羊刷怪蛋（Goat Spawn Egg）
+- `guardian_spawn_egg` 守卫者刷怪蛋（Guardian Spawn Egg）
+- `happy_ghast_spawn_egg` 快乐恶魂刷怪蛋（Happy Ghast Spawn Egg）
+- `hoglin_spawn_egg` 疣猪兽刷怪蛋（Hoglin Spawn Egg）
+- `horse_spawn_egg` 马刷怪蛋（Horse Spawn Egg）
+- `husk_spawn_egg` 尸壳刷怪蛋（Husk Spawn Egg）
+- `iron_golem_spawn_egg` 铁傀儡刷怪蛋（Iron Golem Spawn Egg）
+- `llama_spawn_egg` 羊驼刷怪蛋（Llama Spawn Egg）
+- `magma_cube_spawn_egg` 岩浆怪刷怪蛋（Magma Cube Spawn Egg）
+- `mooshroom_spawn_egg` 哞菇刷怪蛋（Mooshroom Spawn Egg）
+- `mule_spawn_egg` 骡刷怪蛋（Mule Spawn Egg）
+- `nautilus_spawn_egg` 鹦鹉螺刷怪蛋（Nautilus Spawn Egg）
+- `ocelot_spawn_egg` 豹猫刷怪蛋（Ocelot Spawn Egg）
+- `panda_spawn_egg` 熊猫刷怪蛋（Panda Spawn Egg）
+- `parched_spawn_egg` 焦骸刷怪蛋（Parched Spawn Egg）
+- `parrot_spawn_egg` 鹦鹉刷怪蛋（Parrot Spawn Egg）
+- `phantom_spawn_egg` 幻翼刷怪蛋（Phantom Spawn Egg）
+- `pig_spawn_egg` 猪刷怪蛋（Pig Spawn Egg）
+- `piglin_brute_spawn_egg` 猪灵蛮兵刷怪蛋（Piglin Brute Spawn Egg）
+- `piglin_spawn_egg` 猪灵刷怪蛋（Piglin Spawn Egg）
+- `pillager_spawn_egg` 掠夺者刷怪蛋（Pillager Spawn Egg）
+- `polar_bear_spawn_egg` 北极熊刷怪蛋（Polar Bear Spawn Egg）
+- `pufferfish_spawn_egg` 河豚刷怪蛋（Pufferfish Spawn Egg）
+- `rabbit_spawn_egg` 兔子刷怪蛋（Rabbit Spawn Egg）
+- `ravager_spawn_egg` 劫掠兽刷怪蛋（Ravager Spawn Egg）
+- `salmon_spawn_egg` 鲑鱼刷怪蛋（Salmon Spawn Egg）
+- `sheep_spawn_egg` 绵羊刷怪蛋（Sheep Spawn Egg）
+- `shulker_spawn_egg` 潜影贝刷怪蛋（Shulker Spawn Egg）
+- `silverfish_spawn_egg` 蠹虫刷怪蛋（Silverfish Spawn Egg）
+- `skeleton_horse_spawn_egg` 骷髅马刷怪蛋（Skeleton Horse Spawn Egg）
+- `skeleton_spawn_egg` 骷髅刷怪蛋（Skeleton Spawn Egg）
+- `slime_spawn_egg` 史莱姆刷怪蛋（Slime Spawn Egg）
+- `sniffer_spawn_egg` 嗅探兽刷怪蛋（Sniffer Spawn Egg）
+- `snow_golem_spawn_egg` 雪傀儡刷怪蛋（Snow Golem Spawn Egg）
+- `spider_spawn_egg` 蜘蛛刷怪蛋（Spider Spawn Egg）
+- `squid_spawn_egg` 鱿鱼刷怪蛋（Squid Spawn Egg）
+- `stray_spawn_egg` 流浪者刷怪蛋（Stray Spawn Egg）
+- `strider_spawn_egg` 炽足兽刷怪蛋（Strider Spawn Egg）
+- `sulfur_cube_spawn_egg` 硫磺立方体刷怪蛋（Sulfur Cube Spawn Egg）
+- `tadpole_spawn_egg` 蝌蚪刷怪蛋（Tadpole Spawn Egg）
+- `trader_llama_spawn_egg` 行商羊驼刷怪蛋（Trader Llama Spawn Egg）
+- `tropical_fish_spawn_egg` 热带鱼刷怪蛋（Tropical Fish Spawn Egg）
+- `turtle_spawn_egg` 海龟刷怪蛋（Turtle Spawn Egg）
+- `vex_spawn_egg` 恼鬼刷怪蛋（Vex Spawn Egg）
+- `villager_spawn_egg` 村民刷怪蛋（Villager Spawn Egg）
+- `vindicator_spawn_egg` 卫道士刷怪蛋（Vindicator Spawn Egg）
+- `wandering_trader_spawn_egg` 流浪商人刷怪蛋（Wandering Trader Spawn Egg）
+- `warden_spawn_egg` 监守者刷怪蛋（Warden Spawn Egg）
+- `witch_spawn_egg` 女巫刷怪蛋（Witch Spawn Egg）
+- `wither_skeleton_spawn_egg` 凋灵骷髅刷怪蛋（Wither Skeleton Spawn Egg）
+- `wither_spawn_egg` 凋灵刷怪蛋（Wither Spawn Egg）
+- `wolf_spawn_egg` 狼刷怪蛋（Wolf Spawn Egg）
+- `zoglin_spawn_egg` 僵尸疣猪兽刷怪蛋（Zoglin Spawn Egg）
+- `zombie_horse_spawn_egg` 僵尸马刷怪蛋（Zombie Horse Spawn Egg）
+- `zombie_nautilus_spawn_egg` 僵尸鹦鹉螺刷怪蛋（Zombie Nautilus Spawn Egg）
+- `zombie_spawn_egg` 僵尸刷怪蛋（Zombie Spawn Egg）
+- `zombie_villager_spawn_egg` 僵尸村民刷怪蛋（Zombie Villager Spawn Egg）
+- `zombified_piglin_spawn_egg` 僵尸猪灵刷怪蛋（Zombified Piglin Spawn Egg）
+
+### 工具与实用物品（tools）· 50 个
+
+- `axolotl_bucket` 美西螈桶（Bucket of Axolotl）
+- `black_bundle` 黑色收纳袋（Black Bundle）
+- `blue_bundle` 蓝色收纳袋（Blue Bundle）
+- `book` 书（Book）
+- `brown_bundle` 棕色收纳袋（Brown Bundle）
+- `brush` 刷子（Brush）
+- `bucket` 铁桶（Bucket）
+- `bundle` 收纳袋（Bundle）
+- `carrot_on_a_stick` 胡萝卜钓竿（Carrot on a Stick）
+- `clock` 时钟（Clock）
+- `cod_bucket` 鳕鱼桶（Bucket of Cod）
+- `compass` 指南针（Compass）
+- `cyan_bundle` 青色收纳袋（Cyan Bundle）
+- `elytra` 鞘翅（Elytra）
+- `filled_map` 地图（Map）
+- `firework_rocket` 烟花火箭（Firework Rocket）
+- `fishing_rod` 钓鱼竿（Fishing Rod）
+- `flint_and_steel` 打火石（Flint and Steel）
+- `gray_bundle` 灰色收纳袋（Gray Bundle）
+- `green_bundle` 绿色收纳袋（Green Bundle）
+- `knowledge_book` 知识之书（Knowledge Book）
+- `lava_bucket` 熔岩桶（Lava Bucket）
+- `lead` 拴绳（Lead）
+- `light_blue_bundle` 淡蓝色收纳袋（Light Blue Bundle）
+- `light_gray_bundle` 淡灰色收纳袋（Light Gray Bundle）
+- `lime_bundle` 黄绿色收纳袋（Lime Bundle）
+- `magenta_bundle` 品红色收纳袋（Magenta Bundle）
+- `map` 空地图（Empty Map）
+- `milk_bucket` 奶桶（Milk Bucket）
+- `name_tag` 命名牌（Name Tag）
+- `orange_bundle` 橙色收纳袋（Orange Bundle）
+- `pink_bundle` 粉红色收纳袋（Pink Bundle）
+- `powder_snow_bucket` 细雪桶（Powder Snow Bucket）
+- `pufferfish_bucket` 河豚桶（Bucket of Pufferfish）
+- `purple_bundle` 紫色收纳袋（Purple Bundle）
+- `recovery_compass` 追溯指针（Recovery Compass）
+- `red_bundle` 红色收纳袋（Red Bundle）
+- `saddle` 鞍（Saddle）
+- `salmon_bucket` 鲑鱼桶（Bucket of Salmon）
+- `shears` 剪刀（Shears）
+- `spyglass` 望远镜（Spyglass）
+- `sulfur_cube_bucket` 硫磺立方体桶（Bucket of Sulfur Cube）
+- `tadpole_bucket` 蝌蚪桶（Bucket of Tadpole）
+- `tropical_fish_bucket` 热带鱼桶（Bucket of Tropical Fish）
+- `warped_fungus_on_a_stick` 诡异菌钓竿（Warped Fungus on a Stick）
+- `water_bucket` 水桶（Water Bucket）
+- `white_bundle` 白色收纳袋（White Bundle）
+- `writable_book` 书与笔（Book and Quill）
+- `written_book` 成书（Written Book）
+- `yellow_bundle` 黄色收纳袋（Yellow Bundle）
+
+## 生物 · 81 个
+
+生物 ID 需要带 `mob:` 前缀；页面搜索框直接搜名称即可。
+
+- `mob:allay` 悦灵（Allay）
+- `mob:armadillo` 犰狳（Armadillo）
+- `mob:axolotl` 美西螈（Axolotl）
+- `mob:bat` 蝙蝠（Bat）
+- `mob:bee` 蜜蜂（Bee）
+- `mob:blaze` 烈焰人（Blaze）
+- `mob:camel` 骆驼（Camel）
+- `mob:cat` 猫（Cat）
+- `mob:cave_spider` 洞穴蜘蛛（Cave Spider）
+- `mob:chicken` 鸡（Chicken）
+- `mob:cod` 鳕鱼（Cod）
+- `mob:cow` 牛（Cow）
+- `mob:creeper` 苦力怕（Creeper）
+- `mob:dolphin` 海豚（Dolphin）
+- `mob:donkey` 驴（Donkey）
+- `mob:drowned` 溺尸（Drowned）
+- `mob:elder_guardian` 远古守卫者（Elder Guardian）
+- `mob:ender_dragon` 末影龙（Ender Dragon）
+- `mob:enderman` 末影人（Enderman）
+- `mob:endermite` 末影螨（Endermite）
+- `mob:evoker` 唤魔者（Evoker）
+- `mob:fox` 狐狸（Fox）
+- `mob:frog` 青蛙（Frog）
+- `mob:ghast` 恶魂（Ghast）
+- `mob:glow_squid` 发光鱿鱼（Glow Squid）
+- `mob:goat` 山羊（Goat）
+- `mob:guardian` 守卫者（Guardian）
+- `mob:hoglin` 疣猪兽（Hoglin）
+- `mob:horse` 马（Horse）
+- `mob:husk` 尸壳（Husk）
+- `mob:iron_golem` 铁傀儡（Iron Golem）
+- `mob:llama` 羊驼（Llama）
+- `mob:magma_cube` 岩浆怪（Magma Cube）
+- `mob:mooshroom` 哞菇（Mooshroom）
+- `mob:mule` 骡（Mule）
+- `mob:ocelot` 豹猫（Ocelot）
+- `mob:panda` 熊猫（Panda）
+- `mob:parrot` 鹦鹉（Parrot）
+- `mob:phantom` 幻翼（Phantom）
+- `mob:pig` 猪（Pig）
+- `mob:piglin` 猪灵（Piglin）
+- `mob:piglin_brute` 猪灵蛮兵（Piglin Brute）
+- `mob:pillager` 掠夺者（Pillager）
+- `mob:polar_bear` 北极熊（Polar Bear）
+- `mob:pufferfish` 河豚（Pufferfish）
+- `mob:rabbit` 兔子（Rabbit）
+- `mob:ravager` 劫掠兽（Ravager）
+- `mob:salmon` 鲑鱼（Salmon）
+- `mob:sheep` 羊（Sheep）
+- `mob:shulker` 潜影贝（Shulker）
+- `mob:silverfish` 蠹虫（Silverfish）
+- `mob:skeleton` 骷髅（Skeleton）
+- `mob:slime` 史莱姆（Slime）
+- `mob:sniffer` 嗅探兽（Sniffer）
+- `mob:snow_golem` 雪傀儡（Snow Golem）
+- `mob:spider` 蜘蛛（Spider）
+- `mob:squid` 鱿鱼（Squid）
+- `mob:stray` 流浪者（Stray）
+- `mob:strider` 炽足兽（Strider）
+- `mob:tadpole` 蝌蚪（Tadpole）
+- `mob:trader_llama` 行商羊驼（Trader Llama）
+- `mob:tropical_fish` 热带鱼（Tropical Fish）
+- `mob:turtle` 海龟（Turtle）
+- `mob:vex` 恼鬼（Vex）
+- `mob:villager` 村民（Villager）
+- `mob:vindicator` 卫道士（Vindicator）
+- `mob:wandering_trader` 流浪商人（Wandering Trader）
+- `mob:warden` 监守者（Warden）
+- `mob:witch` 女巫（Witch）
+- `mob:wither` 凋灵（Wither）
+- `mob:wither_skeleton` 凋灵骷髅（Wither Skeleton）
+- `mob:wolf` 狼（Wolf）
+- `mob:bogged` 沼骸（Bogged）
+- `mob:breeze` 旋风人（Breeze）
+- `mob:creaking` 嘎枝（Creaking）
+- `mob:happy_ghast` 快乐恶魂（Happy Ghast）
+- `mob:copper_golem` 铜傀儡（Copper Golem）
+- `mob:zoglin` 僵尸疣猪兽（Zoglin）
+- `mob:zombie` 僵尸（Zombie）
+- `mob:zombie_villager` 僵尸村民（Zombie Villager）
+- `mob:zombified_piglin` 僵尸猪灵（Zombified Piglin）

@@ -1,0 +1,39 @@
+/* AI 技能弹窗：标题栏、滚动正文与底部复制按钮 */
+.skill-dialog::part(panel){width:min(920px,calc(100vw - 32px));max-width:calc(100vw - 32px);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px)}
+.skill-dialog::part(body){padding-top:0}
+.skill-dialog::part(action){justify-content:flex-end}
+.skill-header{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.skill-title{min-width:0;font-size:var(--mdui-typescale-headline-small-size,1.5rem);font-weight:var(--mdui-typescale-headline-small-weight,400);line-height:1.3}
+.skill-close{flex:0 0 auto;width:32px;height:32px;--shape-corner:50%}
+.skill-close::part(button){width:32px;height:32px;color:rgb(var(--mdui-color-on-surface));background:rgb(var(--mdui-color-surface-container-high))}
+.skill-close .material-symbols-outlined{font-size:20px}
+
+.skill-tabs{display:block;margin:0 0 10px}
+.skill-install .skill-plain{font-size:.82rem}
+
+.skill-body{max-height:min(70vh,calc(100vh - 264px));max-height:min(70dvh,calc(100dvh - 264px));overflow:auto;line-height:1.65;font-size:.95rem;padding-right:4px}
+.skill-body h1{font-size:1.5rem;margin:.2em 0 .6em}
+.skill-body h2{font-size:1.2rem;margin:1.2em 0 .5em;padding-bottom:.25em;border-bottom:1px solid rgb(var(--mdui-color-outline-variant))}
+.skill-body h3{font-size:1.05rem;margin:1em 0 .4em}
+.skill-body h4{font-size:1rem;margin:.9em 0 .35em}
+.skill-body p{margin:.5em 0}
+.skill-body ul,.skill-body ol{margin:.5em 0 .8em;padding-left:1.4em}
+.skill-body li{margin:.2em 0}
+.skill-body code{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.88em;background:rgb(var(--mdui-color-surface-container-highest));border-radius:4px;padding:.1em .35em}
+.skill-body pre{background:rgb(var(--mdui-color-surface-container-highest));border-radius:8px;padding:12px 14px;overflow:auto;margin:.6em 0}
+.skill-body pre code{background:none;padding:0;font-size:.85em;white-space:pre}
+.skill-body table{border-collapse:collapse;width:100%;margin:.6em 0;font-size:.9em}
+.skill-body th,.skill-body td{border:1px solid rgb(var(--mdui-color-outline-variant));padding:6px 8px;text-align:left;vertical-align:top}
+.skill-body th{background:rgb(var(--mdui-color-surface-container-high))}
+.skill-body blockquote{margin:.6em 0;padding:.2em 0 .2em 12px;border-left:3px solid rgb(var(--mdui-color-outline));color:rgb(var(--mdui-color-on-surface-variant))}
+.skill-body hr{border:0;border-top:1px solid rgb(var(--mdui-color-outline-variant));margin:1em 0}
+.skill-body a{color:rgb(var(--mdui-color-primary))}
+.skill-plain{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.85rem;margin:0}
+
+.footer-link{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}
+.footer-link:hover{text-decoration:underline}
+
+@media (max-width:640px){
+  .skill-dialog::part(panel){width:min(960px,calc(100vw - 20px));max-width:calc(100vw - 20px)}
+  .skill-body{max-height:min(64vh,calc(100vh - 254px));max-height:min(64dvh,calc(100dvh - 254px))}
+}

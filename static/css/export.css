@@ -1,0 +1,4 @@
+/* 导出侧栏：宽屏独立成列，窄屏回到编辑区之后。 */
+.export-action{grid-column:1;grid-row:auto;display:flex;flex-direction:column;align-items:stretch;gap:12px;width:100%;padding:18px;border:1px solid rgb(var(--mdui-color-outline));border-radius:var(--mdui-shape-corner-large,16px);background:rgb(var(--mdui-color-surface))}
+.export-action .section-title{margin-bottom:3px}
+@media (max-width:720px){.export-action{order:1;padding:12px;gap:8px}}

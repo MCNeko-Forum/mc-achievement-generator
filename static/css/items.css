@@ -1,0 +1,24 @@
+/* 物品 / 生物搜索结果与当前图标 */
+#results{margin-top:12px;max-height:240px;overflow:auto;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+#results mdui-chip img{width:20px;height:20px;image-rendering:pixelated;object-fit:contain}
+/* 懒加载哨兵：占满一行，滚到列表底部附近时触发下一批 */
+.results-sentinel{flex:0 0 100%;height:1px}
+#current{display:flex;align-items:center;gap:8px;margin-top:12px}
+#current img{width:24px;height:24px;image-rendering:pixelated}
+
+/* 原版成就预设：默认折叠，展开后按进度区域分组，组内是图标 + 标题的小按钮 */
+#presetCard mdui-collapse-item::part(header){padding-left:0;padding-right:0}
+.preset-header{display:flex;align-items:center;gap:8px;width:100%;user-select:none}
+.preset-title{flex:1;margin:0}
+.preset-toggle{font-size:24px;color:rgb(var(--mdui-color-on-surface-variant));transition:transform .2s}
+#presetCard .preset-open .preset-toggle{transform:rotate(180deg)}
+.preset-hint{margin:0 0 12px}
+#presets{max-height:320px;overflow:auto;padding-right:4px;display:flex;flex-direction:column;gap:14px}
+.preset-group-title{margin:0 0 8px;font-size:13px;font-weight:500;color:rgb(var(--mdui-color-on-surface-variant))}
+.preset-items{display:flex;flex-wrap:wrap;gap:6px}
+.preset-item{max-width:100%}
+.preset-item img{width:20px;height:20px;flex:none;image-rendering:pixelated;object-fit:contain}
+.preset-item span{max-width:10em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* 与原版进度边框一致：挑战为紫框、目标为青框 */
+.preset-item[data-frame="challenge"]::part(button){border-color:#a800a8}
+.preset-item[data-frame="goal"]::part(button){border-color:#55ffff}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="mdui-theme-dark">
+<head>
+<script src="/static/js/clarity.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title id="pageTitle">我的世界成就图片生成器 | 导出成就图片 - Minecraft(我的世界)MCNeko中文论坛</title>
+<meta id="metaDescription" name="description" content="在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
+<meta id="metaKeywords" name="keywords" content="我的世界成就,我的世界成就图片,成就生成器,成就图片生成器,Minecraft成就,Minecraft成就生成器,成就图标,进度图标,成就图制作,导出成就图片,MC成就,物品图标,透明背景图片,MCNeko">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.mcneko.com/tools/achievement/">
+<meta property="og:url" content="https://www.mcneko.com/tools/achievement/">
+<meta property="og:type" content="website">
+<meta id="ogTitle" property="og:title" content="我的世界成就图片生成器 | 导出成就图片 - Minecraft(我的世界)MCNeko中文论坛">
+<meta id="ogDescription" property="og:description" content="在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
+<meta id="ogLocale" property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="我的世界成就图片生成器">
+<meta name="twitter:card" content="summary">
+<meta id="twitterTitle" name="twitter:title" content="我的世界成就图片生成器 | 导出成就图片 - Minecraft(我的世界)MCNeko中文论坛">
+<meta id="twitterDescription" name="twitter:description" content="在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
+<meta name="theme-color" content="#ff9800">
+<script id="structuredData" type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","url":"https://www.mcneko.com/tools/achievement/","name":"我的世界成就图片生成器","description":"在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。","applicationCategory":"DesignApplication","operatingSystem":"Web","isAccessibleForFree":true,"inLanguage":["zh-CN","zh-TW","yue-Hant-HK","lzh-Hant","lzh-Hans","ja-JP","ko-KR","en-US","ru-RU","id-ID","de-DE"],"featureList":["搜索 1519 种Minecraft物品和多种生物","上传自定义图片","设置标题与正文颜色","选择字体并导出成就图片"]}</script>
+<link rel="stylesheet" href="https://cdn.jsdmirror.com/npm/mdui@2/mdui.css">
+<link rel="stylesheet" href="https://gstatic.aby.pub/css2?family=Material+Symbols+Outlined:FILL@0..1&display=swap">
+<script src="https://cdn.jsdmirror.com/npm/mdui@2/mdui.global.js"></script>
+<script>mdui.setColorScheme('#ff9800');</script>
+<link rel="stylesheet" href="./static/css/base.css">
+<link rel="stylesheet" href="./static/css/preview.css">
+<link rel="stylesheet" href="./static/css/items.css">
+<link rel="stylesheet" href="./static/css/fonts.css">
+<link rel="stylesheet" href="./static/css/export.css">
+<link rel="stylesheet" href="./static/css/skill.css">
+</head>
+<body>
+
+<mdui-top-app-bar>
+  <mdui-top-app-bar-title id="appTitle" data-i18n="appTitle">我的世界成就图片生成器</mdui-top-app-bar-title>
+  <div style="flex-grow:1"></div>
+  <div class="topbar-actions">
+    <mdui-dropdown class="language-dropdown">
+      <mdui-button slot="trigger" variant="text" icon-only id="languageButton" aria-label="语言"><mdui-tooltip content="语言"><span class="material-symbols-outlined">translate</span></mdui-tooltip></mdui-button>
+      <mdui-menu class="language-menu" selects="single" value="zh_hans">
+      <mdui-menu-item value="zh_hans" selected>简体中文</mdui-menu-item>
+      <mdui-menu-item value="zh_meme">梗体中文</mdui-menu-item>
+      <mdui-menu-item value="zh_hant">繁體中文</mdui-menu-item>
+      <mdui-menu-item value="yue">粵語</mdui-menu-item>
+      <mdui-menu-item value="lzh">文言</mdui-menu-item>
+      <mdui-menu-item value="lzh_hans">简体文言</mdui-menu-item>
+      <mdui-menu-item value="ja">日本語</mdui-menu-item>
+      <mdui-menu-item value="ko">한국어</mdui-menu-item>
+      <mdui-menu-item value="en_us">English (US)</mdui-menu-item>
+      <mdui-menu-item value="ru">Русский</mdui-menu-item>
+      <mdui-menu-item value="id">Bahasa Indonesia</mdui-menu-item>
+      <mdui-menu-item value="de">Deutsch</mdui-menu-item>
+    </mdui-menu>
+    </mdui-dropdown>
+  </div>
+</mdui-top-app-bar>
+
+<section class="intro" aria-labelledby="seoTitle">
+  <div class="eyebrow">MINECRAFT ACHIEVEMENT GENERATOR</div>
+  <h1 id="seoTitle" data-i18n="seoHeading">我的世界成就图片生成器</h1>
+</section>
+<noscript><p class="noscript" data-i18n="noscript">本工具需要启用 JavaScript 才能搜索物品、编辑成就并导出成就图片。</p></noscript>
+
+<main class="wrap">
+  <div class="side">
+    <mdui-card class="pad" variant="outlined">
+      <h2 class="section-title" id="previewHeading" data-i18n="previewHeading">成就预览</h2>
+      <div class="stage"><canvas id="preview"></canvas></div>
+      <div class="row" style="margin-top:16px">
+        <mdui-button id="download" variant="tonal" full-width data-i18n="exportImage"><span class="material-symbols-outlined" slot="icon">download</span>导出成就图</mdui-button>
+      </div>
+    </mdui-card>
+    <div class="export-action">
+      <h2 class="section-title" id="exportHeading" data-i18n="exportHeading">导出成就</h2>
+      <mdui-select id="exportFormat" value="png" label="图片格式" data-i18n-label="imageFormat" style="width:100%;flex:none">
+        <mdui-menu-item value="png">PNG</mdui-menu-item>
+        <mdui-menu-item value="webp" data-i18n="webp">WebP（网页专用）</mdui-menu-item>
+        <mdui-menu-item value="jpeg">JPEG</mdui-menu-item>
+      </mdui-select>
+      <mdui-select id="scale" value="2" label="导出尺寸" data-i18n-label="exportSize" style="width:100%;flex:none">
+        <mdui-menu-item id="scale1" value="1" data-i18n="scale1">1x（320 × 64）</mdui-menu-item>
+        <mdui-menu-item id="scale2" value="2" data-i18n="scale2">2x（640 × 128）</mdui-menu-item>
+      </mdui-select>
+    </div>
+  </div>
+
+  <mdui-card class="pad" variant="outlined">
+    <h2 class="section-title" id="iconHeading" data-i18n="iconHeading">图标选择</h2>
+    <div class="row">
+      <mdui-text-field id="search" class="grow" label="搜索物品" data-i18n-label="search"
+                       placeholder="apple / 苹果 / diamond_sword / 钻石剑" data-i18n-placeholder="searchPlaceholder"
+                       clearable><span class="material-symbols-outlined" slot="icon">search</span></mdui-text-field>
+      <mdui-button variant="tonal" id="pick" data-i18n="customImage"><span class="material-symbols-outlined" slot="icon">upload</span>自定义图片</mdui-button>
+      <input type="file" id="file" accept="image/*" hidden>
+    </div>
+    <div id="hintRow" class="hint-row loading">
+      <mdui-circular-progress id="hintSpinner" class="hint-spinner" aria-hidden="true"></mdui-circular-progress>
+      <div id="hint" class="dim" data-i18n="loadingItems">正在加载物品列表…</div>
+    </div>
+    <div id="results"></div>
+    <div id="current" class="dim"></div>
+  </mdui-card>
+
+  <mdui-card class="pad" variant="outlined" id="presetCard">
+    <mdui-collapse accordion>
+      <mdui-collapse-item value="presets">
+        <span slot="header" class="preset-header">
+          <span class="section-title preset-title" id="presetHeading" data-i18n="presetHeading">原版成就预设</span>
+          <span class="material-symbols-outlined preset-toggle">expand_more</span>
+        </span>
+        <p class="dim preset-hint" data-i18n="presetHint">点击原版进度，自动填入图标、标题与描述</p>
+        <div id="presets" class="presets"></div>
+      </mdui-collapse-item>
+    </mdui-collapse>
+  </mdui-card>
+
+  <mdui-card class="pad" variant="outlined">
+    <h2 class="section-title" id="textHeading" data-i18n="textHeading">文字编辑</h2>
+    <div class="row">
+      <mdui-text-field id="title" class="grow" label="成就标题" data-i18n-label="titleLabel" value="获得成就！"
+                       maxlength="40" helper="游戏内默认为金黄色" data-i18n-helper="titleHelper"></mdui-text-field>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <span class="color-label" data-i18n="currentColor">目前颜色：</span>
+      <span id="titleColorPreview" class="color-swatch"></span>
+      <mdui-button variant="tonal" class="color-pick" id="titleColorPick" data-i18n="changeColor">修改颜色</mdui-button>
+      <input type="color" id="titleColor" class="color-input" value="#ffff00">
+    </div>
+    <mdui-divider></mdui-divider>
+    <div class="row">
+      <mdui-text-field id="body" class="grow" label="成就正文" data-i18n-label="bodyLabel" rows="2"
+                       value="成就文本" maxlength="120"></mdui-text-field>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <span class="color-label" data-i18n="currentColor">目前颜色：</span>
+      <span id="bodyColorPreview" class="color-swatch"></span>
+      <mdui-button variant="tonal" class="color-pick" id="bodyColorPick" data-i18n="changeColor">修改颜色</mdui-button>
+      <input type="color" id="bodyColor" class="color-input" value="#ffffff">
+    </div>
+    <mdui-divider></mdui-divider>
+    <div class="row font-row">
+      <mdui-select id="fontSelect" class="grow" variant="outlined" label="字体" data-i18n-label="chooseFont" value="minecraft">
+        <mdui-menu-item value="unifont" data-i18n="fontUnifont">Unifont（像素字体）</mdui-menu-item>
+        <mdui-menu-item value="minecraft" data-i18n="fontMinecraft">我的世界（原版字体）</mdui-menu-item>
+        <mdui-menu-item value="sans" data-i18n="fontSans">思源黑体 SC</mdui-menu-item>
+        <mdui-menu-item value="serif" data-i18n="fontSerif">思源宋体</mdui-menu-item>
+        <mdui-menu-item value="fusion" data-i18n="fontFusion">缝合像素字体 12px</mdui-menu-item>
+        <mdui-menu-item value="smiley" data-i18n="fontSmiley">得意黑</mdui-menu-item>
+        <mdui-menu-item value="kuaile" data-i18n="fontKuaile">站酷快乐体</mdui-menu-item>
+        <mdui-menu-item value="childfun" data-i18n="fontChildfun">游趣体</mdui-menu-item>
+        <mdui-menu-item value="cef" data-i18n="fontCef">快去写作业 CJK</mdui-menu-item>
+        <mdui-menu-item value="maoken" data-i18n="fontMaoken">猫啃什锦黑</mdui-menu-item>
+        <mdui-menu-item value="wenkai" data-i18n="fontWenkai">霞鹜文楷 TC</mdui-menu-item>
+        <mdui-menu-item value="nyan" data-i18n="fontNyan">喵块体</mdui-menu-item>
+        <mdui-menu-item value="yuruka" data-i18n="fontYuruka">Yuruka Std</mdui-menu-item>
+        <mdui-menu-item value="link" data-i18n="fontLink">自定义外链字体</mdui-menu-item>
+        <mdui-menu-item value="local" data-i18n="fontLocal">选择设备上的字体</mdui-menu-item>
+      </mdui-select>
+      <mdui-tooltip id="fontLicenseTooltip" variant="rich" placement="top">
+        <span id="fontLicense" class="font-license-chip font-license-success" tabindex="0">开放许可证</span>
+        <span id="fontLicenseContent" slot="content"></span>
+      </mdui-tooltip>
+      <mdui-text-field id="fontUrl" class="grow hide" label="字体文件地址" data-i18n-label="fontUrl"
+                       placeholder="https://example.com/font.woff2"></mdui-text-field>
+      <mdui-button variant="tonal" id="fontPick" class="hide" data-i18n="chooseFile"><span class="material-symbols-outlined" slot="icon">upload</span>选择字体文件</mdui-button>
+      <input type="file" id="fontFile" hidden
+             accept=".woff2,.woff,.otf,.ttf,.ttc,font/woff2,font/woff,font/otf,font/ttf">
+      <span class="row" style="gap:8px;flex-wrap:nowrap"><span id="boldLabel" data-i18n="bold">加粗</span><mdui-switch id="bold"></mdui-switch></span>
+    </div>
+  </mdui-card>
+</main>
+
+<footer class="site-footer">
+  <div><span data-i18n="footerFirst">声明：本站与微软公司和 Mojang 无任何从属关系</span></div>
+  <div class="footer-links">
+    <a href="https://qm.qq.com/q/ToZtPXNRGS" target="_blank" rel="noopener noreferrer" data-i18n="qqGroup">QQ群组</a>
+    <span class="footer-sep" aria-hidden="true">|</span>
+    <a href="/tools/" data-i18n="moreTools">更多工具</a>
+    <span class="footer-sep" aria-hidden="true">|</span>
+    <button type="button" id="openSkill" class="footer-link" data-i18n="aiSkill">AI生成成就 Skill</button>
+  </div>
+  <div class="footer-operated" data-i18n-html="footerOperated">由 <a href="https://meowco.cn" target="_blank" rel="nofollow noopener">MeowcoQAQ</a> 运营</div>
+</footer>
+
+<mdui-dialog id="skillDialog" class="skill-dialog" close-on-overlay-click close-on-esc>
+  <div slot="header" class="skill-header">
+    <span class="skill-title" data-i18n="aiSkill">AI生成成就 Skill</span>
+    <mdui-button-icon id="closeSkill" class="skill-close" aria-label="关闭" data-i18n-aria-label="close"><span class="material-symbols-outlined" aria-hidden="true">close</span></mdui-button-icon>
+  </div>
+  <mdui-tabs id="skillTabs" class="skill-tabs" value="content">
+    <mdui-tab value="content" data-i18n="skillTabContent">技能内容</mdui-tab>
+    <mdui-tab value="install" data-i18n="skillTabInstall">让AI帮助安装</mdui-tab>
+    <mdui-tab-panel slot="panel" value="content">
+      <div id="skillBody" class="skill-body">
+        <p class="dim" data-i18n="skillLoading">正在加载技能…</p>
+      </div>
+    </mdui-tab-panel>
+    <mdui-tab-panel slot="panel" value="install">
+      <div id="skillInstallBody" class="skill-body skill-install"></div>
+    </mdui-tab-panel>
+  </mdui-tabs>
+  <mdui-button slot="action" variant="tonal" id="copySkill"><span id="copySkillLabel" data-i18n="copySkill">复制 SKILL.md</span></mdui-button>
+</mdui-dialog>
+
+<script type="module" src="static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "mc-achievement-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minecraft成就图片生成器，纯静态页面，支持导出成就图片",
+  "homepage": "https://www.mcneko.com/tools/achievement/",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js --self-test && node scripts/check-seo.js",
+    "check:seo": "node scripts/check-seo.js",
+    "download:textures": "node scripts/download-textures.js",
+    "skill:docs": "node scripts/generate-skill-docs.js"
+  }
+}

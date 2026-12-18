@@ -1,0 +1,120 @@
+/* 字体数据、加载与字体选择弹窗 */
+import { state, FONT_FAMILY, S, fontSpec } from '../core/config.js';
+import { t, onLanguageChange, languageReady } from '../i18n/i18n.js';
+import { render } from '../render/render.js';
+
+export const FONTS = {
+  unifont: 'https://cdn.jsdmirror.com/gh/nkqa/homepage@main/static/fonts/Unifont.woff2',
+  minecraft: 'https://cdn.jsdmirror.com/gh/nkqa/3d-totem-generator@main/src/font/minecraft.otf',
+  sans: 'https://cdn.jsdmirror.com/gh/adobe-fonts/source-han-sans@release/OTF/SimplifiedChinese/SourceHanSansSC-Regular.otf',
+  fusion: 'https://cdn.jsdmirror.com/gh/nkqa/homepage@main/static/fonts/fusion-pixel-12px-proportional-zh_hans.otf.woff2',
+  nyan: 'https://cdn.jsdmirror.com/gh/MCNeko-Forum/NyanBlockFont@main/fonts/NyanBlockFont-Light.woff2',
+  yuruka: 'https://cdn.jsdmirror.com/gh/BedrockDigger/sekai-stickers@main/src/fonts/YurukaStd.woff2',
+};
+const UNIFONT_FAMILY = 'MCGenUnifont';
+document.fonts.add(new FontFace(UNIFONT_FAMILY, `url("${FONTS.unifont}")`));
+export const CSS_FONTS = {
+  serif: { css: 'https://fontsapi.zeoseven.com/285/main/result.css', family: 'Noto Serif CJK' },
+  smiley: { css: 'https://cn-font.claude-code-best.win/packages/dyh/dist/SmileySans-Oblique/result.css', family: 'Smiley Sans Oblique' },
+  kuaile: { css: 'https://gstatic.aby.pub/css2?family=ZCOOL+KuaiLe&display=swap', family: 'ZCOOL KuaiLe' },
+  childfun: { css: 'https://cn-font.claude-code-best.win/packages/yqt/dist/ChildFunSans-Demo/result.css', family: 'Child Fun Sans Demo' },
+  cef: { css: 'https://cn-font.claude-code-best.win/packages/cef/dist/CEFFontsCJK-Regular/result.css', family: 'CEF Fonts CJK' },
+  maoken: { css: 'https://cn-font.claude-code-best.win/packages/mksjh/dist/MaokenAssortedSans/result.css', family: 'MaokenAssortedSans' },
+  wenkai: { css: 'https://gstatic.aby.pub/css2?family=LXGW+WenKai+TC&display=swap', family: 'LXGW WenKai TC' },
+};
+export const FONT_LIST = ['unifont', 'minecraft', 'sans', 'serif', 'fusion', 'smiley', 'kuaile', 'childfun', 'cef', 'maoken', 'wenkai', 'nyan', 'yuruka', 'link', 'local'];
+// 字体名的多语言文案
+const FONT_LABEL_KEYS = {
+  unifont: 'fontUnifont', minecraft: 'fontMinecraft', sans: 'fontSans', serif: 'fontSerif', fusion: 'fontFusion',
+  smiley: 'fontSmiley', kuaile: 'fontKuaile', childfun: 'fontChildfun', cef: 'fontCef', maoken: 'fontMaoken',
+  wenkai: 'fontWenkai', nyan: 'fontNyan', yuruka: 'fontYuruka', link: 'fontLink', local: 'fontLocal',
+};
+// 许可说明只展示可见结论，详细来源保留在 tooltip，避免误导商用判断
+const FONT_LICENSES = {
+  unifont: ['fontLicenseOpen', 'fontLicenseUnifont', 'success'],
+  minecraft: ['fontLicenseOpen', 'fontLicenseMinecraftTen', 'success'],
+  sans: ['fontLicenseOpen', 'fontLicenseSans', 'success'],
+  serif: ['fontLicenseOpen', 'fontLicenseSerif', 'success'],
+  fusion: ['fontLicenseOpen', 'fontLicenseFusionPixel', 'success'],
+  smiley: ['fontLicenseOpen', 'fontLicenseSmiley', 'success'],
+  kuaile: ['fontLicenseOpen', 'fontLicenseKuaile', 'success'],
+  childfun: ['fontLicenseOpen', 'fontLicenseChildfun', 'success'],
+  cef: ['fontLicenseOpen', 'fontLicenseCef', 'success'],
+  maoken: ['fontLicenseOpen', 'fontLicenseMaoken', 'success'],
+  wenkai: ['fontLicenseOpen', 'fontLicenseWenkai', 'success'],
+  nyan: ['fontLicenseOpen', 'fontLicenseNyan', 'success'],
+  yuruka: ['fontLicenseRestricted', 'fontLicenseYuruka', 'orange'],
+  link: ['fontLicenseCustomShort', 'fontLicenseCustom', 'blue'],
+  local: ['fontLicenseCustomShort', 'fontLicenseCustom', 'blue'],
+};
+export const fontLabel = key => t(FONT_LABEL_KEYS[key] || key);
+export let loadedUrl = '';
+let loadedCss = '', fontFace = null;
+export async function applyFont(url, quiet) {
+  url = (url || '').trim();
+  if (!url || (url === loadedUrl && state.family === FONT_FAMILY)) return false;
+  try {
+    const face = new FontFace(FONT_FAMILY, `url("${url}")`); await face.load();
+    if (fontFace) document.fonts.delete(fontFace);
+    document.fonts.add(face); fontFace = face; loadedUrl = url; state.family = FONT_FAMILY; loadedCss = '';
+    state.fallback = url === FONTS.minecraft ? UNIFONT_FAMILY : 'monospace';
+    if (state.fallback !== 'monospace') await document.fonts.load(`16px "${state.fallback}"`);
+    render(); if (!quiet) mdui.snackbar({ message: t('fontApplied') }); return true;
+  } catch (e) { mdui.snackbar({ message: t('fontLoadFailed') }); return false; }
+}
+export async function ensureGlyphs() { if (!loadedCss) return; await document.fonts.load(fontSpec(S, false), state.title + state.body); render(); }
+export async function applyCssFont({ css, family }, quiet) {
+  if (css === loadedCss && state.family === family) return false;
+  try {
+    await new Promise((ok, no) => { const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css; link.onload = ok; link.onerror = no; document.head.appendChild(link); });
+    await document.fonts.load(`16px "${family}"`, state.title + state.body);
+    loadedCss = css; state.family = family; state.fallback = 'monospace';
+    render(); if (!quiet) mdui.snackbar({ message: t('fontApplied') }); return true;
+  } catch (e) { mdui.snackbar({ message: t('fontLoadFailed') }); return false; }
+}
+const fontSelectEl = document.getElementById('fontSelect'), fontLicenseEl = document.getElementById('fontLicense');
+const fontLicenseTooltipEl = document.getElementById('fontLicenseTooltip'), fontLicenseContentEl = document.getElementById('fontLicenseContent');
+// MDUI tooltip 内部 popup 尚未创建时若被 hover/focus 会抛错，等渲染完成再启用。
+fontLicenseTooltipEl.disabled = true;
+customElements.whenDefined('mdui-tooltip')
+  .then(() => fontLicenseTooltipEl.updateComplete)
+  .then(() => { if (fontLicenseTooltipEl.isConnected) fontLicenseTooltipEl.disabled = false; })
+  .catch(() => {});
+const fontUrlEl = document.getElementById('fontUrl'), fontPickEl = document.getElementById('fontPick'), fontFileEl = document.getElementById('fontFile');
+fontUrlEl.value = FONTS.minecraft; let fontKey = 'minecraft';
+const syncFontLabels = () => {
+  for (const item of fontSelectEl.querySelectorAll('mdui-menu-item')) {
+    const key = item.value;
+    if (FONT_LABEL_KEYS[key]) {
+      const label = t(FONT_LABEL_KEYS[key]);
+      if (item.firstChild && item.firstChild.nodeType === Node.TEXT_NODE) item.firstChild.textContent = label;
+    }
+  }
+};
+const syncFontUI = () => {
+  fontSelectEl.value = fontKey;
+  fontUrlEl.classList.toggle('hide', fontKey !== 'link');
+  fontPickEl.classList.toggle('hide', fontKey !== 'local');
+  const license = FONT_LICENSES[fontKey];
+  if (!license) return;
+  const [labelKey, tooltipKey, color] = license;
+  fontLicenseEl.textContent = t(labelKey);
+  fontLicenseContentEl.innerHTML = t(tooltipKey);
+  fontLicenseEl.className = `font-license-chip font-license-${color}`;
+};
+const pickFont = key => {
+  fontKey = key;
+  syncFontUI();
+  if (key === 'link') { fontUrlEl.focus(); return; }
+  if (key === 'local') return;
+  if (CSS_FONTS[key]) { applyCssFont(CSS_FONTS[key], false); return; }
+  fontUrlEl.value = FONTS[key];
+  applyFont(FONTS[key], false);
+};
+fontSelectEl.addEventListener('change', () => pickFont(fontSelectEl.value));
+fontUrlEl.addEventListener('change', () => applyFont(fontUrlEl.value));
+fontPickEl.onclick = () => fontFileEl.click();
+fontFileEl.onchange = () => { const f = fontFileEl.files[0]; if (f) applyFont(URL.createObjectURL(f), false); };
+onLanguageChange(() => { syncFontLabels(); syncFontUI(); });
+languageReady.then(() => { syncFontLabels(); syncFontUI(); }, () => {});
+syncFontUI();
