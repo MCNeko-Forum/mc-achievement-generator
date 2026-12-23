@@ -52,7 +52,7 @@ export function textLayout() {
 
 // 导出尺寸菜单里的高度会随文字行数变化，这里同步一下
 function syncScaleLabels(height) {
-  for (const [id, scale] of [['scale1', 1], ['scale2', 2]]) {
+  for (const [id, scale] of [['scale1', 1], ['scale2', 2], ['scale3', 3], ['scale4', 4], ['scale5', 5], ['scale6', 6]]) {
     const el = document.getElementById(id);
     if (!el) continue;
     const base = t(el.dataset.i18n);

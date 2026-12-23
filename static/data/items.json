@@ -1,8 +1,19 @@
 {
-  "version": "26.2",
+  "version": "26.4",
   "kind": "item",
-  "count": 1519,
+  "count": 1668,
   "items": [
+    {
+      "id": "abandoned_camp_map",
+      "name": "Abandoned Camp Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "abandoned_camp_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/abandoned_camp_map.png",
+      "page": "/item/abandoned_camp_map/"
+    },
     {
       "id": "acacia_boat",
       "name": "Acacia Boat",
@@ -1137,6 +1148,39 @@
       "page": "/block/black_concrete_powder/"
     },
     {
+      "id": "black_concrete_slab",
+      "name": "Black Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/black_concrete_slab.png",
+      "page": "/block/black_concrete_slab/"
+    },
+    {
+      "id": "black_concrete_stairs",
+      "name": "Black Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/black_concrete_stairs.png",
+      "page": "/block/black_concrete_stairs/"
+    },
+    {
+      "id": "black_cushion",
+      "name": "Black Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/black_cushion.png",
+      "page": "/item/black_cushion/"
+    },
+    {
       "id": "black_dye",
       "name": "Black Dye",
       "category": "coloured",
@@ -1223,6 +1267,28 @@
       "flat": false,
       "render": "/render/item/black_wool.png",
       "page": "/block/black_wool/"
+    },
+    {
+      "id": "black_wool_slab",
+      "name": "Black Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/black_wool_slab.png",
+      "page": "/block/black_wool_slab/"
+    },
+    {
+      "id": "black_wool_stairs",
+      "name": "Black Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/black_wool_stairs.png",
+      "page": "/block/black_wool_stairs/"
     },
     {
       "id": "blackstone",
@@ -1401,6 +1467,39 @@
       "page": "/block/blue_concrete_powder/"
     },
     {
+      "id": "blue_concrete_slab",
+      "name": "Blue Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/blue_concrete_slab.png",
+      "page": "/block/blue_concrete_slab/"
+    },
+    {
+      "id": "blue_concrete_stairs",
+      "name": "Blue Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/blue_concrete_stairs.png",
+      "page": "/block/blue_concrete_stairs/"
+    },
+    {
+      "id": "blue_cushion",
+      "name": "Blue Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/blue_cushion.png",
+      "page": "/item/blue_cushion/"
+    },
+    {
       "id": "blue_dye",
       "name": "Blue Dye",
       "category": "coloured",
@@ -1520,6 +1619,28 @@
       "flat": false,
       "render": "/render/item/blue_wool.png",
       "page": "/block/blue_wool/"
+    },
+    {
+      "id": "blue_wool_slab",
+      "name": "Blue Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/blue_wool_slab.png",
+      "page": "/block/blue_wool_slab/"
+    },
+    {
+      "id": "blue_wool_stairs",
+      "name": "Blue Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/blue_wool_stairs.png",
+      "page": "/block/blue_wool_stairs/"
     },
     {
       "id": "bogged_spawn_egg",
@@ -1775,6 +1896,17 @@
       "page": "/block/bricks/"
     },
     {
+      "id": "brittle_ice",
+      "name": "Brittle Ice",
+      "category": "natural",
+      "categoryName": "Natural blocks",
+      "material": "brittle_ice",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/brittle_ice.png",
+      "page": "/block/brittle_ice/"
+    },
+    {
       "id": "brown_banner",
       "name": "Brown Banner",
       "category": "misc",
@@ -1850,6 +1982,39 @@
       "flat": false,
       "render": "/render/item/brown_concrete_powder.png",
       "page": "/block/brown_concrete_powder/"
+    },
+    {
+      "id": "brown_concrete_slab",
+      "name": "Brown Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/brown_concrete_slab.png",
+      "page": "/block/brown_concrete_slab/"
+    },
+    {
+      "id": "brown_concrete_stairs",
+      "name": "Brown Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/brown_concrete_stairs.png",
+      "page": "/block/brown_concrete_stairs/"
+    },
+    {
+      "id": "brown_cushion",
+      "name": "Brown Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/brown_cushion.png",
+      "page": "/item/brown_cushion/"
     },
     {
       "id": "brown_dye",
@@ -1973,6 +2138,28 @@
       "page": "/block/brown_wool/"
     },
     {
+      "id": "brown_wool_slab",
+      "name": "Brown Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/brown_wool_slab.png",
+      "page": "/block/brown_wool_slab/"
+    },
+    {
+      "id": "brown_wool_stairs",
+      "name": "Brown Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/brown_wool_stairs.png",
+      "page": "/block/brown_wool_stairs/"
+    },
+    {
       "id": "brush",
       "name": "Brush",
       "category": "tools",
@@ -2050,6 +2237,50 @@
       "page": "/item/bundle/"
     },
     {
+      "id": "buried_ancient_city_map",
+      "name": "Buried Ancient City Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "buried_ancient_city_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/buried_ancient_city_map.png",
+      "page": "/item/buried_ancient_city_map/"
+    },
+    {
+      "id": "buried_mineshaft_map",
+      "name": "Buried Mineshaft Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "buried_mineshaft_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/buried_mineshaft_map.png",
+      "page": "/item/buried_mineshaft_map/"
+    },
+    {
+      "id": "buried_treasure_map",
+      "name": "Buried Treasure Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "buried_treasure_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/buried_treasure_map.png",
+      "page": "/item/buried_treasure_map/"
+    },
+    {
+      "id": "buried_trial_chambers_map",
+      "name": "Buried Trial Chambers Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "buried_trial_chambers_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/buried_trial_chambers_map.png",
+      "page": "/item/buried_trial_chambers_map/"
+    },
+    {
       "id": "burn_pottery_sherd",
       "name": "Burn Pottery Sherd",
       "category": "ingredients",
@@ -2114,6 +2345,50 @@
       "flat": false,
       "render": "/render/item/calcite.png",
       "page": "/block/calcite/"
+    },
+    {
+      "id": "calcite_pillar",
+      "name": "Calcite Pillar",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/calcite_pillar.png",
+      "page": "/block/calcite_pillar/"
+    },
+    {
+      "id": "calcite_slab",
+      "name": "Calcite Slab",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/calcite_slab.png",
+      "page": "/block/calcite_slab/"
+    },
+    {
+      "id": "calcite_stairs",
+      "name": "Calcite Stairs",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/calcite_stairs.png",
+      "page": "/block/calcite_stairs/"
+    },
+    {
+      "id": "calcite_wall",
+      "name": "Calcite Wall",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/calcite_wall.png",
+      "page": "/item/calcite_wall/"
     },
     {
       "id": "calibrated_sculk_sensor",
@@ -2633,6 +2908,17 @@
       "page": "/block/chiseled_nether_bricks/"
     },
     {
+      "id": "chiseled_packed_ice",
+      "name": "Chiseled Packed Ice",
+      "category": "natural",
+      "categoryName": "Natural blocks",
+      "material": "packed_ice",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/chiseled_packed_ice.png",
+      "page": "/block/chiseled_packed_ice/"
+    },
+    {
       "id": "chiseled_polished_blackstone",
       "name": "Chiseled Polished Blackstone",
       "category": "building",
@@ -2686,6 +2972,17 @@
       "flat": false,
       "render": "/render/item/chiseled_sandstone.png",
       "page": "/block/chiseled_sandstone/"
+    },
+    {
+      "id": "chiseled_soulshale",
+      "name": "Chiseled Soulshale",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "soulshale",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/chiseled_soulshale.png",
+      "page": "/block/chiseled_soulshale/"
     },
     {
       "id": "chiseled_stone_bricks",
@@ -4041,6 +4338,39 @@
       "page": "/block/cyan_concrete_powder/"
     },
     {
+      "id": "cyan_concrete_slab",
+      "name": "Cyan Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/cyan_concrete_slab.png",
+      "page": "/block/cyan_concrete_slab/"
+    },
+    {
+      "id": "cyan_concrete_stairs",
+      "name": "Cyan Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/cyan_concrete_stairs.png",
+      "page": "/block/cyan_concrete_stairs/"
+    },
+    {
+      "id": "cyan_cushion",
+      "name": "Cyan Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/cyan_cushion.png",
+      "page": "/item/cyan_cushion/"
+    },
+    {
       "id": "cyan_dye",
       "name": "Cyan Dye",
       "category": "coloured",
@@ -4127,6 +4457,28 @@
       "flat": false,
       "render": "/render/item/cyan_wool.png",
       "page": "/block/cyan_wool/"
+    },
+    {
+      "id": "cyan_wool_slab",
+      "name": "Cyan Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/cyan_wool_slab.png",
+      "page": "/block/cyan_wool_slab/"
+    },
+    {
+      "id": "cyan_wool_stairs",
+      "name": "Cyan Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/cyan_wool_stairs.png",
+      "page": "/block/cyan_wool_stairs/"
     },
     {
       "id": "damaged_anvil",
@@ -4776,6 +5128,28 @@
       "flat": false,
       "render": "/render/item/deepslate_tiles.png",
       "page": "/block/deepslate_tiles/"
+    },
+    {
+      "id": "desert_pyramid_map",
+      "name": "Desert Pyramid Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "desert_pyramid_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/desert_pyramid_map.png",
+      "page": "/item/desert_pyramid_map/"
+    },
+    {
+      "id": "desert_village_map",
+      "name": "Desert Village Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "desert_village_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/desert_village_map.png",
+      "page": "/item/desert_village_map/"
     },
     {
       "id": "detector_rail",
@@ -5933,6 +6307,17 @@
       "page": "/item/frogspawn/"
     },
     {
+      "id": "frostbite_spawn_egg",
+      "name": "Frostbite Spawn Egg",
+      "category": "spawn_eggs",
+      "categoryName": "Spawn eggs",
+      "material": "frostbite",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/frostbite_spawn_egg.png",
+      "page": "/item/frostbite_spawn_egg/"
+    },
+    {
       "id": "furnace",
       "name": "Furnace",
       "category": "functional",
@@ -6494,6 +6879,39 @@
       "page": "/block/gray_concrete_powder/"
     },
     {
+      "id": "gray_concrete_slab",
+      "name": "Gray Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/gray_concrete_slab.png",
+      "page": "/block/gray_concrete_slab/"
+    },
+    {
+      "id": "gray_concrete_stairs",
+      "name": "Gray Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/gray_concrete_stairs.png",
+      "page": "/block/gray_concrete_stairs/"
+    },
+    {
+      "id": "gray_cushion",
+      "name": "Gray Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/gray_cushion.png",
+      "page": "/item/gray_cushion/"
+    },
+    {
       "id": "gray_dye",
       "name": "Gray Dye",
       "category": "coloured",
@@ -6582,6 +7000,28 @@
       "page": "/block/gray_wool/"
     },
     {
+      "id": "gray_wool_slab",
+      "name": "Gray Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/gray_wool_slab.png",
+      "page": "/block/gray_wool_slab/"
+    },
+    {
+      "id": "gray_wool_stairs",
+      "name": "Gray Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/gray_wool_stairs.png",
+      "page": "/block/gray_wool_stairs/"
+    },
+    {
       "id": "green_banner",
       "name": "Green Banner",
       "category": "misc",
@@ -6657,6 +7097,39 @@
       "flat": false,
       "render": "/render/item/green_concrete_powder.png",
       "page": "/block/green_concrete_powder/"
+    },
+    {
+      "id": "green_concrete_slab",
+      "name": "Green Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/green_concrete_slab.png",
+      "page": "/block/green_concrete_slab/"
+    },
+    {
+      "id": "green_concrete_stairs",
+      "name": "Green Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/green_concrete_stairs.png",
+      "page": "/block/green_concrete_stairs/"
+    },
+    {
+      "id": "green_cushion",
+      "name": "Green Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/green_cushion.png",
+      "page": "/item/green_cushion/"
     },
     {
       "id": "green_dye",
@@ -6745,6 +7218,28 @@
       "flat": false,
       "render": "/render/item/green_wool.png",
       "page": "/block/green_wool/"
+    },
+    {
+      "id": "green_wool_slab",
+      "name": "Green Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/green_wool_slab.png",
+      "page": "/block/green_wool_slab/"
+    },
+    {
+      "id": "green_wool_stairs",
+      "name": "Green Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/green_wool_stairs.png",
+      "page": "/block/green_wool_stairs/"
     },
     {
       "id": "grindstone",
@@ -7053,6 +7548,39 @@
       "flat": false,
       "render": "/render/item/ice.png",
       "page": "/block/ice/"
+    },
+    {
+      "id": "ice_ball",
+      "name": "Ice Ball",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "ice_ball",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/ice_ball.png",
+      "page": "/item/ice_ball/"
+    },
+    {
+      "id": "ice_crystal",
+      "name": "Ice Crystal",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "ice_crystal",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/ice_crystal.png",
+      "page": "/item/ice_crystal/"
+    },
+    {
+      "id": "icicle",
+      "name": "Icicle",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "icicle",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/icicle.png",
+      "page": "/item/icicle/"
     },
     {
       "id": "infested_chiseled_stone_bricks",
@@ -7539,6 +8067,17 @@
       "page": "/block/jungle_pressure_plate/"
     },
     {
+      "id": "jungle_pyramid_map",
+      "name": "Jungle Pyramid Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "jungle_pyramid_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/jungle_pyramid_map.png",
+      "page": "/item/jungle_pyramid_map/"
+    },
+    {
       "id": "jungle_sapling",
       "name": "Jungle Sapling",
       "category": "plants",
@@ -7924,6 +8463,39 @@
       "page": "/block/light_blue_concrete_powder/"
     },
     {
+      "id": "light_blue_concrete_slab",
+      "name": "Light Blue Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_blue_concrete_slab.png",
+      "page": "/block/light_blue_concrete_slab/"
+    },
+    {
+      "id": "light_blue_concrete_stairs",
+      "name": "Light Blue Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_blue_concrete_stairs.png",
+      "page": "/block/light_blue_concrete_stairs/"
+    },
+    {
+      "id": "light_blue_cushion",
+      "name": "Light Blue Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/light_blue_cushion.png",
+      "page": "/item/light_blue_cushion/"
+    },
+    {
       "id": "light_blue_dye",
       "name": "Light Blue Dye",
       "category": "coloured",
@@ -8012,6 +8584,28 @@
       "page": "/block/light_blue_wool/"
     },
     {
+      "id": "light_blue_wool_slab",
+      "name": "Light Blue Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_blue_wool_slab.png",
+      "page": "/block/light_blue_wool_slab/"
+    },
+    {
+      "id": "light_blue_wool_stairs",
+      "name": "Light Blue Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_blue_wool_stairs.png",
+      "page": "/block/light_blue_wool_stairs/"
+    },
+    {
       "id": "light_gray_banner",
       "name": "Light Gray Banner",
       "category": "misc",
@@ -8087,6 +8681,39 @@
       "flat": false,
       "render": "/render/item/light_gray_concrete_powder.png",
       "page": "/block/light_gray_concrete_powder/"
+    },
+    {
+      "id": "light_gray_concrete_slab",
+      "name": "Light Gray Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_gray_concrete_slab.png",
+      "page": "/block/light_gray_concrete_slab/"
+    },
+    {
+      "id": "light_gray_concrete_stairs",
+      "name": "Light Gray Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_gray_concrete_stairs.png",
+      "page": "/block/light_gray_concrete_stairs/"
+    },
+    {
+      "id": "light_gray_cushion",
+      "name": "Light Gray Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/light_gray_cushion.png",
+      "page": "/item/light_gray_cushion/"
     },
     {
       "id": "light_gray_dye",
@@ -8175,6 +8802,28 @@
       "flat": false,
       "render": "/render/item/light_gray_wool.png",
       "page": "/block/light_gray_wool/"
+    },
+    {
+      "id": "light_gray_wool_slab",
+      "name": "Light Gray Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_gray_wool_slab.png",
+      "page": "/block/light_gray_wool_slab/"
+    },
+    {
+      "id": "light_gray_wool_stairs",
+      "name": "Light Gray Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/light_gray_wool_stairs.png",
+      "page": "/block/light_gray_wool_stairs/"
     },
     {
       "id": "light_weighted_pressure_plate",
@@ -8309,6 +8958,39 @@
       "page": "/block/lime_concrete_powder/"
     },
     {
+      "id": "lime_concrete_slab",
+      "name": "Lime Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/lime_concrete_slab.png",
+      "page": "/block/lime_concrete_slab/"
+    },
+    {
+      "id": "lime_concrete_stairs",
+      "name": "Lime Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/lime_concrete_stairs.png",
+      "page": "/block/lime_concrete_stairs/"
+    },
+    {
+      "id": "lime_cushion",
+      "name": "Lime Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/lime_cushion.png",
+      "page": "/item/lime_cushion/"
+    },
+    {
       "id": "lime_dye",
       "name": "Lime Dye",
       "category": "coloured",
@@ -8395,6 +9077,28 @@
       "flat": false,
       "render": "/render/item/lime_wool.png",
       "page": "/block/lime_wool/"
+    },
+    {
+      "id": "lime_wool_slab",
+      "name": "Lime Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/lime_wool_slab.png",
+      "page": "/block/lime_wool_slab/"
+    },
+    {
+      "id": "lime_wool_stairs",
+      "name": "Lime Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/lime_wool_stairs.png",
+      "page": "/block/lime_wool_stairs/"
     },
     {
       "id": "lingering_potion",
@@ -8529,6 +9233,39 @@
       "page": "/block/magenta_concrete_powder/"
     },
     {
+      "id": "magenta_concrete_slab",
+      "name": "Magenta Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/magenta_concrete_slab.png",
+      "page": "/block/magenta_concrete_slab/"
+    },
+    {
+      "id": "magenta_concrete_stairs",
+      "name": "Magenta Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/magenta_concrete_stairs.png",
+      "page": "/block/magenta_concrete_stairs/"
+    },
+    {
+      "id": "magenta_cushion",
+      "name": "Magenta Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/magenta_cushion.png",
+      "page": "/item/magenta_cushion/"
+    },
+    {
       "id": "magenta_dye",
       "name": "Magenta Dye",
       "category": "coloured",
@@ -8615,6 +9352,28 @@
       "flat": false,
       "render": "/render/item/magenta_wool.png",
       "page": "/block/magenta_wool/"
+    },
+    {
+      "id": "magenta_wool_slab",
+      "name": "Magenta Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/magenta_wool_slab.png",
+      "page": "/block/magenta_wool_slab/"
+    },
+    {
+      "id": "magenta_wool_stairs",
+      "name": "Magenta Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/magenta_wool_stairs.png",
+      "page": "/block/magenta_wool_stairs/"
     },
     {
       "id": "magma_block",
@@ -9297,6 +10056,17 @@
       "flat": true,
       "render": "/render/item/music_disc_far.png",
       "page": "/item/music_disc_far/"
+    },
+    {
+      "id": "music_disc_flurry",
+      "name": "Music Disc Flurry",
+      "category": "music",
+      "categoryName": "Music and discs",
+      "material": "music_disc_flurry",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/music_disc_flurry.png",
+      "page": "/item/music_disc_flurry/"
     },
     {
       "id": "music_disc_lava_chicken",
@@ -10036,6 +10806,17 @@
       "page": "/block/obsidian/"
     },
     {
+      "id": "ocean_monument_map",
+      "name": "Ocean Monument Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "ocean_monument_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/ocean_monument_map.png",
+      "page": "/item/ocean_monument_map/"
+    },
+    {
       "id": "ocelot_spawn_egg",
       "name": "Ocelot Spawn Egg",
       "category": "spawn_eggs",
@@ -10168,6 +10949,39 @@
       "page": "/block/orange_concrete_powder/"
     },
     {
+      "id": "orange_concrete_slab",
+      "name": "Orange Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/orange_concrete_slab.png",
+      "page": "/block/orange_concrete_slab/"
+    },
+    {
+      "id": "orange_concrete_stairs",
+      "name": "Orange Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/orange_concrete_stairs.png",
+      "page": "/block/orange_concrete_stairs/"
+    },
+    {
+      "id": "orange_cushion",
+      "name": "Orange Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/orange_cushion.png",
+      "page": "/item/orange_cushion/"
+    },
+    {
       "id": "orange_dye",
       "name": "Orange Dye",
       "category": "coloured",
@@ -10199,6 +11013,17 @@
       "flat": true,
       "render": "/render/item/orange_harness.png",
       "page": "/item/orange_harness/"
+    },
+    {
+      "id": "orange_poplar_leaves",
+      "name": "Orange Poplar Leaves",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/orange_poplar_leaves.png",
+      "page": "/block/orange_poplar_leaves/"
     },
     {
       "id": "orange_shulker_box",
@@ -10265,6 +11090,28 @@
       "flat": false,
       "render": "/render/item/orange_wool.png",
       "page": "/block/orange_wool/"
+    },
+    {
+      "id": "orange_wool_slab",
+      "name": "Orange Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/orange_wool_slab.png",
+      "page": "/block/orange_wool_slab/"
+    },
+    {
+      "id": "orange_wool_stairs",
+      "name": "Orange Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/orange_wool_stairs.png",
+      "page": "/block/orange_wool_stairs/"
     },
     {
       "id": "oxeye_daisy",
@@ -10430,6 +11277,50 @@
       "flat": false,
       "render": "/render/item/packed_ice.png",
       "page": "/block/packed_ice/"
+    },
+    {
+      "id": "packed_ice_brick_slab",
+      "name": "Packed Ice Brick Slab",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "packed_ice",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/packed_ice_brick_slab.png",
+      "page": "/block/packed_ice_brick_slab/"
+    },
+    {
+      "id": "packed_ice_brick_stairs",
+      "name": "Packed Ice Brick Stairs",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "packed_ice",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/packed_ice_brick_stairs.png",
+      "page": "/block/packed_ice_brick_stairs/"
+    },
+    {
+      "id": "packed_ice_brick_wall",
+      "name": "Packed Ice Brick Wall",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "packed_ice",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/packed_ice_brick_wall.png",
+      "page": "/item/packed_ice_brick_wall/"
+    },
+    {
+      "id": "packed_ice_bricks",
+      "name": "Packed Ice Bricks",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "packed_ice",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/packed_ice_bricks.png",
+      "page": "/block/packed_ice_bricks/"
     },
     {
       "id": "packed_mud",
@@ -10916,6 +11807,39 @@
       "page": "/block/pink_concrete_powder/"
     },
     {
+      "id": "pink_concrete_slab",
+      "name": "Pink Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/pink_concrete_slab.png",
+      "page": "/block/pink_concrete_slab/"
+    },
+    {
+      "id": "pink_concrete_stairs",
+      "name": "Pink Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/pink_concrete_stairs.png",
+      "page": "/block/pink_concrete_stairs/"
+    },
+    {
+      "id": "pink_cushion",
+      "name": "Pink Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/pink_cushion.png",
+      "page": "/item/pink_cushion/"
+    },
+    {
       "id": "pink_dye",
       "name": "Pink Dye",
       "category": "coloured",
@@ -11026,6 +11950,28 @@
       "page": "/block/pink_wool/"
     },
     {
+      "id": "pink_wool_slab",
+      "name": "Pink Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/pink_wool_slab.png",
+      "page": "/block/pink_wool_slab/"
+    },
+    {
+      "id": "pink_wool_stairs",
+      "name": "Pink Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/pink_wool_stairs.png",
+      "page": "/block/pink_wool_stairs/"
+    },
+    {
       "id": "piston",
       "name": "Piston",
       "category": "redstone",
@@ -11057,6 +12003,17 @@
       "flat": true,
       "render": "/render/item/pitcher_pod.png",
       "page": "/item/pitcher_pod/"
+    },
+    {
+      "id": "plains_village_map",
+      "name": "Plains Village Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "plains_village_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/plains_village_map.png",
+      "page": "/item/plains_village_map/"
     },
     {
       "id": "player_head",
@@ -11277,6 +12234,94 @@
       "flat": false,
       "render": "/render/item/polished_blackstone_wall.png",
       "page": "/item/polished_blackstone_wall/"
+    },
+    {
+      "id": "polished_calcite",
+      "name": "Polished Calcite",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite.png",
+      "page": "/block/polished_calcite/"
+    },
+    {
+      "id": "polished_calcite_brick_slab",
+      "name": "Polished Calcite Brick Slab",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite_brick_slab.png",
+      "page": "/block/polished_calcite_brick_slab/"
+    },
+    {
+      "id": "polished_calcite_brick_stairs",
+      "name": "Polished Calcite Brick Stairs",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite_brick_stairs.png",
+      "page": "/block/polished_calcite_brick_stairs/"
+    },
+    {
+      "id": "polished_calcite_brick_wall",
+      "name": "Polished Calcite Brick Wall",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite_brick_wall.png",
+      "page": "/item/polished_calcite_brick_wall/"
+    },
+    {
+      "id": "polished_calcite_bricks",
+      "name": "Polished Calcite Bricks",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite_bricks.png",
+      "page": "/block/polished_calcite_bricks/"
+    },
+    {
+      "id": "polished_calcite_slab",
+      "name": "Polished Calcite Slab",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite_slab.png",
+      "page": "/block/polished_calcite_slab/"
+    },
+    {
+      "id": "polished_calcite_stairs",
+      "name": "Polished Calcite Stairs",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite_stairs.png",
+      "page": "/block/polished_calcite_stairs/"
+    },
+    {
+      "id": "polished_calcite_wall",
+      "name": "Polished Calcite Wall",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "calcite",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/polished_calcite_wall.png",
+      "page": "/item/polished_calcite_wall/"
     },
     {
       "id": "polished_cinnabar",
@@ -11519,6 +12564,193 @@
       "flat": false,
       "render": "/render/item/polished_tuff_wall.png",
       "page": "/item/polished_tuff_wall/"
+    },
+    {
+      "id": "poplar_boat",
+      "name": "Poplar Boat",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "poplar",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/poplar_boat.png",
+      "page": "/item/poplar_boat/"
+    },
+    {
+      "id": "poplar_button",
+      "name": "Poplar Button",
+      "category": "redstone",
+      "categoryName": "Redstone",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_button.png",
+      "page": "/item/poplar_button/"
+    },
+    {
+      "id": "poplar_chest_boat",
+      "name": "Poplar Boat with Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "poplar",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/poplar_chest_boat.png",
+      "page": "/item/poplar_chest_boat/"
+    },
+    {
+      "id": "poplar_door",
+      "name": "Poplar Door",
+      "category": "functional",
+      "categoryName": "Functional blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/poplar_door.png",
+      "page": "/item/poplar_door/"
+    },
+    {
+      "id": "poplar_fence",
+      "name": "Poplar Fence",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_fence.png",
+      "page": "/item/poplar_fence/"
+    },
+    {
+      "id": "poplar_fence_gate",
+      "name": "Poplar Fence Gate",
+      "category": "functional",
+      "categoryName": "Functional blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_fence_gate.png",
+      "page": "/block/poplar_fence_gate/"
+    },
+    {
+      "id": "poplar_hanging_sign",
+      "name": "Poplar Hanging Sign",
+      "category": "functional",
+      "categoryName": "Functional blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/poplar_hanging_sign.png",
+      "page": "/item/poplar_hanging_sign/"
+    },
+    {
+      "id": "poplar_log",
+      "name": "Poplar Log",
+      "category": "plants",
+      "categoryName": "Plants and fungi",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_log.png",
+      "page": "/block/poplar_log/"
+    },
+    {
+      "id": "poplar_planks",
+      "name": "Poplar Planks",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_planks.png",
+      "page": "/block/poplar_planks/"
+    },
+    {
+      "id": "poplar_pressure_plate",
+      "name": "Poplar Pressure Plate",
+      "category": "redstone",
+      "categoryName": "Redstone",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_pressure_plate.png",
+      "page": "/block/poplar_pressure_plate/"
+    },
+    {
+      "id": "poplar_sapling",
+      "name": "Poplar Sapling",
+      "category": "plants",
+      "categoryName": "Plants and fungi",
+      "material": "poplar",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/poplar_sapling.png",
+      "page": "/item/poplar_sapling/"
+    },
+    {
+      "id": "poplar_shelf",
+      "name": "Poplar Shelf",
+      "category": "functional",
+      "categoryName": "Functional blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_shelf.png",
+      "page": "/item/poplar_shelf/"
+    },
+    {
+      "id": "poplar_sign",
+      "name": "Poplar Sign",
+      "category": "functional",
+      "categoryName": "Functional blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/poplar_sign.png",
+      "page": "/item/poplar_sign/"
+    },
+    {
+      "id": "poplar_slab",
+      "name": "Poplar Slab",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_slab.png",
+      "page": "/block/poplar_slab/"
+    },
+    {
+      "id": "poplar_stairs",
+      "name": "Poplar Stairs",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_stairs.png",
+      "page": "/block/poplar_stairs/"
+    },
+    {
+      "id": "poplar_trapdoor",
+      "name": "Poplar Trapdoor",
+      "category": "functional",
+      "categoryName": "Functional blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_trapdoor.png",
+      "page": "/block/poplar_trapdoor/"
+    },
+    {
+      "id": "poplar_wood",
+      "name": "Poplar Wood",
+      "category": "plants",
+      "categoryName": "Plants and fungi",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/poplar_wood.png",
+      "page": "/block/poplar_wood/"
     },
     {
       "id": "popped_chorus_fruit",
@@ -11862,6 +13094,39 @@
       "page": "/block/purple_concrete_powder/"
     },
     {
+      "id": "purple_concrete_slab",
+      "name": "Purple Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/purple_concrete_slab.png",
+      "page": "/block/purple_concrete_slab/"
+    },
+    {
+      "id": "purple_concrete_stairs",
+      "name": "Purple Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/purple_concrete_stairs.png",
+      "page": "/block/purple_concrete_stairs/"
+    },
+    {
+      "id": "purple_cushion",
+      "name": "Purple Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/purple_cushion.png",
+      "page": "/item/purple_cushion/"
+    },
+    {
       "id": "purple_dye",
       "name": "Purple Dye",
       "category": "coloured",
@@ -11948,6 +13213,28 @@
       "flat": false,
       "render": "/render/item/purple_wool.png",
       "page": "/block/purple_wool/"
+    },
+    {
+      "id": "purple_wool_slab",
+      "name": "Purple Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/purple_wool_slab.png",
+      "page": "/block/purple_wool_slab/"
+    },
+    {
+      "id": "purple_wool_stairs",
+      "name": "Purple Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/purple_wool_stairs.png",
+      "page": "/block/purple_wool_stairs/"
     },
     {
       "id": "purpur_block",
@@ -12302,6 +13589,39 @@
       "page": "/block/red_concrete_powder/"
     },
     {
+      "id": "red_concrete_slab",
+      "name": "Red Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/red_concrete_slab.png",
+      "page": "/block/red_concrete_slab/"
+    },
+    {
+      "id": "red_concrete_stairs",
+      "name": "Red Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/red_concrete_stairs.png",
+      "page": "/block/red_concrete_stairs/"
+    },
+    {
+      "id": "red_cushion",
+      "name": "Red Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/red_cushion.png",
+      "page": "/item/red_cushion/"
+    },
+    {
       "id": "red_dye",
       "name": "Red Dye",
       "category": "coloured",
@@ -12401,6 +13721,17 @@
       "page": "/block/red_nether_bricks/"
     },
     {
+      "id": "red_poplar_leaves",
+      "name": "Red Poplar Leaves",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/red_poplar_leaves.png",
+      "page": "/block/red_poplar_leaves/"
+    },
+    {
       "id": "red_sand",
       "name": "Red Sand",
       "category": "coloured",
@@ -12454,6 +13785,17 @@
       "flat": false,
       "render": "/render/item/red_sandstone_wall.png",
       "page": "/item/red_sandstone_wall/"
+    },
+    {
+      "id": "red_shrub",
+      "name": "Red Shrub",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "shrub",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/red_shrub.png",
+      "page": "/item/red_shrub/"
     },
     {
       "id": "red_shulker_box",
@@ -12520,6 +13862,28 @@
       "flat": false,
       "render": "/render/item/red_wool.png",
       "page": "/block/red_wool/"
+    },
+    {
+      "id": "red_wool_slab",
+      "name": "Red Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/red_wool_slab.png",
+      "page": "/block/red_wool_slab/"
+    },
+    {
+      "id": "red_wool_stairs",
+      "name": "Red Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/red_wool_stairs.png",
+      "page": "/block/red_wool_stairs/"
     },
     {
       "id": "redstone",
@@ -12841,6 +14205,17 @@
       "page": "/item/sandstone_wall/"
     },
     {
+      "id": "savanna_village_map",
+      "name": "Savanna Village Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "savanna_village_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/savanna_village_map.png",
+      "page": "/item/savanna_village_map/"
+    },
+    {
       "id": "scaffolding",
       "name": "Scaffolding",
       "category": "functional",
@@ -13004,6 +14379,17 @@
       "flat": true,
       "render": "/render/item/sheep_spawn_egg.png",
       "page": "/item/sheep_spawn_egg/"
+    },
+    {
+      "id": "shelf_mushroom",
+      "name": "Shelf Mushroom",
+      "category": "plants",
+      "categoryName": "Plants and fungi",
+      "material": "shelf_mushroom",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/shelf_mushroom.png",
+      "page": "/block/shelf_mushroom/"
     },
     {
       "id": "shelter_pottery_sherd",
@@ -13446,6 +14832,50 @@
       "page": "/block/snow_block/"
     },
     {
+      "id": "snow_brick_slab",
+      "name": "Snow Brick Slab",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "snow",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/snow_brick_slab.png",
+      "page": "/block/snow_brick_slab/"
+    },
+    {
+      "id": "snow_brick_stairs",
+      "name": "Snow Brick Stairs",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "snow",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/snow_brick_stairs.png",
+      "page": "/block/snow_brick_stairs/"
+    },
+    {
+      "id": "snow_brick_wall",
+      "name": "Snow Brick Wall",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "snow",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/snow_brick_wall.png",
+      "page": "/item/snow_brick_wall/"
+    },
+    {
+      "id": "snow_bricks",
+      "name": "Snow Bricks",
+      "category": "building",
+      "categoryName": "Building blocks",
+      "material": "snow",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/snow_bricks.png",
+      "page": "/block/snow_bricks/"
+    },
+    {
       "id": "snow_golem_spawn_egg",
       "name": "Snow Golem Spawn Egg",
       "category": "spawn_eggs",
@@ -13466,6 +14896,17 @@
       "flat": true,
       "render": "/render/item/snowball.png",
       "page": "/item/snowball/"
+    },
+    {
+      "id": "snowy_village_map",
+      "name": "Snowy Village Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "snowy_village_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/snowy_village_map.png",
+      "page": "/item/snowy_village_map/"
     },
     {
       "id": "soul_campfire",
@@ -14029,6 +15470,17 @@
       "page": "/block/stonecutter/"
     },
     {
+      "id": "straw_bed",
+      "name": "Straw Bed",
+      "category": "functional",
+      "categoryName": "Functional blocks",
+      "material": "straw_bed",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/straw_bed.png",
+      "page": "/item/straw_bed/"
+    },
+    {
       "id": "stray_spawn_egg",
       "name": "Stray Spawn Egg",
       "category": "spawn_eggs",
@@ -14269,6 +15721,28 @@
       "flat": false,
       "render": "/render/item/stripped_pale_oak_wood.png",
       "page": "/block/stripped_pale_oak_wood/"
+    },
+    {
+      "id": "stripped_poplar_log",
+      "name": "Stripped Poplar Log",
+      "category": "plants",
+      "categoryName": "Plants and fungi",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/stripped_poplar_log.png",
+      "page": "/block/stripped_poplar_log/"
+    },
+    {
+      "id": "stripped_poplar_wood",
+      "name": "Stripped Poplar Wood",
+      "category": "plants",
+      "categoryName": "Plants and fungi",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/stripped_poplar_wood.png",
+      "page": "/block/stripped_poplar_wood/"
     },
     {
       "id": "stripped_spruce_log",
@@ -14524,6 +15998,17 @@
       "page": "/item/suspicious_stew/"
     },
     {
+      "id": "swamp_hut_map",
+      "name": "Swamp Hut Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "swamp_hut_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/swamp_hut_map.png",
+      "page": "/item/swamp_hut_map/"
+    },
+    {
       "id": "sweet_berries",
       "name": "Sweet Berries",
       "category": "food",
@@ -14555,6 +16040,17 @@
       "flat": true,
       "render": "/render/item/tadpole_spawn_egg.png",
       "page": "/item/tadpole_spawn_egg/"
+    },
+    {
+      "id": "taiga_village_map",
+      "name": "Taiga Village Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "taiga_village_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/taiga_village_map.png",
+      "page": "/item/taiga_village_map/"
     },
     {
       "id": "tall_dry_grass",
@@ -15105,6 +16601,17 @@
       "flat": true,
       "render": "/render/item/warden_spawn_egg.png",
       "page": "/item/warden_spawn_egg/"
+    },
+    {
+      "id": "warm_ocean_ruins_map",
+      "name": "Warm Ocean Ruins Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "warm_ocean_ruins_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/warm_ocean_ruins_map.png",
+      "page": "/item/warm_ocean_ruins_map/"
     },
     {
       "id": "warped_button",
@@ -16174,6 +17681,39 @@
       "page": "/block/white_concrete_powder/"
     },
     {
+      "id": "white_concrete_slab",
+      "name": "White Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/white_concrete_slab.png",
+      "page": "/block/white_concrete_slab/"
+    },
+    {
+      "id": "white_concrete_stairs",
+      "name": "White Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/white_concrete_stairs.png",
+      "page": "/block/white_concrete_stairs/"
+    },
+    {
+      "id": "white_cushion",
+      "name": "White Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/white_cushion.png",
+      "page": "/item/white_cushion/"
+    },
+    {
       "id": "white_dye",
       "name": "White Dye",
       "category": "coloured",
@@ -16271,6 +17811,28 @@
       "flat": false,
       "render": "/render/item/white_wool.png",
       "page": "/block/white_wool/"
+    },
+    {
+      "id": "white_wool_slab",
+      "name": "White Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/white_wool_slab.png",
+      "page": "/block/white_wool_slab/"
+    },
+    {
+      "id": "white_wool_stairs",
+      "name": "White Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/white_wool_stairs.png",
+      "page": "/block/white_wool_stairs/"
     },
     {
       "id": "wild_armor_trim_smithing_template",
@@ -16449,6 +18011,17 @@
       "page": "/item/wooden_sword/"
     },
     {
+      "id": "woodland_mansion_map",
+      "name": "Woodland Mansion Map",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "woodland_mansion_map",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/woodland_mansion_map.png",
+      "page": "/item/woodland_mansion_map/"
+    },
+    {
       "id": "writable_book",
       "name": "Book and Quill",
       "category": "tools",
@@ -16548,6 +18121,39 @@
       "page": "/block/yellow_concrete_powder/"
     },
     {
+      "id": "yellow_concrete_slab",
+      "name": "Yellow Concrete Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/yellow_concrete_slab.png",
+      "page": "/block/yellow_concrete_slab/"
+    },
+    {
+      "id": "yellow_concrete_stairs",
+      "name": "Yellow Concrete Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "concrete",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/yellow_concrete_stairs.png",
+      "page": "/block/yellow_concrete_stairs/"
+    },
+    {
+      "id": "yellow_cushion",
+      "name": "Yellow Cushion",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "cushion",
+      "renderable": true,
+      "flat": true,
+      "render": "/render/item/yellow_cushion.png",
+      "page": "/item/yellow_cushion/"
+    },
+    {
       "id": "yellow_dye",
       "name": "Yellow Dye",
       "category": "coloured",
@@ -16579,6 +18185,17 @@
       "flat": true,
       "render": "/render/item/yellow_harness.png",
       "page": "/item/yellow_harness/"
+    },
+    {
+      "id": "yellow_poplar_leaves",
+      "name": "Yellow Poplar Leaves",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "poplar",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/yellow_poplar_leaves.png",
+      "page": "/block/yellow_poplar_leaves/"
     },
     {
       "id": "yellow_shulker_box",
@@ -16634,6 +18251,28 @@
       "flat": false,
       "render": "/render/item/yellow_wool.png",
       "page": "/block/yellow_wool/"
+    },
+    {
+      "id": "yellow_wool_slab",
+      "name": "Yellow Wool Slab",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/yellow_wool_slab.png",
+      "page": "/block/yellow_wool_slab/"
+    },
+    {
+      "id": "yellow_wool_stairs",
+      "name": "Yellow Wool Stairs",
+      "category": "coloured",
+      "categoryName": "Coloured blocks",
+      "material": "wool",
+      "renderable": true,
+      "flat": false,
+      "render": "/render/item/yellow_wool_stairs.png",
+      "page": "/block/yellow_wool_stairs/"
     },
     {
       "id": "zoglin_spawn_egg",

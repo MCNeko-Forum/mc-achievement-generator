@@ -8,12 +8,12 @@ A pure frontend Minecraft achievement image generator: search items and mobs in 
 
 ## Features
 
-- **1,519 items and 81 mobs** — Search built-in item and mob icons by ID, English name, or Chinese name; textures are stored locally and load offline.
-- **Vanilla advancement presets** — 126 vanilla advancements grouped into Story, Nether, The End, Adventure, and Husbandry; one click fills in the icon, title, and description, and challenge advancements get a light purple title (`#ff55ff`).
+- **1,668 items and 82 mobs** — Search built-in item and mob icons by ID, English name, or Chinese name; all textures are stored locally and load offline, with the `cdn.jsdmirror.com` texture mirror only as fallback.
+- **Vanilla advancement presets** — 127 vanilla advancements grouped into Story, Nether, The End, Adventure, and Husbandry; one click fills in the icon, title, and description, and challenge advancements get a light purple title (`#ff55ff`).
 - **Custom icon** — Upload your own image; it keeps its original resolution without re-encoding and scales proportionally inside the icon slot.
 - **Text editing** — Achievement title (up to 40 characters) and body (up to 120 characters) with custom colors; the body wraps automatically and the canvas height grows with the line count.
 - **Rich fonts** — 13 built-in fonts, plus custom font URLs and local font files; bold can be toggled.
-- **Export** — Transparent PNG at 1x (320 px wide) or 2x (640 px wide), with the height adapting to the number of body lines.
+- **Export** — Transparent PNG at 1x (320 px wide), 2x (640 px wide), 3x (960 px wide), 4x (1280 px wide), 5x (1600 px wide), or 6x (1920 px wide), with the height adapting to the number of body lines.
 - **12 UI languages** — Simplified Chinese, Chinese (meme), Traditional Chinese, Cantonese, Literary Chinese, Japanese, Korean, English, Russian, Bahasa Indonesia, German, etc., with `?lang=` URL support and automatic browser-language detection.
 - **AI-friendly** — Bundled AI skill documents and the `window.mcAchievement` automation API render achievement images in one call.
 
@@ -23,7 +23,7 @@ A pure frontend Minecraft achievement image generator: search items and mobs in 
 2. Search for an item or mob, or upload a custom icon.
 3. Optionally pick a vanilla advancement preset to fill in its icon, title, and description.
 4. Edit the title and body, choose colors and a font, and toggle bold if needed.
-5. Choose the export size (1x or 2x) and export the achievement image.
+5. Choose the export size (1x to 6x) and export the achievement image.
 
 ## Local Development
 
@@ -36,7 +36,7 @@ node server.js --self-test  # Runs the built-in offline self-test
 Local HTTPS uses the mkcert certificates `D:\mkcert\localhost.pem` and `D:\mkcert\localhost-key.pem`; if they are missing, the server falls back to HTTP only. Other scripts:
 
 ```powershell
-node scripts/download-textures.js   # Re-fetch and verify all item/mob textures
+node scripts/download-textures.js   # Re-fetch item list, CDN map, item PNGs and mob faces
 node scripts/check-seo.js           # Static SEO self-check
 node scripts/generate-skill-docs.js # Regenerate the AI skill documents
 ```
@@ -46,7 +46,7 @@ node scripts/generate-skill-docs.js # Regenerate the AI skill documents
 - [MDUI 2](https://www.mdui.org/) — Material Design 3 UI components
 - Canvas 2D rendering pipeline — pure frontend, all rendering happens in the browser
 - Native HTML + CSS + JavaScript, no build step and no runtime dependencies; `server.js` only uses the Node.js standard library
-- Local texture assets in `static/images/` and item data in `static/data/`, with no texture CDN dependency
+- Item data in `static/data/` and textures in `static/images/`; item icons load from local PNGs first and fall back to the Java texture mirrored on `cdn.jsdmirror.com` (`static/data/item-cdn-map.json`) when a local file is missing
 
 ## Links
 

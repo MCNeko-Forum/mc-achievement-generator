@@ -10,7 +10,7 @@ import { textLayout, drawFrame, drawIcon, drawText, render as renderPreview } fr
 (function () {
   const API_VERSION = 1;
   const LIMITS = { title: 40, body: 120 };
-  const SCALES = [1, 2];
+  const SCALES = [1, 2, 3, 4, 5, 6];
   const DEFAULT_TITLE = '获得成就！';
   const DEFAULT_BODY = '成就文本';
 
@@ -66,7 +66,8 @@ import { textLayout, drawFrame, drawIcon, drawText, render as renderPreview } fr
     const cssFont = CSS_FONTS[fontId];
     if (cssFont) {
       const applied = await raceTimeout(applyCssFont(cssFont, true), 20000, '字体加载').catch(() => false);
-      if (applied === false && state.family !== cssFont.family) throw new Error(`字体加载失败：${fontId}`);
+      const familyText = (Array.isArray(cssFont.family) ? cssFont.family : [cssFont.family]).map(name => `"${name}"`).join(', ');
+      if (applied === false && state.family !== familyText) throw new Error(`字体加载失败：${fontId}`);
       return;
     }
     const url = FONTS[fontId];

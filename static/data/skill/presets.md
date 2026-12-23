@@ -1,7 +1,7 @@
 # 原版成就预设清单
 
-- 数据版本：Minecraft 26.2（`static/data/advancements.json`）
-- 共 126 个预设，按 5 个原版进度分组
+- 数据版本：Minecraft 26.4（`static/data/advancements.json`）
+- 共 127 个预设，按 5 个原版进度分组
 - 网页：<https://www.mcneko.com/tools/achievement/>
 - 点击预设会填入图标、标题与正文；挑战进度（challenge）的标题自动变成淡紫色 `#ff55ff`
 - 自定义方式：预设只是快捷模板，也可以改用 `items.md` 里的任意物品/生物图标或上传自定义图片，并自由修改标题、正文、颜色、字体（见 `guide.md`）
@@ -14,7 +14,7 @@
 | `story/mine_stone` | `wooden_pickaxe` | 普通 | 石器时代 | Stone Age |
 | `story/upgrade_tools` | `stone_pickaxe` | 普通 | 获得升级 | Getting an Upgrade |
 | `story/smelt_iron` | `iron_ingot` | 普通 | 来硬的 | Acquire Hardware |
-| `story/iron_tools` | `iron_pickaxe` | 普通 | 这不是铁镐么 | Isn't It Iron Pick |
+| `story/iron_tools` | `iron_pickaxe` | 普通 | 这不是铁镐么？ | Isn't It Iron Pick? |
 | `story/lava_bucket` | `lava_bucket` | 普通 | 热腾腾的 | Hot Stuff |
 | `story/obtain_armor` | `iron_chestplate` | 普通 | 整装上阵 | Suit Up |
 | `story/mine_diamond` | `diamond` | 普通 | 钻石！ | Diamonds! |
@@ -32,7 +32,7 @@
 | 预设 ID | 图标 ID | 边框 | 中文标题 | 英文标题 |
 | --- | --- | --- | --- | --- |
 | `nether/root` | `red_nether_bricks` | 普通 | 下界 | Nether |
-| `nether/distract_piglin` | `gold_ingot` | 普通 | 金光闪闪 | Oh Shiny |
+| `nether/distract_piglin` | `gold_ingot` | 普通 | 金光闪闪！ | Oooh, Shiny! |
 | `nether/fast_travel` | `map` | 挑战 | 曲速泡 | Subspace Bubble |
 | `nether/find_bastion` | `polished_blackstone_bricks` | 普通 | 光辉岁月 | Those Were the Days |
 | `nether/find_fortress` | `nether_bricks` | 普通 | 阴森的要塞 | A Terrible Fortress |
@@ -69,11 +69,11 @@
 | `end/elytra` | `elytra` | 目标 | 天空即为极限 | Sky's the Limit |
 | `end/levitate` | `shulker_shell` | 挑战 | 这上面的风景不错 | Great View From Up Here |
 
-## adventure · 冒险（47 个）
+## adventure · 冒险（48 个）
 
 | 预设 ID | 图标 ID | 边框 | 中文标题 | 英文标题 |
 | --- | --- | --- | --- | --- |
-| `adventure/root` | `map` | 普通 | 冒险 | Adventure |
+| `adventure/root` | `buried_treasure_map` | 普通 | 冒险 | Adventure |
 | `adventure/avoid_vibration` | `sculk_sensor` | 普通 | 潜行100级 | Sneak 100 |
 | `adventure/brush_armadillo` | `armadillo_scute` | 普通 | 这不是鳞甲么？ | Isn't It Scute? |
 | `adventure/crafters_crafting_crafters` | `crafter` | 普通 | 合成器合成合成器 | Crafters Crafting Crafters |
@@ -98,6 +98,7 @@
 | `adventure/spear_many_mobs` | `iron_spear` | 目标 | 生物串串香 | Mob Kabob |
 | `adventure/throw_trident` | `trident` | 普通 | 抖包袱 | A Throwaway Joke |
 | `adventure/totem_of_undying` | `totem_of_undying` | 目标 | 超越生死 | Postmortal |
+| `adventure/what_goes_around_comes_around` | `ice_ball` | 普通 | 还掷其身 | What Goes Around Comes Around |
 | `adventure/blowback` | `wind_charge` | 挑战 | 逆风翻盘 | Blowback |
 | `adventure/lighten_up` | `copper_bulb` | 普通 | 铜光焕发 | Lighten Up |
 | `adventure/overoverkill` | `mace` | 挑战 | 天赐良击 | Over-Overkill |
@@ -138,7 +139,7 @@
 | `husbandry/silk_touch_nest` | `bee_nest` | 普通 | 举巢搬迁 | Total Beelocation |
 | `husbandry/tadpole_in_a_bucket` | `tadpole_bucket` | 普通 | 蚪到桶里来 | Bukkit Bukkit |
 | `husbandry/tame_an_animal` | `lead` | 普通 | 永恒的伙伴 | Best Friends Forever |
-| `husbandry/uh_oh` | `tnt` | 普通 | Uh oh | Uh oh |
+| `husbandry/uh_oh` | `tnt` | 普通 | 坏了 | Uh-Oh |
 | `husbandry/allay_deliver_cake_to_note_block` | `note_block` | 普通 | 生日快乐歌 | Birthday Song |
 | `husbandry/bred_all_animals` | `golden_carrot` | 挑战 | 成双成对 | Two by Two |
 | `husbandry/tactical_fishing` | `pufferfish_bucket` | 普通 | 战术性钓鱼 | Tactical Fishing |

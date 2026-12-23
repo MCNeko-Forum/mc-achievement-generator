@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/generate-skill-docs.js` 根据页面代码与数据自动生成；部署时随 `static/data/skill/` 一起上传。
 > 技能只需在线读取本文件，工具改版后重新生成即可，不必修改技能本身。
-> 数据：Minecraft 26.2，原版进度 126 个，物品 1519 个，生物 81 个。
+> 数据：物品 Minecraft 26.4（1668 个）、生物 82 个；原版进度 Minecraft 26.4（127 个）。
 
 ## 工具是什么
 
@@ -17,15 +17,15 @@
 
 | 能力 | 说明 |
 | --- | --- |
-| 内置图标 | 1519 个物品、81 个生物，可直接搜索 ID、英文名、中文名 |
+| 内置图标 | 1668 个物品、82 个生物，可直接搜索 ID、英文名、中文名 |
 | 自定义图标 | 上传图片文件，保留原分辨率、不重编码，按图标槽等比缩放 |
-| 原版成就预设 | 126 个原版进度，一键填入图标、标题与正文；挑战进度标题为淡紫色 `#ff55ff` |
+| 原版成就预设 | 127 个原版进度，一键填入图标、标题与正文；挑战进度标题为淡紫色 `#ff55ff` |
 | 标题 | 最多 40 字符，颜色可自定义 |
 | 正文 | 最多 120 字符，自动换行，画布高度随行数增长 |
-| 字体 | 13 种内置字体；可填外链字体文件地址，或上传本地字体文件 |
+| 字体 | 15 种内置字体；可填外链字体文件地址，或上传本地字体文件 |
 | 加粗 | 开关 |
-| 导出 | 1x（320 宽）/ 2x（640 宽）透明 PNG，高度随正文行数变化 |
-| 界面语言 | 28 种，URL 参数 `?lang=` 切换 |
+| 导出 | 1x（320 宽）/ 2x（640 宽）/ 3x（960 宽）/ 4x（1280 宽）/ 5x（1600 宽）/ 6x（1920 宽）透明 PNG，高度随正文行数变化 |
+| 界面语言 | 12 种，URL 参数 `?lang=` 切换 |
 
 ## 清单文件
 
@@ -45,7 +45,7 @@
 | `mcAchievement.getCapabilities()` | 返回版本、限制、默认值、字体、语言、全部预设与数量统计 |
 | `mcAchievement.render(options)` | 应用预设/图标/文字/颜色/字体并导出，返回 `{ width, height, filename, downloadUrl, warnings }` |
 
-`render` 参数：`version`（固定 1）、`presetId`、`iconId`、`iconUrl`、`iconDataUrl`、`iconLabel`、`title`、`body`、`titleColor`、`bodyColor`、`bold`、`scale`（1/2）、`fontId`、`fontUrl`、`download`（传 `false` 只返回 `downloadUrl`）。默认会触发 PNG 下载。
+`render` 参数：`version`（固定 1）、`presetId`、`iconId`、`iconUrl`、`iconDataUrl`、`iconLabel`、`title`、`body`、`titleColor`、`bodyColor`、`bold`、`scale`（1/2/3/4/5/6）、`fontId`、`fontUrl`、`download`（传 `false` 只返回 `downloadUrl`）。默认会触发 PNG 下载。
 
 ## 页面全局接口（浏览器控制台 / 排查问题）
 
@@ -70,16 +70,16 @@
 
 | 项目 | 默认 | 可选 / 自定义方式 | AI 操作 |
 | --- | --- | --- | --- |
-| 图标 | 苹果 | 1519 个物品 + 81 个生物；也可自定义图片（PNG/JPG/WEBP/GIF 等浏览器可解码格式，原分辨率居中缩放） | `render({ iconId: 'diamond_sword' })`；自定义图片用 `iconUrl` 或 `iconDataUrl`（本地文件转 data URL） |
-| 原版预设 | 无 | 126 个原版进度 | `render({ presetId: 'story/mine_stone' })` |
+| 图标 | 苹果 | 1668 个物品 + 82 个生物；也可自定义图片（PNG/JPG/WEBP/GIF 等浏览器可解码格式，原分辨率居中缩放） | `render({ iconId: 'diamond_sword' })`；自定义图片用 `iconUrl` 或 `iconDataUrl`（本地文件转 data URL） |
+| 原版预设 | 无 | 127 个原版进度 | `render({ presetId: 'story/mine_stone' })` |
 | 标题 | 获得成就！ | 最多 40 字符 | `render({ title: '...' })` |
 | 标题颜色 | `#ffff00`（游戏内金黄） | 任意 `#RRGGBB` | `render({ titleColor: '#ff55ff' })` |
 | 正文 | 成就文本 | 最多 120 字符，支持换行 | `render({ body: '...' })` |
 | 正文颜色 | `#ffffff` | 任意 `#RRGGBB` | `render({ bodyColor: '#ffffff' })` |
-| 字体 | Minecraft（原版） | 13 种内置；外链字体文件（woff2/woff/otf/ttf/ttc 直链，需允许跨域）；本地字体文件 | 内置：`render({ fontId: 'unifont' })`；自定义：`render({ fontUrl: '...' })`，本地字体转 data URL |
+| 字体 | Minecraft（原版） | 15 种内置；外链字体文件（woff2/woff/otf/ttf/ttc 直链，需允许跨域）；本地字体文件 | 内置：`render({ fontId: 'unifont' })`；自定义：`render({ fontUrl: '...' })`，本地字体转 data URL |
 | 加粗 | 关闭 | 开 / 关 | `render({ bold: true })` |
-| 导出尺寸 | 2x | 1x（320 × 动态高）/ 2x（640 × 动态高） | `render({ scale: 1 })` 或 `2` |
-| 界面语言 | 简体中文 | 28 种 | 地址加 `?lang=<代码>` |
+| 导出尺寸 | 2x | 1x（320 × 动态高）/ 2x（640 × 动态高）/ 3x（960 × 动态高）/ 4x（1280 × 动态高）/ 5x（1600 × 动态高）/ 6x（1920 × 动态高） | `render({ scale: 1 })`～`6` |
+| 界面语言 | 简体中文 | 12 种 | 地址加 `?lang=<代码>` |
 
 ### 内置字体
 
@@ -98,6 +98,8 @@
 | `wenkai` | 霞鹜文楷 TC |
 | `nyan` | 喵块体 |
 | `yuruka` | Yuruka Std |
+| `monocraft` | Monocraft |
+| `jigmo` | Jigmo |
 
 ### 界面语言
 
@@ -115,21 +117,6 @@
 | `ru` | Русский |
 | `id` | Bahasa Indonesia |
 | `de` | Deutsch |
-| `unifont` | Unifont（像素字体） |
-| `minecraft` | Minecraft（原版字体） |
-| `sans` | 思源黑体 SC |
-| `serif` | 思源宋体 |
-| `fusion` | 缝合像素字体 12px |
-| `smiley` | 得意黑 |
-| `kuaile` | 站酷快乐体 |
-| `childfun` | 游趣体 |
-| `cef` | 快去写作业 CJK |
-| `maoken` | 猫啃什锦黑 |
-| `wenkai` | 霞鹜文楷 TC |
-| `nyan` | 喵块体 |
-| `yuruka` | Yuruka Std |
-| `link` | 自定义外链字体 |
-| `local` | 选择设备上的字体 |
 
 ## 自动化片段
 
@@ -183,7 +170,7 @@ const caps = await window.mcAchievement.getCapabilities()
 
 ## 注意事项
 
-- 页面依赖 `cdn.jsdmirror.com` 提供贴图与 Minecraft 语言文件；断网时内置图标可能加载失败，可改用 `iconDataUrl`。
+- 内置贴图本地加载，缺失时回退 `cdn.jsdmirror.com` 的 Java 版贴图；Minecraft 语言文件取自同一镜像；断网时内置图标可能加载失败，可改用 `iconDataUrl`。
 - 标题/正文超限时 `mcAchievement.render` 会截断并写入 `warnings`。
 - 自定义字体必须是字体文件本身，不是 CSS 地址；加载失败会报错，改用 `fontId`。
 - 页面只做本地渲染与下载，不上传图片与文字。

@@ -3,8 +3,14 @@ export const U = 160, V = 32;
 export const S = 2;
 export const PS = 4;
 export const FONT_FAMILY = 'MCGenFont';
+// family 可能是单个字体名，也可能是逗号分隔的回退链；先剥掉已有引号再统一加引号，
+// 避免生成非法 font 值导致 canvas 忽略赋值、退回默认 10px 小字。
+const cssFamily = family => String(family).split(',')
+  .map(name => name.trim().replace(/^["']|["']$/g, ''))
+  .filter(Boolean)
+  .map(name => `"${name}"`).join(', ');
 export const fontSpec = (s, fallback = true) =>
-  `${state.bold ? 'bold ' : ''}${8 * s}px "${state.family}"${fallback ? `, ${state.fallback}` : ''}`;
+  `${state.bold ? 'bold ' : ''}${8 * s}px ${cssFamily(state.family)}${fallback ? `, ${state.fallback}` : ''}`;
 export const geom = (s) => ({
   icon: { x: 8 * s, y: 8 * s, size: 16 * s },
 });

@@ -19,10 +19,14 @@ const LANGUAGE_LABELS = {
   zh_hans: '简体中文', zh_meme: '梗体中文', zh_hant: '繁體中文', yue: '粵語', lzh: '文言', lzh_hans: '简体文言',
   ja: '日本語', ko: '한국어', en_us: 'English (US)', ru: 'Русский', id: 'Bahasa Indonesia', de: 'Deutsch',
 };
-// 物品与生物名取自 Minecraft 原版语言文件；梗体、粤语复用对应原版文件，
+// 物品与生物名取自 Minecraft 原版语言文件；粤语复用对应原版文件，
 // 简体文言的物品名同样由文言语言文件逐字转换成简体
 const MC_LANGUAGES = { zh_hans: 'zh_cn', zh_meme: 'zh_cn', zh_hant: 'zh_tw', yue: 'zh_tw', lzh: 'lzh', lzh_hans: 'lzh', ja: 'ja_jp', ko: 'ko_kr', en_us: 'en_us', ru: 'ru_ru', id: 'id_id', de: 'de_de' };
-const MC_LANGUAGE_BASE = 'https://cdn.jsdmirror.com/gh/InventivetalentDev/minecraft-assets@1.21.11/assets/minecraft/lang/';
+const MC_LANGUAGE_BASE = 'https://cdn.jsdmirror.com/gh/InventivetalentDev/minecraft-assets@26.4/assets/minecraft/lang/';
+// 梗体中文物品名对接 Teahouse-Studios/mcwzh-meme-resourcepack（CC BY-SA 4.0），
+// 按 commit 固定版本；叠加 lang_sfw 模块（适合公开场合的替换），加载失败时回退原版 zh_cn
+const MC_MEME_LANGUAGE_URL = 'https://cdn.jsdmirror.com/gh/Teahouse-Studios/mcwzh-meme-resourcepack@5364f1ed1cf4c8c584862fa8a9641f1000463867/modules/meme_resourcepack/assets/minecraft/lang/zh_meme.json';
+const MC_MEME_SFW_URL = 'https://cdn.jsdmirror.com/gh/Teahouse-Studios/mcwzh-meme-resourcepack@5364f1ed1cf4c8c584862fa8a9641f1000463867/modules/lang_sfw/add.json';
 const I18N_BASE = 'static/js/i18n/';
 
 let currentLang = 'zh_hans';
@@ -86,8 +90,19 @@ async function loadDictionary(code) {
 
 function loadMinecraftLanguage(code) {
   const mc = MC_LANGUAGES[code] || 'en_us';
-  if (!minecraftLanguages.has(mc)) minecraftLanguages.set(mc, fetchJson(MC_LANGUAGE_BASE + mc + '.json').catch(() => ({})));
-  const data = minecraftLanguages.get(mc);
+  // 梗体中文与简体中文共用 zh_cn 作为回退，但缓存键要独立，避免互相覆盖
+  const cacheKey = code === 'zh_meme' ? 'zh_meme' : mc;
+  if (!minecraftLanguages.has(cacheKey)) {
+    const request = code === 'zh_meme'
+      ? Promise.all([
+          fetchJson(MC_MEME_LANGUAGE_URL),
+          fetchJson(MC_MEME_SFW_URL).catch(() => ({})),
+        ]).then(([meme, sfw]) => ({ ...meme, ...sfw }))
+          .catch(() => fetchJson(MC_LANGUAGE_BASE + 'zh_cn.json').catch(() => ({})))
+      : fetchJson(MC_LANGUAGE_BASE + mc + '.json').catch(() => ({}));
+    minecraftLanguages.set(cacheKey, request);
+  }
+  const data = minecraftLanguages.get(cacheKey);
   // 简体文言的物品名同样由文言语言文件逐字转换
   if (!DERIVED_LANGUAGES[code]) return data;
   if (!derivedMinecraftLanguages.has(code)) derivedMinecraftLanguages.set(code, data.then(dictionary => convertStrings(dictionary)));

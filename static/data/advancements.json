@@ -1,5 +1,5 @@
 {
-  "version": "26.2",
+  "version": "26.4",
   "categories": [
     "story",
     "nether",
@@ -347,7 +347,7 @@
     },
     {
       "id": "adventure/root",
-      "icon": "map",
+      "icon": "buried_treasure_map",
       "frame": "task",
       "title": "advancements.adventure.root.title",
       "description": "advancements.adventure.root.description"
@@ -520,6 +520,13 @@
       "frame": "goal",
       "title": "advancements.adventure.totem_of_undying.title",
       "description": "advancements.adventure.totem_of_undying.description"
+    },
+    {
+      "id": "adventure/what_goes_around_comes_around",
+      "icon": "ice_ball",
+      "frame": "task",
+      "title": "advancements.adventure.what_goes_around_comes_around.title",
+      "description": "advancements.adventure.what_goes_around_comes_around.description"
     },
     {
       "id": "adventure/blowback",

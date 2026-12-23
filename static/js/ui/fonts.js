@@ -10,24 +10,26 @@ export const FONTS = {
   fusion: 'https://cdn.jsdmirror.com/gh/nkqa/homepage@main/static/fonts/fusion-pixel-12px-proportional-zh_hans.otf.woff2',
   nyan: 'https://cdn.jsdmirror.com/gh/MCNeko-Forum/NyanBlockFont@main/fonts/NyanBlockFont-Light.woff2',
   yuruka: 'https://cdn.jsdmirror.com/gh/BedrockDigger/sekai-stickers@main/src/fonts/YurukaStd.woff2',
+  monocraft: 'https://registry.npmmirror.com/@fontsource/monocraft/latest/files/files/monocraft-latin-400-normal.woff2',
 };
 const UNIFONT_FAMILY = 'MCGenUnifont';
 document.fonts.add(new FontFace(UNIFONT_FAMILY, `url("${FONTS.unifont}")`));
 export const CSS_FONTS = {
   serif: { css: 'https://fontsapi.zeoseven.com/285/main/result.css', family: 'Noto Serif CJK' },
-  smiley: { css: 'https://cn-font.claude-code-best.win/packages/dyh/dist/SmileySans-Oblique/result.css', family: 'Smiley Sans Oblique' },
+  smiley: { css: 'https://fontsapi.zeoseven.com/92/main/result.css', family: 'Smiley Sans Oblique' },
   kuaile: { css: 'https://gstatic.aby.pub/css2?family=ZCOOL+KuaiLe&display=swap', family: 'ZCOOL KuaiLe' },
-  childfun: { css: 'https://cn-font.claude-code-best.win/packages/yqt/dist/ChildFunSans-Demo/result.css', family: 'Child Fun Sans Demo' },
-  cef: { css: 'https://cn-font.claude-code-best.win/packages/cef/dist/CEFFontsCJK-Regular/result.css', family: 'CEF Fonts CJK' },
-  maoken: { css: 'https://cn-font.claude-code-best.win/packages/mksjh/dist/MaokenAssortedSans/result.css', family: 'MaokenAssortedSans' },
+  childfun: { css: 'https://fontsapi.zeoseven.com/219/main/result.css', family: 'Child Fun Sans' },
+  cef: { css: 'https://fontsapi.zeoseven.com/119/main/result.css', family: 'CEF Fonts CJK' },
+  maoken: { css: 'https://fontsapi.zeoseven.com/382/main/result.css', family: 'MaokenAssortedSans' },
   wenkai: { css: 'https://gstatic.aby.pub/css2?family=LXGW+WenKai+TC&display=swap', family: 'LXGW WenKai TC' },
+  jigmo: { css: ['https://fontsapi.zeoseven.com/881/2/result.css', 'https://fontsapi.zeoseven.com/881/3/result.css', 'https://fontsapi.zeoseven.com/881/main/result.css'], family: ['Jigmo2', 'Jigmo3', 'Jigmo'] },
 };
-export const FONT_LIST = ['unifont', 'minecraft', 'sans', 'serif', 'fusion', 'smiley', 'kuaile', 'childfun', 'cef', 'maoken', 'wenkai', 'nyan', 'yuruka', 'link', 'local'];
+export const FONT_LIST = ['unifont', 'minecraft', 'sans', 'serif', 'fusion', 'smiley', 'kuaile', 'childfun', 'cef', 'maoken', 'wenkai', 'nyan', 'yuruka', 'monocraft', 'jigmo', 'link', 'local'];
 // 字体名的多语言文案
 const FONT_LABEL_KEYS = {
   unifont: 'fontUnifont', minecraft: 'fontMinecraft', sans: 'fontSans', serif: 'fontSerif', fusion: 'fontFusion',
   smiley: 'fontSmiley', kuaile: 'fontKuaile', childfun: 'fontChildfun', cef: 'fontCef', maoken: 'fontMaoken',
-  wenkai: 'fontWenkai', nyan: 'fontNyan', yuruka: 'fontYuruka', link: 'fontLink', local: 'fontLocal',
+  wenkai: 'fontWenkai', nyan: 'fontNyan', yuruka: 'fontYuruka', monocraft: 'fontMonocraft', jigmo: 'fontJigmo', link: 'fontLink', local: 'fontLocal',
 };
 // 许可说明只展示可见结论，详细来源保留在 tooltip，避免误导商用判断
 const FONT_LICENSES = {
@@ -44,17 +46,23 @@ const FONT_LICENSES = {
   wenkai: ['fontLicenseOpen', 'fontLicenseWenkai', 'success'],
   nyan: ['fontLicenseOpen', 'fontLicenseNyan', 'success'],
   yuruka: ['fontLicenseRestricted', 'fontLicenseYuruka', 'orange'],
+  monocraft: ['fontLicenseOpen', 'fontLicenseMonocraft', 'success'],
+  jigmo: ['fontLicenseOpen', 'fontLicenseJigmo', 'success'],
   link: ['fontLicenseCustomShort', 'fontLicenseCustom', 'blue'],
   local: ['fontLicenseCustomShort', 'fontLicenseCustom', 'blue'],
 };
 export const fontLabel = key => t(FONT_LABEL_KEYS[key] || key);
 export let loadedUrl = '';
 let loadedCss = '', fontFace = null;
+const FONT_CHECK_TEXT = '获得成就！成就文本 Abc123';
+const hasFont = name => document.fonts.check(`16px "${name}"`, FONT_CHECK_TEXT);
 export async function applyFont(url, quiet) {
   url = (url || '').trim();
   if (!url || (url === loadedUrl && state.family === FONT_FAMILY)) return false;
+  const face = new FontFace(FONT_FAMILY, `url("${url}")`);
   try {
-    const face = new FontFace(FONT_FAMILY, `url("${url}")`); await face.load();
+    await face.load();
+    if (!hasFont(FONT_FAMILY)) throw new Error('font not usable');
     if (fontFace) document.fonts.delete(fontFace);
     document.fonts.add(face); fontFace = face; loadedUrl = url; state.family = FONT_FAMILY; loadedCss = '';
     state.fallback = url === FONTS.minecraft ? UNIFONT_FAMILY : 'monospace';
@@ -63,12 +71,32 @@ export async function applyFont(url, quiet) {
   } catch (e) { mdui.snackbar({ message: t('fontLoadFailed') }); return false; }
 }
 export async function ensureGlyphs() { if (!loadedCss) return; await document.fonts.load(fontSpec(S, false), state.title + state.body); render(); }
-export async function applyCssFont({ css, family }, quiet) {
-  if (css === loadedCss && state.family === family) return false;
+export async function applyCssFont(spec, quiet) {
+  const { css, family } = spec;
+  const cssList = Array.isArray(css) ? css : [css];
+  const familyList = Array.isArray(family) ? family : [family];
+  const familyText = familyList.map(name => `"${name}"`).join(', ');
+  const key = cssList.join('|');
+  if (key === loadedCss && state.family === familyText) return false;
   try {
-    await new Promise((ok, no) => { const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = css; link.onload = ok; link.onerror = no; document.head.appendChild(link); });
-    await document.fonts.load(`16px "${family}"`, state.title + state.body);
-    loadedCss = css; state.family = family; state.fallback = 'monospace';
+    for (const href of cssList) {
+      const existing = [...document.querySelectorAll('link[rel="stylesheet"]')].find(link => link.href === new URL(href, location.href).href);
+      const link = existing || document.createElement('link');
+      if (!existing) {
+        link.rel = 'stylesheet'; link.href = href; link.dataset.fontCss = '1';
+        document.head.appendChild(link);
+      }
+      await new Promise((ok, no) => {
+        if (link.sheet) return ok();
+        link.onload = ok; link.onerror = no;
+      });
+    }
+    await document.fonts.ready;
+    for (const name of familyList) {
+      await document.fonts.load(`16px "${name}"`, FONT_CHECK_TEXT);
+      if (!hasFont(name)) throw new Error(`font not usable: ${name}`);
+    }
+    loadedCss = key; state.family = familyText; state.fallback = 'monospace';
     render(); if (!quiet) mdui.snackbar({ message: t('fontApplied') }); return true;
   } catch (e) { mdui.snackbar({ message: t('fontLoadFailed') }); return false; }
 }

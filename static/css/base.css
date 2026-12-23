@@ -88,3 +88,5 @@ mdui-divider{display:block;margin:20px 0}
 }
 /* 与壁纸生成器保持一致：小屏整站缩到 94%，zoom 只改显示尺寸，不影响导出图片的像素。 */
 @media (max-width:720px){html{zoom:.94}}
+/* MDUI tooltip 默认只按 placement 定位，可能超出视口；限制尺寸并允许长文本换行 */
+mdui-tooltip::part(popup){max-width:min(20rem,calc(100vw - 16px));max-height:calc(100vh - 16px);overflow-y:auto;box-sizing:border-box;overflow-wrap:break-word;word-break:break-word}

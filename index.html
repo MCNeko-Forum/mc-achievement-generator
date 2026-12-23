@@ -5,25 +5,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title id="pageTitle">我的世界成就图片生成器 | 导出成就图片 - Minecraft(我的世界)MCNeko中文论坛</title>
-<meta id="metaDescription" name="description" content="在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
+<meta id="metaDescription" name="description" content="在线制作我的世界成就图片：搜索 1668 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
 <meta id="metaKeywords" name="keywords" content="我的世界成就,我的世界成就图片,成就生成器,成就图片生成器,Minecraft成就,Minecraft成就生成器,成就图标,进度图标,成就图制作,导出成就图片,MC成就,物品图标,透明背景图片,MCNeko">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.mcneko.com/tools/achievement/">
 <meta property="og:url" content="https://www.mcneko.com/tools/achievement/">
 <meta property="og:type" content="website">
 <meta id="ogTitle" property="og:title" content="我的世界成就图片生成器 | 导出成就图片 - Minecraft(我的世界)MCNeko中文论坛">
-<meta id="ogDescription" property="og:description" content="在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
+<meta id="ogDescription" property="og:description" content="在线制作我的世界成就图片：搜索 1668 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
 <meta id="ogLocale" property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="我的世界成就图片生成器">
 <meta name="twitter:card" content="summary">
 <meta id="twitterTitle" name="twitter:title" content="我的世界成就图片生成器 | 导出成就图片 - Minecraft(我的世界)MCNeko中文论坛">
-<meta id="twitterDescription" name="twitter:description" content="在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
+<meta id="twitterDescription" name="twitter:description" content="在线制作我的世界成就图片：搜索 1668 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。">
 <meta name="theme-color" content="#ff9800">
-<script id="structuredData" type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","url":"https://www.mcneko.com/tools/achievement/","name":"我的世界成就图片生成器","description":"在线制作我的世界成就图片：搜索 1519 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。","applicationCategory":"DesignApplication","operatingSystem":"Web","isAccessibleForFree":true,"inLanguage":["zh-CN","zh-TW","yue-Hant-HK","lzh-Hant","lzh-Hans","ja-JP","ko-KR","en-US","ru-RU","id-ID","de-DE"],"featureList":["搜索 1519 种Minecraft物品和多种生物","上传自定义图片","设置标题与正文颜色","选择字体并导出成就图片"]}</script>
+<script id="structuredData" type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","url":"https://www.mcneko.com/tools/achievement/","name":"我的世界成就图片生成器","description":"在线制作我的世界成就图片：搜索 1668 种物品和多种生物，上传自定义图片，设置标题与正文颜色和字体，并一键导出透明背景成就图片。","applicationCategory":"DesignApplication","operatingSystem":"Web","isAccessibleForFree":true,"inLanguage":["zh-CN","zh-TW","yue-Hant-HK","lzh-Hant","lzh-Hans","ja-JP","ko-KR","en-US","ru-RU","id-ID","de-DE"],"featureList":["搜索 1668 种Minecraft物品和多种生物","上传自定义图片","设置标题与正文颜色","选择字体并导出成就图片"]}</script>
 <link rel="stylesheet" href="https://cdn.jsdmirror.com/npm/mdui@2/mdui.css">
 <link rel="stylesheet" href="https://gstatic.aby.pub/css2?family=Material+Symbols+Outlined:FILL@0..1&display=swap">
 <script src="https://cdn.jsdmirror.com/npm/mdui@2/mdui.global.js"></script>
 <script>mdui.setColorScheme('#ff9800');</script>
+<script src="./static/js/tooltip-clamp.js"></script>
 <link rel="stylesheet" href="./static/css/base.css">
 <link rel="stylesheet" href="./static/css/preview.css">
 <link rel="stylesheet" href="./static/css/items.css">
@@ -82,6 +83,10 @@
       <mdui-select id="scale" value="2" label="导出尺寸" data-i18n-label="exportSize" style="width:100%;flex:none">
         <mdui-menu-item id="scale1" value="1" data-i18n="scale1">1x（320 × 64）</mdui-menu-item>
         <mdui-menu-item id="scale2" value="2" data-i18n="scale2">2x（640 × 128）</mdui-menu-item>
+        <mdui-menu-item id="scale3" value="3" data-i18n="scale3">3x（960 × 192）</mdui-menu-item>
+        <mdui-menu-item id="scale4" value="4" data-i18n="scale4">4x（1280 × 256）</mdui-menu-item>
+        <mdui-menu-item id="scale5" value="5" data-i18n="scale5">5x（1600 × 320）</mdui-menu-item>
+        <mdui-menu-item id="scale6" value="6" data-i18n="scale6">6x（1920 × 384）</mdui-menu-item>
       </mdui-select>
     </div>
   </div>
@@ -155,6 +160,8 @@
         <mdui-menu-item value="wenkai" data-i18n="fontWenkai">霞鹜文楷 TC</mdui-menu-item>
         <mdui-menu-item value="nyan" data-i18n="fontNyan">喵块体</mdui-menu-item>
         <mdui-menu-item value="yuruka" data-i18n="fontYuruka">Yuruka Std</mdui-menu-item>
+        <mdui-menu-item value="monocraft" data-i18n="fontMonocraft">Monocraft</mdui-menu-item>
+        <mdui-menu-item value="jigmo" data-i18n="fontJigmo">Jigmo</mdui-menu-item>
         <mdui-menu-item value="link" data-i18n="fontLink">自定义外链字体</mdui-menu-item>
         <mdui-menu-item value="local" data-i18n="fontLocal">选择设备上的字体</mdui-menu-item>
       </mdui-select>
@@ -178,6 +185,8 @@
     <a href="https://qm.qq.com/q/ToZtPXNRGS" target="_blank" rel="noopener noreferrer" data-i18n="qqGroup">QQ群组</a>
     <span class="footer-sep" aria-hidden="true">|</span>
     <a href="/tools/" data-i18n="moreTools">更多工具</a>
+    <span class="footer-sep" aria-hidden="true">|</span>
+    <a href="https://github.com/MCNeko-Forum/mc-achievement-generator" target="_blank" rel="noopener noreferrer">GitHub</a>
     <span class="footer-sep" aria-hidden="true">|</span>
     <button type="button" id="openSkill" class="footer-link" data-i18n="aiSkill">AI生成成就 Skill</button>
   </div>
