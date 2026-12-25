@@ -6,7 +6,6 @@ import { render } from '../render/render.js';
 export const FONTS = {
   unifont: 'https://cdn.jsdmirror.com/gh/nkqa/homepage@main/static/fonts/Unifont.woff2',
   minecraft: 'https://cdn.jsdmirror.com/gh/nkqa/3d-totem-generator@main/src/font/minecraft.otf',
-  sans: 'https://cdn.jsdmirror.com/gh/adobe-fonts/source-han-sans@release/OTF/SimplifiedChinese/SourceHanSansSC-Regular.otf',
   fusion: 'https://cdn.jsdmirror.com/gh/nkqa/homepage@main/static/fonts/fusion-pixel-12px-proportional-zh_hans.otf.woff2',
   nyan: 'https://cdn.jsdmirror.com/gh/MCNeko-Forum/NyanBlockFont@main/fonts/NyanBlockFont-Light.woff2',
   yuruka: 'https://cdn.jsdmirror.com/gh/BedrockDigger/sekai-stickers@main/src/fonts/YurukaStd.woff2',
@@ -15,6 +14,7 @@ export const FONTS = {
 const UNIFONT_FAMILY = 'MCGenUnifont';
 document.fonts.add(new FontFace(UNIFONT_FAMILY, `url("${FONTS.unifont}")`));
 export const CSS_FONTS = {
+  sans: { css: 'https://fontsapi.zeoseven.com/69/main/result.css', family: 'Noto Sans CJK' },
   serif: { css: 'https://fontsapi.zeoseven.com/285/main/result.css', family: 'Noto Serif CJK' },
   smiley: { css: 'https://fontsapi.zeoseven.com/92/main/result.css', family: 'Smiley Sans Oblique' },
   kuaile: { css: 'https://gstatic.aby.pub/css2?family=ZCOOL+KuaiLe&display=swap', family: 'ZCOOL KuaiLe' },
