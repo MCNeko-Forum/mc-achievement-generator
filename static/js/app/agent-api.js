@@ -3,7 +3,7 @@ import { state, U, S, FONT_FAMILY } from '../core/config.js';
 import { languageReady, LANGUAGE_ORDER } from '../i18n/i18n.js';
 import { ITEMS, MOB_HEADS, MOB_ICONS, iconURL, iconFallback } from '../data/items.js';
 import { loadIcon } from '../ui/icon.js';
-import { FONTS, CSS_FONTS, FONT_LIST, fontLabel, applyFont, applyCssFont, loadedUrl } from '../ui/fonts.js';
+import { FONTS, CSS_FONTS, FONT_LIST, fontLabel, applyFont, applyCssFont, ensureGlyphs, loadedUrl } from '../ui/fonts.js';
 import { PRESETS, CHALLENGE_COLOR, applyPreset, presetBody } from '../ui/presets.js';
 import { textLayout, drawFrame, drawIcon, drawText, render as renderPreview } from '../render/render.js';
 
@@ -153,6 +153,8 @@ import { textLayout, drawFrame, drawIcon, drawText, render as renderPreview } fr
 
     if (options.fontId) await applyFontById(options.fontId);
     else if (options.fontUrl) await applyFontByUrl(options.fontUrl);
+    // 分片字体的其他子集按需加载，导出前等当前文字用到的字形就绪，避免导出图缺字
+    await ensureGlyphs();
 
     const scale = options.scale == null ? 2 : Number(options.scale);
     if (!SCALES.includes(scale)) throw new Error(`scale 只支持 ${SCALES.join(' 或 ')}`);

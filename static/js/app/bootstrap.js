@@ -8,7 +8,7 @@ import { textLayout, drawFrame, drawIcon, drawText, render } from '../render/ren
 
 searchEl.addEventListener('input', doSearch);
 const boldEl = document.getElementById('bold');
-boldEl.addEventListener('change', () => { state.bold = boldEl.checked; render(); });
+boldEl.addEventListener('change', () => { state.bold = boldEl.checked; render(); ensureGlyphs(); });
 titleEl.addEventListener('input', e => { editor.titleTouched = true; state.title = e.target.value; render(); ensureGlyphs(); });
 document.getElementById('titleColor').addEventListener('input', e => { state.titleColor = e.target.value; render(); });
 bodyEl.addEventListener('input', e => { editor.bodyTouched = true; state.body = e.target.value; render(); ensureGlyphs(); });

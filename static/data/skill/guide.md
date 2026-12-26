@@ -22,7 +22,7 @@
 | 原版成就预设 | 127 个原版进度，一键填入图标、标题与正文；挑战进度标题为淡紫色 `#ff55ff` |
 | 标题 | 最多 40 字符，颜色可自定义 |
 | 正文 | 最多 120 字符，自动换行，画布高度随行数增长 |
-| 字体 | 15 种内置字体；可填外链字体文件地址，或上传本地字体文件 |
+| 字体 | 20 种内置字体；可填外链字体文件地址，或上传本地字体文件 |
 | 加粗 | 开关 |
 | 导出 | 1x（320 宽）/ 2x（640 宽）/ 3x（960 宽）/ 4x（1280 宽）/ 5x（1600 宽）/ 6x（1920 宽）透明 PNG，高度随正文行数变化 |
 | 界面语言 | 12 种，URL 参数 `?lang=` 切换 |
@@ -62,7 +62,7 @@
 | `textLayout()` | 计算换行与画布高度（GUI 单位） |
 | `drawFrame` / `drawIcon` / `drawText` | 按导出倍率绘制到指定 canvas 上下文 |
 | `U` / `V` / `S` | 画布宽 160、默认高 32、缩放系数 2 |
-| `applyFont(url)` | 应用字体文件地址，返回 Promise<boolean> |
+| `applyFont(url)` | 应用字体文件地址；成功 `true`、失败 `false`、加载途中被更新的字体切换取代时返回 `null`（不会覆盖当前字体） |
 | `FONTS` | 内置字体地址表 |
 | `searchEl` / `doSearch()` | 搜索框元素与搜索函数 |
 
@@ -76,7 +76,7 @@
 | 标题颜色 | `#ffff00`（游戏内金黄） | 任意 `#RRGGBB` | `render({ titleColor: '#ff55ff' })` |
 | 正文 | 成就文本 | 最多 120 字符，支持换行 | `render({ body: '...' })` |
 | 正文颜色 | `#ffffff` | 任意 `#RRGGBB` | `render({ bodyColor: '#ffffff' })` |
-| 字体 | Minecraft（原版） | 15 种内置；外链字体文件（woff2/woff/otf/ttf/ttc 直链，需允许跨域）；本地字体文件 | 内置：`render({ fontId: 'unifont' })`；自定义：`render({ fontUrl: '...' })`，本地字体转 data URL |
+| 字体 | Minecraft（原版） | 20 种内置；外链字体文件（woff2/woff/otf/ttf/ttc 直链，需允许跨域）；本地字体文件 | 内置：`render({ fontId: 'unifont' })`；自定义：`render({ fontUrl: '...' })`，本地字体转 data URL |
 | 加粗 | 关闭 | 开 / 关 | `render({ bold: true })` |
 | 导出尺寸 | 2x | 1x（320 × 动态高）/ 2x（640 × 动态高）/ 3x（960 × 动态高）/ 4x（1280 × 动态高）/ 5x（1600 × 动态高）/ 6x（1920 × 动态高） | `render({ scale: 1 })`～`6` |
 | 界面语言 | 简体中文 | 12 种 | 地址加 `?lang=<代码>` |
@@ -100,6 +100,11 @@
 | `yuruka` | Yuruka Std |
 | `monocraft` | Monocraft |
 | `jigmo` | Jigmo |
+| `zihun` | 字魂焦绿猫体 |
+| `delagothic` | Dela Gothic One |
+| `unbounded` | 无界黑 |
+| `mantou` | Mantou Sans |
+| `douyin` | 抖音美好体 |
 
 ### 界面语言
 

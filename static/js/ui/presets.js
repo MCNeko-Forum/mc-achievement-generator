@@ -5,6 +5,7 @@ import { titleEl, bodyEl, editor } from '../core/editor.js';
 import { t, langData, onLanguageChange, languageReady } from '../i18n/i18n.js';
 import { iconURL, iconFallback, itemLabel } from '../data/items.js';
 import { loadIcon } from './icon.js';
+import { ensureGlyphs } from './fonts.js';
 import { render } from '../render/render.js';
 
 const PRESETS_URL = assetURL('static/data/advancements.json');
@@ -110,6 +111,7 @@ export function applyPreset(entry) {
     else button.removeAttribute('selected');
   }
   loadIcon(iconURL(entry.icon), itemLabel({ id: entry.icon, name: entry.icon }), iconFallback(entry.icon), entry.icon);
+  ensureGlyphs();
   render();
 }
 
@@ -125,6 +127,7 @@ onLanguageChange(() => {
     presetBodyText = body;
   }
   renderPresets();
+  ensureGlyphs();
   render();
 });
 
