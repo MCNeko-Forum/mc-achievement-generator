@@ -1,6 +1,6 @@
 # 物品与生物图标清单
 
-- 共 1668 个物品、82 个生物（来源：`static/data/items.json`、`static/js/data/items.js`）
+- 共 1685 个物品、82 个生物（来源：`static/data/items.json`、`static/js/data/items.js`）
 - 网页：<https://www.mcneko.com/tools/achievement/>
 - 用途：把 ID 作为图标；页面搜索框支持 ID、英文名和中文名
 - 自定义方式：清单之外还可以上传任意常见图片文件作为图标（原分辨率、不重编码、按 16×16 图标槽等比缩放），文件名会显示为「当前图标」名称
@@ -1024,7 +1024,7 @@
 - `wild_armor_trim_smithing_template` 锻造模板（Smithing Template）
 - `wind_charge` 风弹（Wind Charge）
 
-### 杂项（misc）· 191 个
+### 杂项（misc）· 208 个
 
 - `abandoned_camp_map` 废弃营地地图（Abandoned Camp Map）
 - `acacia_boat` 金合欢木船（Acacia Boat）
@@ -1054,7 +1054,6 @@
 - `buried_treasure_map` 藏宝图（Buried Treasure Map）
 - `buried_trial_chambers_map` 埋藏的试炼密室地图（Buried Trial Chambers Map）
 - `candle` 蜡烛（Candle）
-- `chain` 锁链（Chain）
 - `cherry_boat` 樱花木船（Cherry Boat）
 - `cherry_chest_boat` 樱花木运输船（Cherry Boat with Chest）
 - `chest` 箱子（Chest）
@@ -1064,6 +1063,8 @@
 - `cobweb` 蜘蛛网（Cobweb）
 - `cocoa_beans` 可可豆（Cocoa Beans）
 - `conduit` 潮涌核心（Conduit）
+- `copper_chest` 铜箱子（Copper Chest）
+- `copper_golem_statue` 铜傀儡像（Copper Golem Statue）
 - `copper_lantern` 铜灯笼（Copper Lantern）
 - `copper_nautilus_armor` 铜鹦鹉螺铠（Copper Nautilus Armor）
 - `copper_torch` 铜火把（Copper Torch）
@@ -1087,6 +1088,7 @@
 - `dead_tube_coral` 失活的管珊瑚（Dead Tube Coral）
 - `dead_tube_coral_fan` 失活的管珊瑚扇（Dead Tube Coral Fan）
 - `debug_stick` 调试棒（Debug Stick）
+- `decorated_pot` 饰纹陶罐（Decorated Pot）
 - `desert_pyramid_map` 沙漠神殿地图（Desert Pyramid Map）
 - `desert_village_map` 沙漠村庄地图（Desert Village Map）
 - `diamond_nautilus_armor` 钻石鹦鹉螺铠（Diamond Nautilus Armor）
@@ -1094,6 +1096,8 @@
 - `dried_ghast` 失水恶魂（Dried Ghast）
 - `enchanted_book` 附魔书（Enchanted Book）
 - `ender_chest` 末影箱（Ender Chest）
+- `exposed_copper_chest` 斑驳的铜箱子（Exposed Copper Chest）
+- `exposed_copper_golem_statue` 斑驳的铜傀儡像（Exposed Copper Golem Statue）
 - `exposed_copper_lantern` 斑驳的铜灯笼（Exposed Copper Lantern）
 - `exposed_lightning_rod` 斑驳的避雷针（Exposed Lightning Rod）
 - `field_masoned_banner_pattern` 砖纹旗帜图案（Field Masoned Banner Pattern）
@@ -1148,6 +1152,8 @@
 - `open_eyeblossom` 张开的眼眸花（Open Eyeblossom）
 - `orange_banner` 橙色旗帜（Orange Banner）
 - `orange_shulker_box` 橙色潜影盒（Orange Shulker Box）
+- `oxidized_copper_chest` 氧化的铜箱子（Oxidized Copper Chest）
+- `oxidized_copper_golem_statue` 氧化的铜傀儡像（Oxidized Copper Golem Statue）
 - `oxidized_copper_lantern` 氧化的铜灯笼（Oxidized Copper Lantern）
 - `oxidized_lightning_rod` 氧化的避雷针（Oxidized Lightning Rod）
 - `packed_mud` 泥坯（Packed Mud）
@@ -1155,6 +1161,7 @@
 - `pale_oak_chest_boat` 苍白橡木运输船（Pale Oak Boat with Chest）
 - `pearlescent_froglight` 珠光蛙明灯（Pearlescent Froglight）
 - `piglin_banner_pattern` 旗帜图案（Banner Pattern）
+- `piglin_head` 猪灵的头（Piglin Head）
 - `pink_banner` 粉红色旗帜（Pink Banner）
 - `pink_shulker_box` 粉红色潜影盒（Pink Shulker Box）
 - `plains_village_map` 平原村庄地图（Plains Village Map）
@@ -1199,14 +1206,24 @@
 - `warm_ocean_ruins_map` 暖水海底废墟地图（Warm Ocean Ruins Map）
 - `warped_hyphae` 诡异菌核（Warped Hyphae）
 - `warped_nylium` 诡异菌岩（Warped Nylium）
+- `waxed_copper_chest` 涂蜡的铜箱子（Waxed Copper Chest）
+- `waxed_copper_golem_statue` 涂蜡的铜傀儡像（Waxed Copper Golem Statue）
 - `waxed_copper_lantern` 涂蜡的铜灯笼（Waxed Copper Lantern）
+- `waxed_exposed_copper_chest` 涂蜡的斑驳铜箱子（Waxed Exposed Copper Chest）
+- `waxed_exposed_copper_golem_statue` 涂蜡的斑驳铜傀儡像（Waxed Exposed Copper Golem Statue）
 - `waxed_exposed_copper_lantern` 涂蜡的斑驳铜灯笼（Waxed Exposed Copper Lantern）
 - `waxed_exposed_lightning_rod` 涂蜡的斑驳避雷针（Waxed Exposed Lightning Rod）
 - `waxed_lightning_rod` 涂蜡的避雷针（Waxed Lightning Rod）
+- `waxed_oxidized_copper_chest` 涂蜡的氧化铜箱子（Waxed Oxidized Copper Chest）
+- `waxed_oxidized_copper_golem_statue` 涂蜡的氧化铜傀儡像（Waxed Oxidized Copper Golem Statue）
 - `waxed_oxidized_copper_lantern` 涂蜡的氧化铜灯笼（Waxed Oxidized Copper Lantern）
 - `waxed_oxidized_lightning_rod` 涂蜡的氧化避雷针（Waxed Oxidized Lightning Rod）
+- `waxed_weathered_copper_chest` 涂蜡的锈蚀铜箱子（Waxed Weathered Copper Chest）
+- `waxed_weathered_copper_golem_statue` 涂蜡的锈蚀铜傀儡像（Waxed Weathered Copper Golem Statue）
 - `waxed_weathered_copper_lantern` 涂蜡的锈蚀铜灯笼（Waxed Weathered Copper Lantern）
 - `waxed_weathered_lightning_rod` 涂蜡的锈蚀避雷针（Waxed Weathered Lightning Rod）
+- `weathered_copper_chest` 锈蚀的铜箱子（Weathered Copper Chest）
+- `weathered_copper_golem_statue` 锈蚀的铜傀儡像（Weathered Copper Golem Statue）
 - `weathered_copper_lantern` 锈蚀的铜灯笼（Weathered Copper Lantern）
 - `weathered_lightning_rod` 锈蚀的避雷针（Weathered Lightning Rod）
 - `wet_sponge` 湿海绵（Wet Sponge）

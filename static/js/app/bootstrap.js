@@ -47,3 +47,43 @@ document.getElementById('download').onclick = () => {
 };
 render();
 applyFont(FONTS.minecraft, true);
+
+/* 移动端软键盘：小屏预览卡吸顶在顶部，浏览器聚焦输入框时只会把它滚到可视区中间，
+   键盘越高输入框越容易被预览卡盖住看不见。键盘弹出后把输入框挪回遮挡物下方的可见区域。 */
+(function revealFocusedField() {
+  const mobile = matchMedia('(max-width:720px)');
+  const vv = window.visualViewport;
+  const GAP = 12;
+  // 吸顶元素挡住内容时的下沿；没吸顶（还在正常文档流里）不算遮挡
+  const stuckBottom = el => {
+    const cs = getComputedStyle(el);
+    if (cs.position !== 'sticky') return 0;
+    const rect = el.getBoundingClientRect();
+    // 小屏整站有 zoom: .94，不同浏览器对 rect 是否含缩放不一致，取两者较大值都能判定「已吸顶」
+    const offset = parseFloat(cs.top) || 0;
+    const zoom = parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+    return rect.top <= Math.max(offset, offset * zoom) + 1 ? rect.bottom : 0;
+  };
+  const reveal = () => {
+    if (!mobile.matches) return;
+    const field = document.activeElement;
+    if (!field || !field.matches('mdui-text-field, input, textarea')) return;
+    const visibleTop = vv ? vv.offsetTop : 0;
+    const visibleBottom = visibleTop + (vv ? vv.height : innerHeight);
+    let top = visibleTop;
+    for (const el of document.querySelectorAll('mdui-top-app-bar, .side > mdui-card.pad')) top = Math.max(top, stuckBottom(el));
+    const rect = field.getBoundingClientRect();
+    const safeTop = top + GAP, safeBottom = visibleBottom - GAP;
+    if (rect.top < safeTop) scrollBy(0, rect.top - safeTop);
+    else if (rect.bottom > safeBottom) scrollBy(0, Math.min(rect.bottom - safeBottom, rect.top - safeTop));
+  };
+  // 键盘弹出/收起是异步动画，浏览器自己也会再滚一次，所以多看几拍
+  let timers = [];
+  const schedule = () => {
+    timers.forEach(clearTimeout);
+    timers = [80, 240, 450].map(ms => setTimeout(reveal, ms));
+  };
+  document.addEventListener('focusin', schedule);
+  if (vv) vv.addEventListener('resize', schedule);
+  addEventListener('orientationchange', schedule);
+})();

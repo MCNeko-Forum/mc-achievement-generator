@@ -8,7 +8,7 @@ A pure frontend Minecraft achievement image generator: search items and mobs in 
 
 ## Features
 
-- **1,668 items and 82 mobs** — Search built-in item and mob icons by ID, English name, or Chinese name; all textures are stored locally and load offline, with the `cdn.jsdmirror.com` texture mirror only as fallback.
+- **1,685 items and 82 mobs** — Search built-in item and mob icons by ID, English name, or Chinese name; all textures are stored locally and load offline, with the `cdn.jsdmirror.com` texture mirror only as fallback.
 - **Vanilla advancement presets** — 127 vanilla advancements grouped into Story, Nether, The End, Adventure, and Husbandry; one click fills in the icon, title, and description, and challenge advancements get a light purple title (`#ff55ff`).
 - **Custom icon** — Upload your own image; it keeps its original resolution without re-encoding and scales proportionally inside the icon slot.
 - **Text editing** — Achievement title (up to 40 characters) and body (up to 120 characters) with custom colors; the body wraps automatically and the canvas height grows with the line count.

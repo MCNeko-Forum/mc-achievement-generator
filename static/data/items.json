@@ -1,7 +1,7 @@
 {
   "version": "26.4",
   "kind": "item",
-  "count": 1668,
+  "count": 1685,
   "items": [
     {
       "id": "abandoned_camp_map",
@@ -1078,7 +1078,7 @@
       "material": "black_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/black_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/black_banner.png",
       "page": ""
     },
     {
@@ -1221,7 +1221,7 @@
       "material": "black_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/black_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/black_shulker_box.png",
       "page": ""
     },
     {
@@ -1397,7 +1397,7 @@
       "material": "blue_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/blue_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/blue_banner.png",
       "page": ""
     },
     {
@@ -1573,7 +1573,7 @@
       "material": "blue_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/blue_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/blue_shulker_box.png",
       "page": ""
     },
     {
@@ -1914,7 +1914,7 @@
       "material": "brown_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/brown_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/brown_banner.png",
       "page": ""
     },
     {
@@ -2090,7 +2090,7 @@
       "material": "brown_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/brown_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/brown_shulker_box.png",
       "page": ""
     },
     {
@@ -2523,17 +2523,6 @@
       "page": "/item/cave_spider_spawn_egg/"
     },
     {
-      "id": "chain",
-      "name": "Chain",
-      "category": "misc",
-      "categoryName": "Everything else",
-      "material": "chain",
-      "renderable": true,
-      "flat": false,
-      "render": "https://minecraftitemids.com/item/32/chain.png",
-      "page": ""
-    },
-    {
       "id": "chain_command_block",
       "name": "Chain Command Block",
       "category": "building",
@@ -2805,7 +2794,7 @@
       "material": "chest",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/chest.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/chest.png",
       "page": ""
     },
     {
@@ -3454,7 +3443,7 @@
       "material": "conduit",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/conduit.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/conduit.png",
       "page": ""
     },
     {
@@ -3612,6 +3601,17 @@
       "page": "/item/copper_chain/"
     },
     {
+      "id": "copper_chest",
+      "name": "Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "copper_chestplate",
       "name": "Copper Chestplate",
       "category": "combat",
@@ -3643,6 +3643,17 @@
       "flat": true,
       "render": "/render/item/copper_golem_spawn_egg.png",
       "page": "/item/copper_golem_spawn_egg/"
+    },
+    {
+      "id": "copper_golem_statue",
+      "name": "Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "copper_grate",
@@ -3960,7 +3971,7 @@
       "material": "creeper_head",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/creeper_head.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/creeper_head.png",
       "page": ""
     },
     {
@@ -4268,7 +4279,7 @@
       "material": "cyan_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/cyan_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/cyan_banner.png",
       "page": ""
     },
     {
@@ -4411,7 +4422,7 @@
       "material": "cyan_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/cyan_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/cyan_shulker_box.png",
       "page": ""
     },
     {
@@ -4943,6 +4954,17 @@
       "page": "/item/debug_stick/"
     },
     {
+      "id": "decorated_pot",
+      "name": "Decorated Pot",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "decorated_pot",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/decorated_pot.png",
+      "page": ""
+    },
+    {
       "id": "deepslate",
       "name": "Deepslate",
       "category": "natural",
@@ -5467,7 +5489,7 @@
       "material": "dragon_head",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/dragon_head.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/dragon_head.png",
       "page": ""
     },
     {
@@ -5753,7 +5775,7 @@
       "material": "ender_chest",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/ender_chest.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/ender_chest.png",
       "page": ""
     },
     {
@@ -5900,6 +5922,17 @@
       "page": "/item/exposed_copper_chain/"
     },
     {
+      "id": "exposed_copper_chest",
+      "name": "Exposed Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "exposed_copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/exposed_copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "exposed_copper_door",
       "name": "Exposed Copper Door",
       "category": "functional",
@@ -5909,6 +5942,17 @@
       "flat": true,
       "render": "/render/item/exposed_copper_door.png",
       "page": "/item/exposed_copper_door/"
+    },
+    {
+      "id": "exposed_copper_golem_statue",
+      "name": "Exposed Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "exposed_copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/exposed_copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "exposed_copper_grate",
@@ -6809,7 +6853,7 @@
       "material": "gray_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/gray_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/gray_banner.png",
       "page": ""
     },
     {
@@ -6952,7 +6996,7 @@
       "material": "gray_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/gray_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/gray_shulker_box.png",
       "page": ""
     },
     {
@@ -7029,7 +7073,7 @@
       "material": "green_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/green_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/green_banner.png",
       "page": ""
     },
     {
@@ -7172,7 +7216,7 @@
       "material": "green_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/green_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/green_shulker_box.png",
       "page": ""
     },
     {
@@ -8393,7 +8437,7 @@
       "material": "light_blue_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/light_blue_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/light_blue_banner.png",
       "page": ""
     },
     {
@@ -8536,7 +8580,7 @@
       "material": "light_blue_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/light_blue_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/light_blue_shulker_box.png",
       "page": ""
     },
     {
@@ -8613,7 +8657,7 @@
       "material": "light_gray_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/light_gray_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/light_gray_banner.png",
       "page": ""
     },
     {
@@ -8756,7 +8800,7 @@
       "material": "light_gray_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/light_gray_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/light_gray_shulker_box.png",
       "page": ""
     },
     {
@@ -8888,7 +8932,7 @@
       "material": "lime_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/lime_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/lime_banner.png",
       "page": ""
     },
     {
@@ -9031,7 +9075,7 @@
       "material": "lime_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/lime_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/lime_shulker_box.png",
       "page": ""
     },
     {
@@ -9163,7 +9207,7 @@
       "material": "magenta_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/magenta_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/magenta_banner.png",
       "page": ""
     },
     {
@@ -9306,7 +9350,7 @@
       "material": "magenta_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/magenta_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/magenta_shulker_box.png",
       "page": ""
     },
     {
@@ -10879,7 +10923,7 @@
       "material": "orange_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/orange_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/orange_banner.png",
       "page": ""
     },
     {
@@ -11033,7 +11077,7 @@
       "material": "orange_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/orange_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/orange_shulker_box.png",
       "page": ""
     },
     {
@@ -11180,6 +11224,17 @@
       "page": "/item/oxidized_copper_chain/"
     },
     {
+      "id": "oxidized_copper_chest",
+      "name": "Oxidized Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "oxidized_copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/oxidized_copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "oxidized_copper_door",
       "name": "Oxidized Copper Door",
       "category": "functional",
@@ -11189,6 +11244,17 @@
       "flat": true,
       "render": "/render/item/oxidized_copper_door.png",
       "page": "/item/oxidized_copper_door/"
+    },
+    {
+      "id": "oxidized_copper_golem_statue",
+      "name": "Oxidized Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "oxidized_copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/oxidized_copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "oxidized_copper_grate",
@@ -11708,6 +11774,17 @@
       "page": "/item/piglin_brute_spawn_egg/"
     },
     {
+      "id": "piglin_head",
+      "name": "Piglin Head",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "piglin_head",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/piglin_head.png",
+      "page": ""
+    },
+    {
       "id": "piglin_spawn_egg",
       "name": "Piglin Spawn Egg",
       "category": "spawn_eggs",
@@ -11737,7 +11814,7 @@
       "material": "pink_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/pink_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/pink_banner.png",
       "page": ""
     },
     {
@@ -11891,7 +11968,7 @@
       "material": "pink_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/pink_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/pink_shulker_box.png",
       "page": ""
     },
     {
@@ -12023,7 +12100,7 @@
       "material": "player_head",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/player_head.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/player_head.png",
       "page": ""
     },
     {
@@ -13024,7 +13101,7 @@
       "material": "purple_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/purple_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/purple_banner.png",
       "page": ""
     },
     {
@@ -13167,7 +13244,7 @@
       "material": "purple_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/purple_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/purple_shulker_box.png",
       "page": ""
     },
     {
@@ -13519,7 +13596,7 @@
       "material": "red_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/red_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/red_banner.png",
       "page": ""
     },
     {
@@ -13805,7 +13882,7 @@
       "material": "red_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/red_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/red_shulker_box.png",
       "page": ""
     },
     {
@@ -14410,7 +14487,7 @@
       "material": "shield",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/shield.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/shield.png",
       "page": ""
     },
     {
@@ -14454,7 +14531,7 @@
       "material": "shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/shulker_box.png",
       "page": ""
     },
     {
@@ -14520,7 +14597,7 @@
       "material": "skeleton_skull",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/skeleton_skull.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/skeleton_skull.png",
       "page": ""
     },
     {
@@ -16236,7 +16313,7 @@
       "material": "trapped_chest",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/trapped_chest.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/trapped_chest.png",
       "page": ""
     },
     {
@@ -16269,7 +16346,7 @@
       "material": "trident",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/trident.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/trident.png",
       "page": ""
     },
     {
@@ -16889,6 +16966,17 @@
       "page": "/item/waxed_copper_chain/"
     },
     {
+      "id": "waxed_copper_chest",
+      "name": "Waxed Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "waxed_copper_door",
       "name": "Waxed Copper Door",
       "category": "functional",
@@ -16898,6 +16986,17 @@
       "flat": true,
       "render": "/render/item/waxed_copper_door.png",
       "page": "/item/waxed_copper_door/"
+    },
+    {
+      "id": "waxed_copper_golem_statue",
+      "name": "Waxed Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "waxed_copper_grate",
@@ -17021,6 +17120,17 @@
       "page": "/item/waxed_exposed_copper_chain/"
     },
     {
+      "id": "waxed_exposed_copper_chest",
+      "name": "Waxed Exposed Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_exposed_copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_exposed_copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "waxed_exposed_copper_door",
       "name": "Waxed Exposed Copper Door",
       "category": "functional",
@@ -17030,6 +17140,17 @@
       "flat": true,
       "render": "/render/item/waxed_exposed_copper_door.png",
       "page": "/item/waxed_exposed_copper_door/"
+    },
+    {
+      "id": "waxed_exposed_copper_golem_statue",
+      "name": "Waxed Exposed Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_exposed_copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_exposed_copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "waxed_exposed_copper_grate",
@@ -17175,6 +17296,17 @@
       "page": "/item/waxed_oxidized_copper_chain/"
     },
     {
+      "id": "waxed_oxidized_copper_chest",
+      "name": "Waxed Oxidized Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_oxidized_copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_oxidized_copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "waxed_oxidized_copper_door",
       "name": "Waxed Oxidized Copper Door",
       "category": "functional",
@@ -17184,6 +17316,17 @@
       "flat": true,
       "render": "/render/item/waxed_oxidized_copper_door.png",
       "page": "/item/waxed_oxidized_copper_door/"
+    },
+    {
+      "id": "waxed_oxidized_copper_golem_statue",
+      "name": "Waxed Oxidized Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_oxidized_copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_oxidized_copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "waxed_oxidized_copper_grate",
@@ -17318,6 +17461,17 @@
       "page": "/item/waxed_weathered_copper_chain/"
     },
     {
+      "id": "waxed_weathered_copper_chest",
+      "name": "Waxed Weathered Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_weathered_copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_weathered_copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "waxed_weathered_copper_door",
       "name": "Waxed Weathered Copper Door",
       "category": "functional",
@@ -17327,6 +17481,17 @@
       "flat": true,
       "render": "/render/item/waxed_weathered_copper_door.png",
       "page": "/item/waxed_weathered_copper_door/"
+    },
+    {
+      "id": "waxed_weathered_copper_golem_statue",
+      "name": "Waxed Weathered Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "waxed_weathered_copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/waxed_weathered_copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "waxed_weathered_copper_grate",
@@ -17472,6 +17637,17 @@
       "page": "/item/weathered_copper_chain/"
     },
     {
+      "id": "weathered_copper_chest",
+      "name": "Weathered Copper Chest",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "weathered_copper_chest",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/weathered_copper_chest.png",
+      "page": ""
+    },
+    {
       "id": "weathered_copper_door",
       "name": "Weathered Copper Door",
       "category": "functional",
@@ -17481,6 +17657,17 @@
       "flat": true,
       "render": "/render/item/weathered_copper_door.png",
       "page": "/item/weathered_copper_door/"
+    },
+    {
+      "id": "weathered_copper_golem_statue",
+      "name": "Weathered Copper Golem Statue",
+      "category": "misc",
+      "categoryName": "Everything else",
+      "material": "weathered_copper_golem_statue",
+      "renderable": true,
+      "flat": false,
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/weathered_copper_golem_statue.png",
+      "page": ""
     },
     {
       "id": "weathered_copper_grate",
@@ -17611,7 +17798,7 @@
       "material": "white_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/white_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/white_banner.png",
       "page": ""
     },
     {
@@ -17754,7 +17941,7 @@
       "material": "white_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/white_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/white_shulker_box.png",
       "page": ""
     },
     {
@@ -17897,7 +18084,7 @@
       "material": "wither_skeleton_skull",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/wither_skeleton_skull.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/wither_skeleton_skull.png",
       "page": ""
     },
     {
@@ -18051,7 +18238,7 @@
       "material": "yellow_banner",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/yellow_banner.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/yellow_banner.png",
       "page": ""
     },
     {
@@ -18205,7 +18392,7 @@
       "material": "yellow_shulker_box",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/yellow_shulker_box.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/yellow_shulker_box.png",
       "page": ""
     },
     {
@@ -18293,7 +18480,7 @@
       "material": "zombie_head",
       "renderable": true,
       "flat": false,
-      "render": "https://minecraftitemids.com/item/32/zombie_head.png",
+      "render": "https://assets.rendermite.dev/icons/26.4/items/minecraft/zombie_head.png",
       "page": ""
     },
     {

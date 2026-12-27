@@ -8,7 +8,7 @@ Pembuat gambar pencapaian Minecraft murni frontend: cari item dan mob langsung d
 
 ## Fitur
 
-- **1.668 item dan 82 mob** — Cari ikon item dan mob bawaan berdasarkan ID, nama Inggris, atau nama Tionghoa; semua tekstur disimpan lokal dan bisa dimuat tanpa jaringan, mirror `cdn.jsdmirror.com` hanya sebagai cadangan.
+- **1.685 item dan 82 mob** — Cari ikon item dan mob bawaan berdasarkan ID, nama Inggris, atau nama Tionghoa; semua tekstur disimpan lokal dan bisa dimuat tanpa jaringan, mirror `cdn.jsdmirror.com` hanya sebagai cadangan.
 - **Preset pencapaian vanilla** — 127 kemajuan vanilla yang dikelompokkan menjadi Cerita, Nether, The End, Petualangan, dan Peternakan; sekali klik mengisi ikon, judul, dan deskripsi, dan judul tantangan berubah menjadi ungu muda (`#ff55ff`).
 - **Ikon kustom** — Unggah gambar Anda sendiri; resolusi asli dipertahankan tanpa pengodean ulang dan diskalakan secara proporsional di slot ikon.
 - **Pengeditan teks** — Judul pencapaian (maks. 40 karakter) dan isi (maks. 120 karakter) dengan warna yang dapat disesuaikan; isi dibungkus otomatis dan tinggi kanvas bertambah sesuai jumlah baris.
