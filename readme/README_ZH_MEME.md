@@ -8,7 +8,7 @@
 
 ## 功能特性
 
-- **1685 种物品 + 82 种生物** — 按 ID、英文名或中文名搜内置物品和生物图标，贴图都离线存好了，本地 PNG 优先，缺了才回退 `cdn.jsdmirror.com` 镜像。
+- **1685 种物品 + 82 种生物** — 按 ID、英文名或中文名搜内置物品和生物图标，物品和生物图片走 jsDelivr（`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`），`static/images/` 的本地文件兜底。
 - **原版成就预设** — 内置 127 个原版进度，按故事、下界、末地、冒险、农牧分好组，点一下自动填图标、标题和描述；挑战进度标题自动变淡紫色（`#ff55ff`）。
 - **自定义图标** — 传自己的图，保留原分辨率不重新编码，按图标槽等比缩放。
 - **文字随便改** — 成就标题（最多 40 字符）和正文（最多 120 字符）颜色随便调，正文自动换行，画布高度跟着行数长。
@@ -46,7 +46,7 @@ node scripts/generate-skill-docs.js # 重新生成 AI 技能文档
 - [MDUI 2](https://www.mdui.org/) — Material Design 3 界面组件
 - Canvas 2D 渲染管线 — 纯前端实现，渲染全在浏览器里搞定
 - 原生 HTML + CSS + JavaScript，不用构建、没有运行时依赖；`server.js` 只用 Node.js 标准库
-- 物品数据在 `static/data/`，贴图在 `static/images/`；物品图标先读本地 PNG，缺了回退 `cdn.jsdmirror.com` 的 Java 版贴图（映射见 `static/data/item-cdn-map.json`）
+- 物品数据在 `static/data/`，贴图在 `static/images/`；物品与生物图片走 jsDelivr（`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`），本地文件兜底
 
 ## 相关链接
 

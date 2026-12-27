@@ -8,7 +8,7 @@
 
 ## 기능
 
-- **1,685종 아이템과 82종 몹** — ID, 영어 이름, 중국어 이름으로 내장 아이템/몹 아이콘 검색 가능; 텍스처는 모두 오프라인 저장되어 로컬 PNG를 먼저 쓰고, 없을 때만 `cdn.jsdmirror.com` Java 텍스처로 대체합니다.
+- **1,685종 아이템과 82종 몹** — ID, 영어 이름, 중국어 이름으로 내장 아이템/몹 아이콘 검색 가능; 아이템과 몹 이미지는 jsDelivr(`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`)에서 불러오고, `static/images/`의 로컬 파일을 대체용으로 씁니다.
 - **바닐라 업적 프리셋** — 127개의 바닐라 발전 과제를 스토리, 네더, 디 엔드, 모험, 목축 그룹으로 내장; 클릭 한 번으로 아이콘, 제목, 설명이 자동 입력되며 도전 과제 제목은 연보라색(`#ff55ff`)이 됩니다.
 - **사용자 지정 아이콘** — 직접 이미지를 업로드할 수 있으며, 원래 해상도를 유지하고 재인코딩 없이 아이콘 슬롯에 비율에 맞게 조정됩니다.
 - **텍스트 편집** — 업적 제목(최대 40자)과 본문(최대 120자)의 색상을 자유롭게 설정; 본문은 자동 줄바꿈되며 줄 수에 따라 캔버스 높이가 늘어납니다.
@@ -46,7 +46,7 @@ node scripts/generate-skill-docs.js # AI 스킬 문서 다시 생성
 - [MDUI 2](https://www.mdui.org/) — Material Design 3 UI 컴포넌트
 - Canvas 2D 렌더링 파이프라인 — 순수 프론트엔드, 모든 렌더링은 브라우저에서 처리
 - 네이티브 HTML + CSS + JavaScript, 빌드 단계 없음, 런타임 의존성 없음; `server.js`는 Node.js 표준 라이브러리만 사용
-- 아이템 데이터는 `static/data/`, 텍스처는 `static/images/`에 있습니다. 아이콘은 로컬 PNG를 먼저 읽고, 없을 때만 `cdn.jsdmirror.com`의 Java 텍스처(매핑: `static/data/item-cdn-map.json`)로 대체합니다
+- 아이템 데이터는 `static/data/`, 텍스처는 `static/images/`에 있습니다. 아이템과 몹 이미지는 jsDelivr(`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`)에서 불러오고 로컬 파일이 대체용입니다
 
 ## 관련 링크
 

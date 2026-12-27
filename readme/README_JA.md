@@ -8,7 +8,7 @@
 
 ## 機能
 
-- **1685 種類のアイテムと 82 種類のモブ** — ID、英語名、中国語名で内蔵アイテム・モブのアイコンを検索可能。テクスチャはすべてオフライン保存済みで、ローカル PNG を優先し、無い場合のみ `cdn.jsdmirror.com` の Java 版テクスチャにフォールバックします。
+- **1685 種類のアイテムと 82 種類のモブ** — ID、英語名、中国語名で内蔵アイテム・モブのアイコンを検索可能。アイテムとモブの画像は jsDelivr（`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`）から読み込み、`static/images/` のローカルファイルをフォールバックにします。
 - **バニラ実績プリセット** — 127 個のバニラ進捗をストーリー、ネザー、ジ・エンド、冒険、牧畜のグループ別に内蔵。クリックするだけでアイコン、タイトル、説明を自動入力し、チャレンジ進捗のタイトルは淡い紫色（`#ff55ff`）になります。
 - **カスタムアイコン** — 自分の画像をアップロード可能。元の解像度を保持して再エンコードせず、アイコンの枠に合わせて等比拡縮します。
 - **テキスト編集** — 実績のタイトル（最大 40 文字）と本文（最大 120 文字）の色を自由に設定可能。本文は自動で折り返し、行数に応じてキャンバスの高さが増えます。
@@ -46,7 +46,7 @@ node scripts/generate-skill-docs.js # AI スキルドキュメントを再生成
 - [MDUI 2](https://www.mdui.org/) — Material Design 3 UI コンポーネント
 - Canvas 2D レンダリングパイプライン — 純フロントエンドで、描画はすべてブラウザ内で完結
 - ネイティブ HTML + CSS + JavaScript、ビルド手順なし・ランタイム依存なし。`server.js` は Node.js 標準ライブラリのみ使用
-- アイテムデータは `static/data/`、テクスチャは `static/images/` に保存。アイコンはローカル PNG を優先し、無い場合のみ `cdn.jsdmirror.com` の Java 版テクスチャ（対応表は `static/data/item-cdn-map.json`）にフォールバックします
+- アイテムデータは `static/data/`、テクスチャは `static/images/` に保存。アイテムとモブの画像は jsDelivr（`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`）から読み込み、ローカルファイルをフォールバックにします
 
 ## 関連リンク
 

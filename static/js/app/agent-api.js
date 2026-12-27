@@ -49,7 +49,7 @@ import { textLayout, drawFrame, drawIcon, drawText, render as renderPreview } fr
       if (!item) throw new Error(`不存在的图标 ID：${iconId}（可用 ID 见 items.md）`);
       const src = iconId.startsWith('mob:') ? (item.url || MOB_ICONS.get(item.name)) : iconURL(iconId);
       if (!src) throw new Error(`图标没有可用贴图：${iconId}`);
-      const fallback = iconId.startsWith('mob:') ? '' : iconFallback(iconId);
+      const fallback = iconId.startsWith('mob:') ? item.fallback || '' : iconFallback(iconId);
       const label = iconLabel || item.label || item.name || item.zh || iconId;
       loadIcon(src, label, fallback, iconId);
       await wait(() => state.iconId === iconId && state.icon, 15000, '图标加载');

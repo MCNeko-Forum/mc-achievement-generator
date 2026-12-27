@@ -8,7 +8,7 @@ Pembuat gambar pencapaian Minecraft murni frontend: cari item dan mob langsung d
 
 ## Fitur
 
-- **1.685 item dan 82 mob** — Cari ikon item dan mob bawaan berdasarkan ID, nama Inggris, atau nama Tionghoa; semua tekstur disimpan lokal dan bisa dimuat tanpa jaringan, mirror `cdn.jsdmirror.com` hanya sebagai cadangan.
+- **1.685 item dan 82 mob** — Cari ikon item dan mob bawaan berdasarkan ID, nama Inggris, atau nama Tionghoa; gambar item dan mob dimuat dari jsDelivr (`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`), file lokal di `static/images/` sebagai cadangan.
 - **Preset pencapaian vanilla** — 127 kemajuan vanilla yang dikelompokkan menjadi Cerita, Nether, The End, Petualangan, dan Peternakan; sekali klik mengisi ikon, judul, dan deskripsi, dan judul tantangan berubah menjadi ungu muda (`#ff55ff`).
 - **Ikon kustom** — Unggah gambar Anda sendiri; resolusi asli dipertahankan tanpa pengodean ulang dan diskalakan secara proporsional di slot ikon.
 - **Pengeditan teks** — Judul pencapaian (maks. 40 karakter) dan isi (maks. 120 karakter) dengan warna yang dapat disesuaikan; isi dibungkus otomatis dan tinggi kanvas bertambah sesuai jumlah baris.
@@ -46,7 +46,7 @@ node scripts/generate-skill-docs.js # Buat ulang dokumen skill AI
 - [MDUI 2](https://www.mdui.org/) — komponen antarmuka Material Design 3
 - Pipeline rendering Canvas 2D — murni frontend, semua rendering dilakukan di browser
 - HTML + CSS + JavaScript native, tanpa langkah build dan tanpa dependensi runtime; `server.js` hanya memakai pustaka standar Node.js
-- Data item di `static/data/`, tekstur di `static/images/`; ikon item dibaca dari PNG lokal lebih dulu dan baru memakai mirror `cdn.jsdmirror.com` (peta di `static/data/item-cdn-map.json`) bila file lokal tidak ada
+- Data item di `static/data/`, tekstur di `static/images/`; gambar item dan mob dimuat dari jsDelivr (`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`), file lokal sebagai cadangan
 
 ## Tautan
 

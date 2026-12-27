@@ -34,7 +34,7 @@ function createChip(it) {
   const isMob = it.id.startsWith('mob:');
   const url = isMob ? it.url || MOB_ICONS.get(it.name) : iconURL(it.id);
   if (!url) return null;
-  const fallback = isMob ? '' : iconFallback(it.id);
+  const fallback = isMob ? it.fallback || '' : iconFallback(it.id);
   const chip = document.createElement('mdui-chip');
   chip.setAttribute('selectable', '');
   chip.title = `${label} (${it.id})`;

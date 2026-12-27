@@ -8,7 +8,7 @@ Ein reines Frontend-Tool für Minecraft-Erfolgsbilder: Durchsuche Gegenstände u
 
 ## Funktionen
 
-- **1.685 Gegenstände und 82 Kreaturen** — Durchsuche integrierte Gegenstands- und Kreaturen-Icons nach ID, englischem oder chinesischem Namen; alle Texturen liegen lokal und funktionieren offline, der `cdn.jsdmirror.com`-Mirror dient nur als Fallback.
+- **1.685 Gegenstände und 82 Kreaturen** — Durchsuche integrierte Gegenstands- und Kreaturen-Icons nach ID, englischem oder chinesischem Namen; Item- und Kreatur-Bilder kommen von jsDelivr (`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`), die lokalen Dateien in `static/images/` dienen als Fallback.
 - **Vanilla-Erfolgsvorlagen** — 127 Vanilla-Fortschritte, gruppiert in Geschichte, Nether, Das Ende, Abenteuer und Tierhaltung; ein Klick füllt Icon, Titel und Beschreibung aus, und Herausforderungs-Titel werden hellviolett (`#ff55ff`).
 - **Eigenes Icon** — Lade dein eigenes Bild hoch; es behält seine Originalauflösung ohne Neukodierung und wird proportional in den Icon-Slot eingepasst.
 - **Textbearbeitung** — Erfolgstitel (bis 40 Zeichen) und Text (bis 120 Zeichen) mit anpassbaren Farben; der Text wird automatisch umbrochen und die Canvas-Höhe wächst mit der Zeilenzahl.
@@ -46,7 +46,7 @@ node scripts/generate-skill-docs.js # KI-Skill-Dokumente neu generieren
 - [MDUI 2](https://www.mdui.org/) — Material Design 3 UI-Komponenten
 - Canvas-2D-Rendering-Pipeline — reines Frontend, das gesamte Rendering läuft im Browser
 - Natives HTML + CSS + JavaScript, kein Build-Schritt und keine Laufzeitabhängigkeiten; `server.js` nutzt nur die Node.js-Standardbibliothek
-- Gegenstandsdaten in `static/data/`, Texturen in `static/images/`; Icons kommen zuerst aus lokalen PNGs und fallen nur bei fehlender Datei auf den `cdn.jsdmirror.com`-Mirror zurück (Zuordnung in `static/data/item-cdn-map.json`)
+- Gegenstandsdaten in `static/data/`, Texturen in `static/images/`; Item- und Kreatur-Bilder werden von jsDelivr geladen (`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`), lokale Dateien sind der Fallback
 
 ## Links
 

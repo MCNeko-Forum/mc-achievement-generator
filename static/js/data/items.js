@@ -1,27 +1,29 @@
 /* 物品与生物数据、物品名本地化与贴图地址 */
-import { ITEM_CDN_MAP } from './item-cdn-map.js';
 import { assetURL } from '../core/assets.js';
 import { currentLanguage, langData } from '../i18n/i18n.js';
 
 export const ITEMS_URL = assetURL('static/data/items.json');
 export const RENDER_URL = assetURL('static/images/items/');
-const CDN_URL = 'https://cdn.jsdmirror.com/gh/InventivetalentDev/minecraft-assets@26.4/assets/minecraft/textures/item/';
+// 物品与生物图片统一走 jsDelivr（本仓库 @main），本地 static/images/ 同路径文件只作兜底
+const IMAGE_CDN = 'https://cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/';
+const cdnAsset = path => IMAGE_CDN + path;
 export const PAGE_SIZE = 120;
 
 export let ITEMS = [];
 export function setItems(list) { ITEMS = list; }
-// 贴图文件名映射随脚本一起加载，避免子目录部署时再请求一份 JSON
-const CDN_ITEMS = typeof ITEM_CDN_MAP === 'object' && ITEM_CDN_MAP ? ITEM_CDN_MAP : {};
 
+const cdnIconURL = id => cdnAsset(`static/images/items/${id}.png`);
 const localIconURL = id => RENDER_URL + id + '.png?size=32';
-// 本地 PNG 优先（秒开、离线可用）；本地文件缺失时才回退 cdn.jsdmirror 的 Java 版贴图
-export const iconURL = id => localIconURL(id);
-export const iconFallback = id => CDN_ITEMS[id] ? CDN_URL + CDN_ITEMS[id] + '.png' : '';
+export const iconURL = id => cdnIconURL(id);
+export const iconFallback = id => localIconURL(id);
 
 /* ---------- 生物脸图 ---------- */
-const mobFaceURL = id => assetURL(`static/images/mobs/faces/${id}.png`);
-const MOB_SHEET_URL = assetURL('static/images/mobs/16x16_sheet.png');
-const MOB_SPRITES_URL = assetURL('static/images/mobs/16x16_sprites.json');
+const mobFaceURL = id => cdnAsset(`static/images/mobs/faces/${id}.png`);
+const mobFaceFallback = id => assetURL(`static/images/mobs/faces/${id}.png`);
+const MOB_SHEET_URL = cdnAsset('static/images/mobs/16x16_sheet.png');
+const MOB_SHEET_FALLBACK = assetURL('static/images/mobs/16x16_sheet.png');
+const MOB_SPRITES_URL = cdnAsset('static/images/mobs/16x16_sprites.json');
+const MOB_SPRITES_FALLBACK = assetURL('static/images/mobs/16x16_sprites.json');
 export const MOB_ICONS = new Map();
 const MOB_FACE_IDS = new Set([
   'bat', 'blaze', 'cave_spider', 'chicken', 'cow', 'creeper', 'elder_guardian', 'ender_dragon',
@@ -30,6 +32,7 @@ const MOB_FACE_IDS = new Set([
   'skeleton', 'skeleton_horse', 'slime', 'snow_golem', 'spider', 'squid', 'villager',
   'witch', 'wither', 'wither_skeleton', 'wolf', 'zombie', 'zombie_horse', 'zombie_villager',
   'zombified_piglin', 'frostbite',
+  'axolotl', 'cat', 'fox', 'frog', 'happy_ghast', 'parrot', 'rabbit', 'strider', 'trader_llama',
 ]);
 export const MOB_HEADS = [
   ['allay', '悦灵'], ['armadillo', '犰狳'], ['axolotl', '美西螈'], ['bat', '蝙蝠'],
@@ -55,18 +58,21 @@ export const MOB_HEADS = [
 ].map(([id, zh]) => ({
   id: `mob:${id}`, name: id, zh,
   url: MOB_FACE_IDS.has(id) ? mobFaceURL(id) : null,
+  fallback: MOB_FACE_IDS.has(id) ? mobFaceFallback(id) : '',
 }));
 
+const loadImage = src => new Promise((resolve, reject) => {
+  const img = new Image();
+  img.crossOrigin = 'anonymous';
+  img.onload = () => resolve(img);
+  img.onerror = reject;
+  img.src = src;
+});
+const fetchJson = url => fetch(url).then(r => r.json());
 export async function loadMobIcons() {
   const [sprites, sheet] = await Promise.all([
-    fetch(MOB_SPRITES_URL).then(r => r.json()),
-    new Promise((resolve, reject) => {
-      const img = new Image();
-      img.crossOrigin = 'anonymous';
-      img.onload = () => resolve(img);
-      img.onerror = reject;
-      img.src = MOB_SHEET_URL;
-    }),
+    fetchJson(MOB_SPRITES_URL).catch(() => fetchJson(MOB_SPRITES_FALLBACK)),
+    loadImage(MOB_SHEET_URL).catch(() => loadImage(MOB_SHEET_FALLBACK)),
   ]);
   const canvas = document.createElement('canvas');
   canvas.width = canvas.height = 16;

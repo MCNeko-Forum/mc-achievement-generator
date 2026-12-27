@@ -8,7 +8,7 @@ A pure frontend Minecraft achievement image generator: search items and mobs in 
 
 ## Features
 
-- **1,685 items and 82 mobs** — Search built-in item and mob icons by ID, English name, or Chinese name; all textures are stored locally and load offline, with the `cdn.jsdmirror.com` texture mirror only as fallback.
+- **1,685 items and 82 mobs** — Search built-in item and mob icons by ID, English name, or Chinese name; item and mob images are served from jsDelivr (`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`), with the local copies in `static/images/` as fallback.
 - **Vanilla advancement presets** — 127 vanilla advancements grouped into Story, Nether, The End, Adventure, and Husbandry; one click fills in the icon, title, and description, and challenge advancements get a light purple title (`#ff55ff`).
 - **Custom icon** — Upload your own image; it keeps its original resolution without re-encoding and scales proportionally inside the icon slot.
 - **Text editing** — Achievement title (up to 40 characters) and body (up to 120 characters) with custom colors; the body wraps automatically and the canvas height grows with the line count.
@@ -46,7 +46,7 @@ node scripts/generate-skill-docs.js # Regenerate the AI skill documents
 - [MDUI 2](https://www.mdui.org/) — Material Design 3 UI components
 - Canvas 2D rendering pipeline — pure frontend, all rendering happens in the browser
 - Native HTML + CSS + JavaScript, no build step and no runtime dependencies; `server.js` only uses the Node.js standard library
-- Item data in `static/data/` and textures in `static/images/`; item icons load from local PNGs first and fall back to the Java texture mirrored on `cdn.jsdmirror.com` (`static/data/item-cdn-map.json`) when a local file is missing
+- Item data in `static/data/` and textures in `static/images/`; item and mob images load from jsDelivr (`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`), with local files as fallback
 
 ## Links
 

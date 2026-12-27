@@ -14,7 +14,6 @@ import './core/editor.js';
 import './i18n/i18n.js';
 import './i18n/meme-credit.js';
 import './render/render.js';
-import './data/item-cdn-map.js';
 import './data/items.js';
 import './ui/search.js';
 import './ui/icon.js';

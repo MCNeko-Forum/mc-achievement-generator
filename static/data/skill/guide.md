@@ -175,7 +175,7 @@ const caps = await window.mcAchievement.getCapabilities()
 
 ## 注意事项
 
-- 内置贴图本地加载，缺失时回退 `cdn.jsdmirror.com` 的 Java 版贴图；Minecraft 语言文件取自同一镜像；断网时内置图标可能加载失败，可改用 `iconDataUrl`。
+- 物品与生物图片走 jsDelivr（`cdn.jsdmirror.com/gh/MCNeko-Forum/mc-achievement-generator@main/`），本地 `static/images/` 同路径文件作兜底；Minecraft 语言文件取自 `cdn.jsdmirror.com`；断网时内置图标可能加载失败，可改用 `iconDataUrl`。
 - 标题/正文超限时 `mcAchievement.render` 会截断并写入 `warnings`。
 - 自定义字体必须是字体文件本身，不是 CSS 地址；加载失败会报错，改用 `fontId`。
 - 页面只做本地渲染与下载，不上传图片与文字。
