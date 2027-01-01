@@ -1,6 +1,6 @@
 /* 字体数据、加载与字体选择弹窗 */
 import { state, FONT_FAMILY, S, fontSpec } from '../core/config.js';
-import { t, onLanguageChange, languageReady } from '../i18n/i18n.js';
+import { t, currentLanguage, onLanguageChange, languageReady } from '../i18n/i18n.js';
 import { render } from '../render/render.js';
 
 export const FONTS = {
@@ -13,6 +13,41 @@ export const FONTS = {
 };
 const UNIFONT_FAMILY = 'MCGenUnifont';
 document.fonts.add(new FontFace(UNIFONT_FAMILY, `url("${FONTS.unifont}")`));
+// Unifont 回退按界面语言切换区域字形（与 mc-skin-wallpapers-creator 名牌字体一致）：
+// 572 号字体由 cn-font-split 按 unicode-range 分片，回退家族名随语言取 main / t / jp 分段。
+const UNIFONT_FALLBACK_CSS = {
+  zh_hans: 'https://fontsapi.zeoseven.com/572/main/result.css', zh_meme: 'https://fontsapi.zeoseven.com/572/main/result.css',
+  zh_hant: 'https://fontsapi.zeoseven.com/572/t/result.css', yue: 'https://fontsapi.zeoseven.com/572/t/result.css',
+  lzh: 'https://fontsapi.zeoseven.com/572/t/result.css', lzh_hans: 'https://fontsapi.zeoseven.com/572/main/result.css',
+  ja: 'https://fontsapi.zeoseven.com/572/jp/result.css',
+};
+const UNIFONT_FALLBACK_FAMILY = { zh_hans: 'Unifont', zh_meme: 'Unifont', zh_hant: 'Unifont-T', yue: 'Unifont-T', lzh: 'Unifont-T', lzh_hans: 'Unifont', ja: 'Unifont-JP' };
+export const unifontFallbackFamily = () => UNIFONT_FALLBACK_FAMILY[currentLanguage()] || 'Unifont';
+let fallbackCssLink = null, fallbackCssHref = '';
+function ensureUnifontFallbackCss() {
+  const href = UNIFONT_FALLBACK_CSS[currentLanguage()] || UNIFONT_FALLBACK_CSS.zh_hans;
+  if (!fallbackCssLink) {
+    fallbackCssLink = document.createElement('link');
+    fallbackCssLink.rel = 'stylesheet';
+    fallbackCssLink.dataset.fontCss = '1';
+    fallbackCssLink.onload = syncUnifontFallback;
+    document.head.appendChild(fallbackCssLink);
+  }
+  if (fallbackCssHref !== href) { fallbackCssLink.href = href; fallbackCssHref = href; }
+  return document.fonts?.ready || Promise.resolve();
+}
+// Unifont / 原版 / Monocraft 的缺字回退走当前语言的 Unifont 区域字形；其余字体回退 monospace。
+const UNIFONT_BACKED_URLS = new Set([FONTS.unifont, FONTS.minecraft, FONTS.monocraft]);
+// 换语言后回退 CSS 的 <link> 换了新 href，等 document.fonts.ready 让新 @font-face 注册进来，
+// 再用真实标题/正文文本 load，确保对应 unicode-range 分片被下载，然后重绘。
+function syncUnifontFallback() {
+  if (!loadedUrl || !UNIFONT_BACKED_URLS.has(loadedUrl) || state.family !== FONT_FAMILY) return;
+  const token = fontRequest;
+  ensureUnifontFallbackCss()
+    .then(() => document.fonts.load(`16px "${unifontFallbackFamily()}"`, (state.title || '') + (state.body || '') + FONT_CHECK_TEXT))
+    .then(() => { if (token === fontRequest) { state.fallback = unifontFallbackFamily(); return ensureGlyphs(); } })
+    .catch(() => {});
+}
 export const CSS_FONTS = {
   sans: { css: 'https://fontsapi.zeoseven.com/69/main/result.css', family: 'Noto Sans CJK' },
   serif: { css: 'https://fontsapi.zeoseven.com/285/main/result.css', family: 'Noto Serif CJK' },
@@ -80,8 +115,12 @@ export async function applyFont(url, quiet) {
     await face.load();
     if (token !== fontRequest) return null;
     if (!hasFont(FONT_FAMILY)) throw new Error('font not usable');
-    const fallback = url === FONTS.minecraft ? UNIFONT_FAMILY : 'monospace';
-    if (fallback !== 'monospace') await document.fonts.load(`16px "${fallback}"`);
+    // Unifont / 原版 / Monocraft 缺字时落到当前语言的 Unifont 区域字形，其余回退 monospace。
+    const fallback = UNIFONT_BACKED_URLS.has(url) ? unifontFallbackFamily() : 'monospace';
+    if (fallback !== 'monospace') {
+      await ensureUnifontFallbackCss();
+      await document.fonts.load(`16px "${fallback}"`, FONT_CHECK_TEXT);
+    }
     if (token !== fontRequest) return null;
     if (fontFace) document.fonts.delete(fontFace);
     document.fonts.add(face); fontFace = face; loadedUrl = url; state.family = FONT_FAMILY; loadedCss = '';
@@ -176,6 +215,6 @@ fontSelectEl.addEventListener('change', () => pickFont(fontSelectEl.value));
 fontUrlEl.addEventListener('change', () => applyFont(fontUrlEl.value));
 fontPickEl.onclick = () => fontFileEl.click();
 fontFileEl.onchange = () => { const f = fontFileEl.files[0]; if (f) applyFont(URL.createObjectURL(f), false); };
-onLanguageChange(() => { syncFontLabels(); syncFontUI(); ensureGlyphs(); });
+onLanguageChange(() => { syncFontLabels(); syncFontUI(); ensureGlyphs(); syncUnifontFallback(); });
 languageReady.then(() => { syncFontLabels(); syncFontUI(); }, () => {});
 syncFontUI();
